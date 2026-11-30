@@ -1,5 +1,5 @@
 {
-    "today": "2026-11-23",
+    "today": "2026-11-30",
     "geo_names": {
         "EA21": "Euro area",
         "LT": "Lithuania",
@@ -17,10 +17,6 @@
     ],
     "models": false,
     "warnings": [
-        {
-            "message": "latest observation is Apr 2026",
-            "id": "esi.EE"
-        },
         {
             "message": "latest observation is 2025 Q4",
             "id": "jvr.LT"
@@ -116,7 +112,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-30",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -192,7 +188,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-30",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -268,7 +264,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-30",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -344,7 +340,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-30",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -390,7 +386,7 @@
             "unit": "EUR million, current prices",
             "title": "Nominal GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-30",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -426,7 +422,7 @@
             "unit": "pp of GDP growth, q/q",
             "title": "Household consumption",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-30",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -462,7 +458,7 @@
             "unit": "pp of GDP growth, q/q",
             "title": "Government consumption",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-30",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -498,7 +494,7 @@
             "unit": "pp of GDP growth, q/q",
             "title": "Fixed investment",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-30",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -534,7 +530,7 @@
             "unit": "pp of GDP growth, q/q",
             "title": "Inventories",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-30",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -570,7 +566,7 @@
             "unit": "pp of GDP growth, q/q",
             "title": "Net exports",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-30",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -606,7 +602,7 @@
             "unit": "% q/q",
             "title": "GDP growth",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-30",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -662,7 +658,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Household consumption, real",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-30",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -718,7 +714,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Gross fixed capital formation, real",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-30",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -774,7 +770,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Exports of goods and services, real",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-30",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -830,7 +826,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Imports of goods and services, real",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-30",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -1028,7 +1024,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-21",
+            "dataset_updated": "2026-11-28",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -1094,12 +1090,12 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-21",
+            "dataset_updated": "2026-11-28",
             "source_ref": "sts_trtu_m"
         },
         {
             "geo": "LT",
-            "last_date": "2026-10-01",
+            "last_date": "2026-11-01",
             "first_date": "1993-05-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ei_bssi_m_r2?geo=LT&indic=BS-ESI-I&s_adj=SA&lang=en",
             "geo_name": "Lithuania",
@@ -1107,21 +1103,21 @@
             "notes": "European Commission business and consumer surveys.",
             "latest": {
                 "ma:3": {
-                    "change": -0.1666,
-                    "date": "2026-10-01",
-                    "value": 103.3667
+                    "change": 0.2333,
+                    "date": "2026-11-01",
+                    "value": 103.6
                 },
                 "level": {
-                    "change": -1.8,
-                    "date": "2026-10-01",
-                    "value": 102.6
+                    "change": 1.2,
+                    "date": "2026-11-01",
+                    "value": 103.8
                 }
             },
             "concept": "esi",
             "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Oct 2026",
+            "last_period": "Nov 2026",
             "views": [
                 {
                     "label": "Level",
@@ -1140,12 +1136,12 @@
             "unit": "index, long-term average = 100",
             "title": "Economic sentiment indicator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-10-29",
+            "dataset_updated": "2026-11-27",
             "source_ref": "ei_bssi_m_r2"
         },
         {
             "geo": "EA21",
-            "last_date": "2026-10-01",
+            "last_date": "2026-11-01",
             "first_date": "1980-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ei_bssi_m_r2?geo=EA21&indic=BS-ESI-I&s_adj=SA&lang=en",
             "geo_name": "Euro area",
@@ -1153,21 +1149,21 @@
             "notes": "European Commission business and consumer surveys.",
             "latest": {
                 "ma:3": {
-                    "change": -0.03334,
-                    "date": "2026-10-01",
-                    "value": 97.53333
+                    "change": -0.73333,
+                    "date": "2026-11-01",
+                    "value": 96.5
                 },
                 "level": {
-                    "change": -0.6,
-                    "date": "2026-10-01",
-                    "value": 96.9
+                    "change": -0.7,
+                    "date": "2026-11-01",
+                    "value": 95.8
                 }
             },
             "concept": "esi",
             "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Oct 2026",
+            "last_period": "Nov 2026",
             "views": [
                 {
                     "label": "Level",
@@ -1186,12 +1182,12 @@
             "unit": "index, long-term average = 100",
             "title": "Economic sentiment indicator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-10-29",
+            "dataset_updated": "2026-11-27",
             "source_ref": "ei_bssi_m_r2"
         },
         {
             "geo": "LV",
-            "last_date": "2026-10-01",
+            "last_date": "2026-11-01",
             "first_date": "1993-04-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ei_bssi_m_r2?geo=LV&indic=BS-ESI-I&s_adj=SA&lang=en",
             "geo_name": "Latvia",
@@ -1199,21 +1195,21 @@
             "notes": "European Commission business and consumer surveys.",
             "latest": {
                 "ma:3": {
-                    "change": -0.1333,
-                    "date": "2026-10-01",
-                    "value": 100.0667
+                    "change": 0.1666,
+                    "date": "2026-11-01",
+                    "value": 100.2333
                 },
                 "level": {
-                    "change": -0.1,
-                    "date": "2026-10-01",
-                    "value": 99.9
+                    "change": 0.9,
+                    "date": "2026-11-01",
+                    "value": 100.8
                 }
             },
             "concept": "esi",
             "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Oct 2026",
+            "last_period": "Nov 2026",
             "views": [
                 {
                     "label": "Level",
@@ -1232,12 +1228,12 @@
             "unit": "index, long-term average = 100",
             "title": "Economic sentiment indicator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-10-29",
+            "dataset_updated": "2026-11-27",
             "source_ref": "ei_bssi_m_r2"
         },
         {
             "geo": "EE",
-            "last_date": "2026-04-01",
+            "last_date": "2026-11-01",
             "first_date": "1992-04-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ei_bssi_m_r2?geo=EE&indic=BS-ESI-I&s_adj=SA&lang=en",
             "geo_name": "Estonia",
@@ -1245,21 +1241,21 @@
             "notes": "European Commission business and consumer surveys.",
             "latest": {
                 "ma:3": {
-                    "change": -1.26666,
-                    "date": "2026-04-01",
-                    "value": 91.36667
+                    "change": -0.03333,
+                    "date": "2026-11-01",
+                    "value": 95.66667
                 },
                 "level": {
-                    "change": -1.3,
-                    "date": "2026-04-01",
-                    "value": 89.7
+                    "change": -0.4,
+                    "date": "2026-11-01",
+                    "value": 95.5
                 }
             },
             "concept": "esi",
-            "stale": true,
+            "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Apr 2026",
+            "last_period": "Nov 2026",
             "views": [
                 {
                     "label": "Level",
@@ -1278,12 +1274,12 @@
             "unit": "index, long-term average = 100",
             "title": "Economic sentiment indicator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-10-29",
+            "dataset_updated": "2026-11-27",
             "source_ref": "ei_bssi_m_r2"
         },
         {
             "geo": "LT",
-            "last_date": "2026-10-01",
+            "last_date": "2026-11-01",
             "first_date": "2001-05-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ei_bssi_m_r2?geo=LT&indic=BS-CSMCI-BAL&s_adj=SA&lang=en",
             "geo_name": "Lithuania",
@@ -1291,16 +1287,16 @@
             "notes": "",
             "latest": {
                 "level": {
-                    "change": -3.4,
-                    "date": "2026-10-01",
-                    "value": -3.2
+                    "change": 1.6,
+                    "date": "2026-11-01",
+                    "value": -1.4
                 }
             },
             "concept": "consumer_confidence",
             "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Oct 2026",
+            "last_period": "Nov 2026",
             "views": [
                 {
                     "label": "Level",
@@ -1314,12 +1310,12 @@
             "unit": "balance, %",
             "title": "Consumer confidence",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-10-29",
+            "dataset_updated": "2026-11-27",
             "source_ref": "ei_bssi_m_r2"
         },
         {
             "geo": "EA21",
-            "last_date": "2026-10-01",
+            "last_date": "2026-11-01",
             "first_date": "1985-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ei_bssi_m_r2?geo=EA21&indic=BS-CSMCI-BAL&s_adj=SA&lang=en",
             "geo_name": "Euro area",
@@ -1327,16 +1323,16 @@
             "notes": "",
             "latest": {
                 "level": {
-                    "change": -1.1,
-                    "date": "2026-10-01",
-                    "value": -17.9
+                    "change": 1,
+                    "date": "2026-11-01",
+                    "value": -16.9
                 }
             },
             "concept": "consumer_confidence",
             "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Oct 2026",
+            "last_period": "Nov 2026",
             "views": [
                 {
                     "label": "Level",
@@ -1350,7 +1346,7 @@
             "unit": "balance, %",
             "title": "Consumer confidence",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-10-29",
+            "dataset_updated": "2026-11-27",
             "source_ref": "ei_bssi_m_r2"
         },
         {
@@ -1942,7 +1938,7 @@
             "unit": "index, 2020 = 100",
             "title": "GDP deflator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-30",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -1988,7 +1984,7 @@
             "unit": "index, 2020 = 100",
             "title": "GDP deflator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-30",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -2034,7 +2030,7 @@
             "unit": "% of labour force",
             "title": "Unemployment rate",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-24",
             "source_ref": "une_rt_m"
         },
         {
@@ -2080,7 +2076,7 @@
             "unit": "% of labour force",
             "title": "Unemployment rate",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-24",
             "source_ref": "une_rt_m"
         },
         {
@@ -2126,7 +2122,7 @@
             "unit": "% of labour force",
             "title": "Unemployment rate",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-24",
             "source_ref": "une_rt_m"
         },
         {
@@ -2172,7 +2168,7 @@
             "unit": "% of labour force",
             "title": "Unemployment rate",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-24",
             "source_ref": "une_rt_m"
         },
         {
@@ -2218,7 +2214,7 @@
             "unit": "% of labour force under 25",
             "title": "Youth unemployment rate (under 25)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-24",
             "source_ref": "une_rt_m"
         },
         {
@@ -2264,7 +2260,7 @@
             "unit": "% of labour force under 25",
             "title": "Youth unemployment rate (under 25)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-24",
             "source_ref": "une_rt_m"
         },
         {
@@ -2632,7 +2628,7 @@
             "unit": "thousand persons",
             "title": "Employment (national accounts)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-30",
             "source_ref": "namq_10_pe"
         },
         {
@@ -2688,7 +2684,7 @@
             "unit": "thousand persons",
             "title": "Employment (national accounts)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-11-30",
             "source_ref": "namq_10_pe"
         },
         {
@@ -3204,5 +3200,5 @@
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-11-23T14:52:21.309"
+    "generated": "2026-11-30T11:27:14.528"
 }
