@@ -74,6 +74,7 @@
                     "value": 119.7129
                 }
             },
+            "new_data_since": "2026-11-16",
             "concept": "gdp_real",
             "stale": false,
             "group": "",
@@ -150,6 +151,7 @@
                     "value": 108.3667
                 }
             },
+            "new_data_since": "2026-11-16",
             "concept": "gdp_real",
             "stale": false,
             "group": "",
@@ -226,6 +228,7 @@
                     "value": 109.9431
                 }
             },
+            "new_data_since": "2026-11-16",
             "concept": "gdp_real",
             "stale": false,
             "group": "",
@@ -302,6 +305,7 @@
                     "value": 107.1274
                 }
             },
+            "new_data_since": "2026-11-16",
             "concept": "gdp_real",
             "stale": false,
             "group": "",
@@ -363,6 +367,7 @@
                     "value": 23431.2
                 }
             },
+            "new_data_since": "2026-11-16",
             "concept": "gdp_nominal",
             "stale": false,
             "group": "",
@@ -404,6 +409,7 @@
                     "value": 0.99
                 }
             },
+            "new_data_since": "",
             "concept": "gdp_contrib_hh",
             "stale": false,
             "group": "gdp_contrib",
@@ -440,6 +446,7 @@
                     "value": 0.02
                 }
             },
+            "new_data_since": "",
             "concept": "gdp_contrib_gov",
             "stale": false,
             "group": "gdp_contrib",
@@ -476,6 +483,7 @@
                     "value": 1.88
                 }
             },
+            "new_data_since": "",
             "concept": "gdp_contrib_inv",
             "stale": false,
             "group": "gdp_contrib",
@@ -512,6 +520,7 @@
                     "value": 0.02
                 }
             },
+            "new_data_since": "",
             "concept": "gdp_contrib_stocks",
             "stale": false,
             "group": "gdp_contrib",
@@ -548,6 +557,7 @@
                     "value": -1.36
                 }
             },
+            "new_data_since": "",
             "concept": "gdp_contrib_nx",
             "stale": false,
             "group": "gdp_contrib",
@@ -584,6 +594,7 @@
                     "value": -0.98
                 }
             },
+            "new_data_since": "2026-11-16",
             "concept": "gdp_contrib_total",
             "stale": false,
             "group": "gdp_contrib",
@@ -630,6 +641,7 @@
                     "value": 8451.6
                 }
             },
+            "new_data_since": "",
             "concept": "consumption_real",
             "stale": false,
             "group": "gdp_components",
@@ -686,6 +698,7 @@
                     "value": 3824.8
                 }
             },
+            "new_data_since": "",
             "concept": "investment_real",
             "stale": false,
             "group": "gdp_components",
@@ -742,6 +755,7 @@
                     "value": 13163.4
                 }
             },
+            "new_data_since": "",
             "concept": "exports_real",
             "stale": false,
             "group": "gdp_components",
@@ -798,6 +812,7 @@
                     "value": 12318.9
                 }
             },
+            "new_data_since": "",
             "concept": "imports_real",
             "stale": false,
             "group": "gdp_components",
@@ -859,6 +874,7 @@
                     "value": 135.0977
                 }
             },
+            "new_data_since": "2026-11-16",
             "concept": "industrial_production",
             "stale": false,
             "group": "",
@@ -925,6 +941,7 @@
                     "value": 98.07209
                 }
             },
+            "new_data_since": "2026-11-16",
             "concept": "industrial_production",
             "stale": false,
             "group": "",
@@ -991,6 +1008,7 @@
                     "value": 133.8867
                 }
             },
+            "new_data_since": "2026-11-14",
             "concept": "retail_trade",
             "stale": false,
             "group": "",
@@ -1057,6 +1075,7 @@
                     "value": 108.2292
                 }
             },
+            "new_data_since": "2026-11-14",
             "concept": "retail_trade",
             "stale": false,
             "group": "",
@@ -1113,6 +1132,7 @@
                     "value": 103.8
                 }
             },
+            "new_data_since": "2026-11-27",
             "concept": "esi",
             "stale": false,
             "group": "",
@@ -1159,6 +1179,7 @@
                     "value": 95.8
                 }
             },
+            "new_data_since": "2026-11-27",
             "concept": "esi",
             "stale": false,
             "group": "",
@@ -1205,6 +1226,7 @@
                     "value": 100.8
                 }
             },
+            "new_data_since": "2026-11-27",
             "concept": "esi",
             "stale": false,
             "group": "",
@@ -1251,6 +1273,7 @@
                     "value": 95.5
                 }
             },
+            "new_data_since": "2026-11-27",
             "concept": "esi",
             "stale": false,
             "group": "",
@@ -1292,6 +1315,7 @@
                     "value": -1.4
                 }
             },
+            "new_data_since": "2026-11-27",
             "concept": "consumer_confidence",
             "stale": false,
             "group": "",
@@ -1328,6 +1352,7 @@
                     "value": -16.9
                 }
             },
+            "new_data_since": "2026-11-27",
             "concept": "consumer_confidence",
             "stale": false,
             "group": "",
@@ -1374,6 +1399,7 @@
                     "value": 106.43
                 }
             },
+            "new_data_since": "2026-11-04",
             "concept": "hicp",
             "stale": false,
             "group": "",
@@ -1430,6 +1456,7 @@
                     "value": 104.8
                 }
             },
+            "new_data_since": "2026-11-04",
             "concept": "hicp",
             "stale": false,
             "group": "",
@@ -1486,6 +1513,7 @@
                     "value": 103.96
                 }
             },
+            "new_data_since": "2026-11-04",
             "concept": "hicp",
             "stale": false,
             "group": "",
@@ -1542,6 +1570,7 @@
                     "value": 104.74
                 }
             },
+            "new_data_since": "2026-11-04",
             "concept": "hicp",
             "stale": false,
             "group": "",
@@ -1593,6 +1622,7 @@
                     "value": 104.67
                 }
             },
+            "new_data_since": "2026-11-04",
             "concept": "hicp_core",
             "stale": false,
             "group": "hicp_components",
@@ -1639,6 +1669,7 @@
                     "value": 103.66
                 }
             },
+            "new_data_since": "2026-11-04",
             "concept": "hicp_core",
             "stale": false,
             "group": "hicp_components",
@@ -1685,6 +1716,7 @@
                     "value": 107.92
                 }
             },
+            "new_data_since": "2026-11-04",
             "concept": "hicp_services",
             "stale": false,
             "group": "hicp_components",
@@ -1731,6 +1763,7 @@
                     "value": 104.33
                 }
             },
+            "new_data_since": "2026-11-04",
             "concept": "hicp_services",
             "stale": false,
             "group": "hicp_components",
@@ -1777,6 +1810,7 @@
                     "value": 101.52
                 }
             },
+            "new_data_since": "2026-11-04",
             "concept": "hicp_goods",
             "stale": false,
             "group": "hicp_components",
@@ -1823,6 +1857,7 @@
                     "value": 101.3
                 }
             },
+            "new_data_since": "2026-11-04",
             "concept": "hicp_food",
             "stale": false,
             "group": "hicp_components",
@@ -1869,6 +1904,7 @@
                     "value": 128.61
                 }
             },
+            "new_data_since": "2026-11-04",
             "concept": "hicp_energy",
             "stale": false,
             "group": "hicp_components",
@@ -1915,6 +1951,7 @@
                     "value": 153.375
                 }
             },
+            "new_data_since": "2026-11-16",
             "concept": "gdp_deflator",
             "stale": false,
             "group": "",
@@ -1961,6 +1998,7 @@
                     "value": 122.812
                 }
             },
+            "new_data_since": "2026-11-16",
             "concept": "gdp_deflator",
             "stale": false,
             "group": "",
@@ -2007,6 +2045,7 @@
                     "value": 6.2
                 }
             },
+            "new_data_since": "2026-11-05",
             "concept": "unemp_rate",
             "stale": false,
             "group": "",
@@ -2053,6 +2092,7 @@
                     "value": 6.5
                 }
             },
+            "new_data_since": "2026-11-05",
             "concept": "unemp_rate",
             "stale": false,
             "group": "",
@@ -2099,6 +2139,7 @@
                     "value": 7.3
                 }
             },
+            "new_data_since": "2026-11-05",
             "concept": "unemp_rate",
             "stale": false,
             "group": "",
@@ -2145,6 +2186,7 @@
                     "value": 8
                 }
             },
+            "new_data_since": "2026-11-05",
             "concept": "unemp_rate",
             "stale": false,
             "group": "",
@@ -2191,6 +2233,7 @@
                     "value": 14
                 }
             },
+            "new_data_since": "2026-11-05",
             "concept": "youth_unemp_rate",
             "stale": false,
             "group": "",
@@ -2237,6 +2280,7 @@
                     "value": 15.4
                 }
             },
+            "new_data_since": "2026-11-05",
             "concept": "youth_unemp_rate",
             "stale": false,
             "group": "",
@@ -2278,6 +2322,7 @@
                     "value": 6.4
                 }
             },
+            "new_data_since": "2026-11-06",
             "concept": "unemp_rate_q",
             "stale": false,
             "group": "",
@@ -2319,6 +2364,7 @@
                     "value": 99
                 }
             },
+            "new_data_since": "2026-11-06",
             "concept": "unemployed_q",
             "stale": false,
             "group": "",
@@ -2365,6 +2411,7 @@
                     "value": 80.3
                 }
             },
+            "new_data_since": "2026-11-06",
             "concept": "emp_rate",
             "stale": false,
             "group": "",
@@ -2411,6 +2458,7 @@
                     "value": 75.9
                 }
             },
+            "new_data_since": "2026-11-06",
             "concept": "emp_rate",
             "stale": false,
             "group": "",
@@ -2457,6 +2505,7 @@
                     "value": 78.3
                 }
             },
+            "new_data_since": "2026-11-06",
             "concept": "emp_rate",
             "stale": false,
             "group": "",
@@ -2503,6 +2552,7 @@
                     "value": 81.9
                 }
             },
+            "new_data_since": "2026-11-06",
             "concept": "emp_rate",
             "stale": false,
             "group": "",
@@ -2549,6 +2599,7 @@
                     "value": 86
                 }
             },
+            "new_data_since": "2026-11-06",
             "concept": "act_rate",
             "stale": false,
             "group": "",
@@ -2600,6 +2651,7 @@
                     "value": 1491.69
                 }
             },
+            "new_data_since": "2026-11-16",
             "concept": "employment",
             "stale": false,
             "group": "",
@@ -2656,6 +2708,7 @@
                     "value": 176547.1
                 }
             },
+            "new_data_since": "2026-11-16",
             "concept": "employment",
             "stale": false,
             "group": "",
@@ -2702,6 +2755,7 @@
                     "value": 2.3
                 }
             },
+            "new_data_since": "2026-09-15",
             "concept": "jvr",
             "stale": true,
             "group": "",
@@ -2738,6 +2792,7 @@
                     "value": 2.1
                 }
             },
+            "new_data_since": "2026-11-19",
             "concept": "jvr",
             "stale": false,
             "group": "",
@@ -2774,6 +2829,7 @@
                     "value": 2.2
                 }
             },
+            "new_data_since": "2026-09-15",
             "concept": "jvr",
             "stale": true,
             "group": "",
@@ -2810,6 +2866,7 @@
                     "value": 1.6
                 }
             },
+            "new_data_since": "2026-09-15",
             "concept": "jvr",
             "stale": true,
             "group": "",
@@ -2851,6 +2908,7 @@
                     "value": 31894
                 }
             },
+            "new_data_since": "2026-09-15",
             "concept": "vacancies",
             "stale": true,
             "group": "",
@@ -2902,6 +2960,7 @@
                     "value": 36021
                 }
             },
+            "new_data_since": "2026-11-20",
             "concept": "vacancies_m",
             "stale": false,
             "group": "",
@@ -2953,6 +3012,7 @@
                     "value": 2616
                 }
             },
+            "new_data_since": "2026-09-16",
             "concept": "wages",
             "stale": false,
             "group": "",
@@ -2999,6 +3059,7 @@
                     "value": 2608.7
                 }
             },
+            "new_data_since": "2026-11-13",
             "concept": "wages_m",
             "stale": false,
             "group": "",
@@ -3045,6 +3106,7 @@
                     "value": 185.3
                 }
             },
+            "new_data_since": "2026-09-16",
             "concept": "lci",
             "stale": false,
             "group": "",
@@ -3091,6 +3153,7 @@
                     "value": 124.7
                 }
             },
+            "new_data_since": "2026-11-19",
             "concept": "lci",
             "stale": false,
             "group": "",
@@ -3132,6 +3195,7 @@
                     "value": 0.3157822
                 }
             },
+            "new_data_since": "2026-09-15",
             "concept": "vu_ratio",
             "stale": true,
             "group": "",
@@ -3173,6 +3237,7 @@
                     "value": 2489.69
                 }
             },
+            "new_data_since": "2026-09-16",
             "concept": "real_wages",
             "stale": false,
             "group": "",
@@ -3200,5 +3265,5 @@
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-11-30T12:18:16.613"
+    "generated": "2026-11-30T13:12:24.873"
 }

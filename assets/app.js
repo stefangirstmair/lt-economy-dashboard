@@ -129,21 +129,27 @@ async function renderOverview(root) {
     state.charts.push({ node: tile.querySelector(".spark"), draw: (n) => drawSpark(n, t) });
   }
 
-  // latest releases + data status
+  // latest releases + data status: newest Lithuanian figures first (new_data_since: the day the series'
+  // current last period first appeared; dataset_updated as fallback for catalogues built before that field)
+  const since = (s) => s.new_data_since ?? s.dataset_updated ?? "";
   const recent = [...state.catalogue.series]
     .filter((s) => s.geo === "LT" && s.group !== "gdp_contrib")
-    .sort((a, b) => (b.dataset_updated ?? "").localeCompare(a.dataset_updated ?? "") || b.last_date.localeCompare(a.last_date))
+    .sort((a, b) => since(b).localeCompare(since(a)) || b.last_date.localeCompare(a.last_date))
     .slice(0, 13);
   const rel = el("ul", { class: "releases" }, recent.map((s) => {
     const vm = viewMeta(s.id, s.default_view), L = s.latest[s.default_view];
-    return el("li", {},
-      el("span", {}, s.title),
+    const target = CARD_OF.get(s.id);
+    const kids = [el("span", {}, s.title),
       el("span", { class: "when" }, s.last_period),
-      el("span", { class: "val" }, `${fmt(L?.value, vm.unit)}${unitSuffix(vm.unit)}`));
+      el("span", { class: "val" }, `${fmt(L?.value, vm.unit)}${unitSuffix(vm.unit)}`)];
+    const title = since(s) ? `New data on ${dayLabel(since(s))}` : null;
+    return el("li", { title }, target
+      ? el("a", { href: `#${target}`, onclick: (ev) => { ev.preventDefault(); goToCard(target); } }, kids)
+      : kids);
   }));
   sec.append(el("div", { class: "two-col" },
     el("div", { class: "card" }, el("h3", {}, "Recently updated"),
-      el("p", { class: "subtitle" }, "Lithuanian series, by the source's last update"), rel),
+      el("p", { class: "subtitle" }, "Lithuanian series, newest figures first. Click to see the chart"), rel),
     calendarCard()));
   root.append(sec);
 }
@@ -218,6 +224,37 @@ async function drawSpark(node, t) {
   }));
 }
 
+// ── chart anchors: each card gets an id; a series links to the first card that shows it ───────────────
+const CARD_OF = new Map();          // series id → card element id
+const dayLabel = (iso) => { const d = utc(iso); return `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
+
+function cardSeriesIds(c) {
+  if (c.concept) return state.catalogue.series.filter((s) => s.concept === c.concept).map((s) => s.id);
+  return [...(c.series ?? []), ...(c.bars ?? []), c.total, c.x, c.y].filter((s) => s?.id).map((s) => s.id);
+}
+
+function indexCards() {
+  const used = new Set();
+  for (const sec of SECTIONS) for (const c of sec.charts) {
+    if (c.type === "subhead") continue;
+    const base = "chart-" + (c.title ?? c.type ?? "").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    let id = base;
+    for (let k = 2; used.has(id); k++) id = `${base}-${k}`;
+    used.add(id);
+    c._anchor = id;
+    for (const sid of cardSeriesIds(c)) if (!CARD_OF.has(sid)) CARD_OF.set(sid, id);
+  }
+}
+
+function goToCard(id) {
+  const card = document.getElementById(id);
+  if (!card) return;
+  history.replaceState(null, "", `#${id}`);
+  card.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+  card.classList.remove("flash"); void card.offsetWidth; card.classList.add("flash");
+  setTimeout(() => card.classList.remove("flash"), 1700);
+}
+
 // ── sections ─────────────────────────────────────────────────────────────────
 function renderSections(root) {
   for (const sec of SECTIONS) {
@@ -232,7 +269,7 @@ function renderSections(root) {
         continue;
       }
       const card = buildCard(c);
-      if (card) grid.append(card);
+      if (card) { if (c._anchor) card.id = c._anchor; grid.append(card); }
     }
     s.append(grid);
     root.append(s);
@@ -609,12 +646,14 @@ async function main() {
     } catch (e) { console.warn("models.js not loaded:", e); }
   }
   root.replaceChildren();
+  indexCards();
   await renderOverview(root);
   renderSections(root);
   renderChrome();
   setupTheme();
   rerenderAll();
   if (HASH_INFO[location.hash]) openInfo(HASH_INFO[location.hash]);
+  else if (location.hash.startsWith("#chart-")) requestAnimationFrame(() => goToCard(location.hash.slice(1)));
 
   let t;
   let lastW = window.innerWidth;
