@@ -199,9 +199,7 @@ table.data thead th { position: sticky; top: 0; background: var(--surface-2); co
 @media (max-width: 900px) { .two-col { grid-template-columns: minmax(0, 1fr); } }
 ul.releases { list-style: none; margin: 0; padding: 0; }
 ul.releases li { border-bottom: 1px solid var(--grid); font-size: 14px; }
-ul.releases li, ul.releases li > a { display: grid; grid-template-columns: 1fr auto auto; gap: 12px; padding: 6px 0; }
-ul.releases li:has(> a) { display: block; padding: 0; }
-ul.releases li > a { color: inherit; text-decoration: none; padding: 6px 4px; margin: 0 -4px; border-radius: 4px; }
+ul.releases li > a { display: grid; grid-template-columns: 1fr auto auto; gap: 12px; color: inherit; text-decoration: none; padding: 6px 4px; margin: 0 -4px; border-radius: 4px; }
 ul.releases li > a:hover, ul.releases li > a:focus-visible { background: var(--surface-2); }
 ul.releases li > a:hover span:first-child { color: var(--brand); text-decoration: underline; text-underline-offset: 2px; }
 ul.releases .when { color: var(--text-3); font-size: 13px; }

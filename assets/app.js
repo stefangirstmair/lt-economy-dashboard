@@ -133,19 +133,18 @@ async function renderOverview(root) {
   // current last period first appeared; dataset_updated as fallback for catalogues built before that field)
   const since = (s) => s.new_data_since ?? s.dataset_updated ?? "";
   const recent = [...state.catalogue.series]
-    .filter((s) => s.geo === "LT" && s.group !== "gdp_contrib")
+    .filter((s) => s.geo === "LT" && s.group !== "gdp_contrib" && CARD_OF.has(s.id))   // only series with a chart
     .sort((a, b) => since(b).localeCompare(since(a)) || b.last_date.localeCompare(a.last_date))
     .slice(0, 13);
   const rel = el("ul", { class: "releases" }, recent.map((s) => {
     const vm = viewMeta(s.id, s.default_view), L = s.latest[s.default_view];
     const target = CARD_OF.get(s.id);
-    const kids = [el("span", {}, s.title),
-      el("span", { class: "when" }, s.last_period),
-      el("span", { class: "val" }, `${fmt(L?.value, vm.unit)}${unitSuffix(vm.unit)}`)];
     const title = since(s) ? `New data on ${dayLabel(since(s))}` : null;
-    return el("li", { title }, target
-      ? el("a", { href: `#${target}`, onclick: (ev) => { ev.preventDefault(); goToCard(target); } }, kids)
-      : kids);
+    return el("li", { title },
+      el("a", { href: `#${target}`, onclick: (ev) => { ev.preventDefault(); goToCard(target); } },
+        el("span", {}, s.title),
+        el("span", { class: "when" }, s.last_period),
+        el("span", { class: "val" }, `${fmt(L?.value, vm.unit)}${unitSuffix(vm.unit)}`)));
   }));
   sec.append(el("div", { class: "two-col" },
     el("div", { class: "card" }, el("h3", {}, "Recently updated"),
