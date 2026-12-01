@@ -1196,7 +1196,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-28",
+            "dataset_updated": "2026-12-01",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -1263,7 +1263,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-28",
+            "dataset_updated": "2026-12-01",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -1903,7 +1903,7 @@
         },
         {
             "geo": "LT",
-            "last_date": "2026-10-01",
+            "last_date": "2026-11-01",
             "first_date": "1996-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=LT&coicop18=TOTAL&unit=I25&lang=en",
             "geo_name": "Lithuania",
@@ -1911,27 +1911,27 @@
             "notes": "Harmonised index of consumer prices, all items, not seasonally adjusted.",
             "latest": {
                 "pop": {
-                    "change": -0.797635,
-                    "date": "2026-10-01",
-                    "value": 0.08463419
+                    "change": 0.3005955,
+                    "date": "2026-11-01",
+                    "value": 0.3852297
                 },
                 "yoy": {
-                    "change": -0.016031,
-                    "date": "2026-10-01",
-                    "value": 6.069364
+                    "change": -0.003644,
+                    "date": "2026-11-01",
+                    "value": 6.06572
                 },
                 "level": {
-                    "change": 0.09,
-                    "date": "2026-10-01",
-                    "value": 106.43
+                    "change": 0.41,
+                    "date": "2026-11-01",
+                    "value": 106.84
                 }
             },
-            "new_data_since": "2026-11-04",
+            "new_data_since": "2026-12-01",
             "concept": "hicp",
             "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Oct 2026",
+            "last_period": "Nov 2026",
             "views": [
                 {
                     "label": "% change, y/y",
@@ -1955,12 +1955,12 @@
             "unit": "index, 2025 = 100",
             "title": "HICP inflation",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-18",
+            "dataset_updated": "2026-12-01",
             "source_ref": "prc_hicp_minr"
         },
         {
             "geo": "EA21",
-            "last_date": "2026-10-01",
+            "last_date": "2026-11-01",
             "first_date": "1999-12-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=EA21&coicop18=TOTAL&unit=I25&lang=en",
             "geo_name": "Euro area",
@@ -1968,27 +1968,27 @@
             "notes": "Harmonised index of consumer prices, all items, not seasonally adjusted.",
             "latest": {
                 "pop": {
-                    "change": -0.1474576,
-                    "date": "2026-10-01",
-                    "value": 0.4601227
+                    "change": -1.080352,
+                    "date": "2026-11-01",
+                    "value": -0.620229
                 },
                 "yoy": {
-                    "change": 0.249835,
-                    "date": "2026-10-01",
-                    "value": 4.030177
+                    "change": -0.346752,
+                    "date": "2026-11-01",
+                    "value": 3.683425
                 },
                 "level": {
-                    "change": 0.48,
-                    "date": "2026-10-01",
-                    "value": 104.8
+                    "change": -0.65,
+                    "date": "2026-11-01",
+                    "value": 104.15
                 }
             },
-            "new_data_since": "2026-11-04",
+            "new_data_since": "2026-12-01",
             "concept": "hicp",
             "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Oct 2026",
+            "last_period": "Nov 2026",
             "views": [
                 {
                     "label": "% change, y/y",
@@ -2012,12 +2012,12 @@
             "unit": "index, 2025 = 100",
             "title": "HICP inflation",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-18",
+            "dataset_updated": "2026-12-01",
             "source_ref": "prc_hicp_minr"
         },
         {
             "geo": "LV",
-            "last_date": "2026-10-01",
+            "last_date": "2026-11-01",
             "first_date": "1996-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=LV&coicop18=TOTAL&unit=I25&lang=en",
             "geo_name": "Latvia",
@@ -2025,27 +2025,27 @@
             "notes": "Harmonised index of consumer prices, all items, not seasonally adjusted.",
             "latest": {
                 "pop": {
-                    "change": 0.1348005,
-                    "date": "2026-10-01",
-                    "value": 0.2990835
+                    "change": -0.5010843,
+                    "date": "2026-11-01",
+                    "value": -0.2020008
                 },
                 "yoy": {
-                    "change": 0.052019,
-                    "date": "2026-10-01",
-                    "value": 3.063349
+                    "change": 0.139675,
+                    "date": "2026-11-01",
+                    "value": 3.203024
                 },
                 "level": {
-                    "change": 0.31,
-                    "date": "2026-10-01",
-                    "value": 103.96
+                    "change": -0.21,
+                    "date": "2026-11-01",
+                    "value": 103.75
                 }
             },
-            "new_data_since": "2026-11-04",
+            "new_data_since": "2026-12-01",
             "concept": "hicp",
             "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Oct 2026",
+            "last_period": "Nov 2026",
             "views": [
                 {
                     "label": "% change, y/y",
@@ -2069,12 +2069,12 @@
             "unit": "index, 2025 = 100",
             "title": "HICP inflation",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-18",
+            "dataset_updated": "2026-12-01",
             "source_ref": "prc_hicp_minr"
         },
         {
             "geo": "EE",
-            "last_date": "2026-10-01",
+            "last_date": "2026-11-01",
             "first_date": "1996-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=EE&coicop18=TOTAL&unit=I25&lang=en",
             "geo_name": "Estonia",
@@ -2082,27 +2082,27 @@
             "notes": "Harmonised index of consumer prices, all items, not seasonally adjusted.",
             "latest": {
                 "pop": {
-                    "change": -0.0615287,
-                    "date": "2026-10-01",
-                    "value": 0.5664906
+                    "change": -0.3564467,
+                    "date": "2026-11-01",
+                    "value": 0.2100439
                 },
                 "yoy": {
-                    "change": 0.491832,
-                    "date": "2026-10-01",
-                    "value": 3.610644
+                    "change": 0.723352,
+                    "date": "2026-11-01",
+                    "value": 4.333996
                 },
                 "level": {
-                    "change": 0.59,
-                    "date": "2026-10-01",
-                    "value": 104.74
+                    "change": 0.22,
+                    "date": "2026-11-01",
+                    "value": 104.96
                 }
             },
-            "new_data_since": "2026-11-04",
+            "new_data_since": "2026-12-01",
             "concept": "hicp",
             "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Oct 2026",
+            "last_period": "Nov 2026",
             "views": [
                 {
                     "label": "% change, y/y",
@@ -2126,12 +2126,12 @@
             "unit": "index, 2025 = 100",
             "title": "HICP inflation",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-18",
+            "dataset_updated": "2026-12-01",
             "source_ref": "prc_hicp_minr"
         },
         {
             "geo": "LT",
-            "last_date": "2026-10-01",
+            "last_date": "2026-11-01",
             "first_date": "1996-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=LT&coicop18=TOT_X_NRG_FOOD&unit=I25&lang=en",
             "geo_name": "Lithuania",
@@ -2139,22 +2139,22 @@
             "notes": "",
             "latest": {
                 "yoy": {
-                    "change": -0.101422,
-                    "date": "2026-10-01",
-                    "value": 3.756939
+                    "change": -0.253723,
+                    "date": "2026-11-01",
+                    "value": 3.503216
                 },
                 "level": {
-                    "change": -0.04,
-                    "date": "2026-10-01",
-                    "value": 104.67
+                    "change": -0.08,
+                    "date": "2026-11-01",
+                    "value": 104.59
                 }
             },
-            "new_data_since": "2026-11-04",
+            "new_data_since": "2026-12-01",
             "concept": "hicp_core",
             "stale": false,
             "group": "hicp_components",
             "freq": "M",
-            "last_period": "Oct 2026",
+            "last_period": "Nov 2026",
             "views": [
                 {
                     "label": "% change, y/y",
@@ -2173,12 +2173,12 @@
             "unit": "index, 2025 = 100",
             "title": "Core inflation (excl. energy, food, alcohol, tobacco)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-18",
+            "dataset_updated": "2026-12-01",
             "source_ref": "prc_hicp_minr"
         },
         {
             "geo": "EA21",
-            "last_date": "2026-10-01",
+            "last_date": "2026-11-01",
             "first_date": "1999-12-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=EA21&coicop18=TOT_X_NRG_FOOD&unit=I25&lang=en",
             "geo_name": "Euro area",
@@ -2186,22 +2186,22 @@
             "notes": "",
             "latest": {
                 "yoy": {
-                    "change": 0.06231,
-                    "date": "2026-10-01",
-                    "value": 2.572729
+                    "change": -0.185144,
+                    "date": "2026-11-01",
+                    "value": 2.387585
                 },
                 "level": {
-                    "change": 0.35,
-                    "date": "2026-10-01",
-                    "value": 103.66
+                    "change": -0.74,
+                    "date": "2026-11-01",
+                    "value": 102.92
                 }
             },
-            "new_data_since": "2026-11-04",
+            "new_data_since": "2026-12-01",
             "concept": "hicp_core",
             "stale": false,
             "group": "hicp_components",
             "freq": "M",
-            "last_period": "Oct 2026",
+            "last_period": "Nov 2026",
             "views": [
                 {
                     "label": "% change, y/y",
@@ -2220,12 +2220,12 @@
             "unit": "index, 2025 = 100",
             "title": "Core inflation (excl. energy, food, alcohol, tobacco)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-18",
+            "dataset_updated": "2026-12-01",
             "source_ref": "prc_hicp_minr"
         },
         {
             "geo": "LT",
-            "last_date": "2026-10-01",
+            "last_date": "2026-11-01",
             "first_date": "1996-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=LT&coicop18=SERV&unit=I25&lang=en",
             "geo_name": "Lithuania",
@@ -2233,22 +2233,22 @@
             "notes": "",
             "latest": {
                 "yoy": {
-                    "change": -0.220069,
-                    "date": "2026-10-01",
-                    "value": 6.71413
+                    "change": -0.542634,
+                    "date": "2026-11-01",
+                    "value": 6.171496
                 },
                 "level": {
-                    "change": -0.8,
-                    "date": "2026-10-01",
-                    "value": 107.92
+                    "change": -0.57,
+                    "date": "2026-11-01",
+                    "value": 107.35
                 }
             },
-            "new_data_since": "2026-11-04",
+            "new_data_since": "2026-12-01",
             "concept": "hicp_services",
             "stale": false,
             "group": "hicp_components",
             "freq": "M",
-            "last_period": "Oct 2026",
+            "last_period": "Nov 2026",
             "views": [
                 {
                     "label": "% change, y/y",
@@ -2267,12 +2267,12 @@
             "unit": "index, 2025 = 100",
             "title": "Services",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-18",
+            "dataset_updated": "2026-12-01",
             "source_ref": "prc_hicp_minr"
         },
         {
             "geo": "EA21",
-            "last_date": "2026-10-01",
+            "last_date": "2026-11-01",
             "first_date": "1999-12-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=EA21&coicop18=SERV&unit=I25&lang=en",
             "geo_name": "Euro area",
@@ -2280,22 +2280,22 @@
             "notes": "",
             "latest": {
                 "yoy": {
-                    "change": 0.064819,
-                    "date": "2026-10-01",
-                    "value": 3.307258
+                    "change": -0.233099,
+                    "date": "2026-11-01",
+                    "value": 3.074159
                 },
                 "level": {
-                    "change": 0.21,
-                    "date": "2026-10-01",
-                    "value": 104.33
+                    "change": -1.06,
+                    "date": "2026-11-01",
+                    "value": 103.27
                 }
             },
-            "new_data_since": "2026-11-04",
+            "new_data_since": "2026-12-01",
             "concept": "hicp_services",
             "stale": false,
             "group": "hicp_components",
             "freq": "M",
-            "last_period": "Oct 2026",
+            "last_period": "Nov 2026",
             "views": [
                 {
                     "label": "% change, y/y",
@@ -2314,12 +2314,12 @@
             "unit": "index, 2025 = 100",
             "title": "Services",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-18",
+            "dataset_updated": "2026-12-01",
             "source_ref": "prc_hicp_minr"
         },
         {
             "geo": "LT",
-            "last_date": "2026-10-01",
+            "last_date": "2026-11-01",
             "first_date": "1996-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=LT&coicop18=IGD_NNRG&unit=I25&lang=en",
             "geo_name": "Lithuania",
@@ -2327,22 +2327,22 @@
             "notes": "",
             "latest": {
                 "yoy": {
-                    "change": 0.0546244,
-                    "date": "2026-10-01",
-                    "value": 0.8643815
+                    "change": 0.0664037,
+                    "date": "2026-11-01",
+                    "value": 0.9307852
                 },
                 "level": {
-                    "change": 0.68,
-                    "date": "2026-10-01",
-                    "value": 101.52
+                    "change": 0.41,
+                    "date": "2026-11-01",
+                    "value": 101.93
                 }
             },
-            "new_data_since": "2026-11-04",
+            "new_data_since": "2026-12-01",
             "concept": "hicp_goods",
             "stale": false,
             "group": "hicp_components",
             "freq": "M",
-            "last_period": "Oct 2026",
+            "last_period": "Nov 2026",
             "views": [
                 {
                     "label": "% change, y/y",
@@ -2361,12 +2361,12 @@
             "unit": "index, 2025 = 100",
             "title": "Non-energy industrial goods",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-18",
+            "dataset_updated": "2026-12-01",
             "source_ref": "prc_hicp_minr"
         },
         {
             "geo": "LT",
-            "last_date": "2026-10-01",
+            "last_date": "2026-11-01",
             "first_date": "1996-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=LT&coicop18=FOOD&unit=I25&lang=en",
             "geo_name": "Lithuania",
@@ -2374,22 +2374,22 @@
             "notes": "",
             "latest": {
                 "yoy": {
-                    "change": 0.2390588,
-                    "date": "2026-10-01",
-                    "value": 0.7358791
+                    "change": 1.593638,
+                    "date": "2026-11-01",
+                    "value": 2.329517
                 },
                 "level": {
-                    "change": 0.16,
-                    "date": "2026-10-01",
-                    "value": 101.3
+                    "change": 1.49,
+                    "date": "2026-11-01",
+                    "value": 102.79
                 }
             },
-            "new_data_since": "2026-11-04",
+            "new_data_since": "2026-12-01",
             "concept": "hicp_food",
             "stale": false,
             "group": "hicp_components",
             "freq": "M",
-            "last_period": "Oct 2026",
+            "last_period": "Nov 2026",
             "views": [
                 {
                     "label": "% change, y/y",
@@ -2408,12 +2408,12 @@
             "unit": "index, 2025 = 100",
             "title": "Food, alcohol and tobacco",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-18",
+            "dataset_updated": "2026-12-01",
             "source_ref": "prc_hicp_minr"
         },
         {
             "geo": "LT",
-            "last_date": "2026-10-01",
+            "last_date": "2026-11-01",
             "first_date": "1996-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=LT&coicop18=NRG&unit=I25&lang=en",
             "geo_name": "Lithuania",
@@ -2421,22 +2421,22 @@
             "notes": "",
             "latest": {
                 "yoy": {
-                    "change": -0.379,
-                    "date": "2026-10-01",
-                    "value": 32.61497
+                    "change": -3.34594,
+                    "date": "2026-11-01",
+                    "value": 29.26903
                 },
                 "level": {
-                    "change": 0.59,
-                    "date": "2026-10-01",
-                    "value": 128.61
+                    "change": 0.31,
+                    "date": "2026-11-01",
+                    "value": 128.92
                 }
             },
-            "new_data_since": "2026-11-04",
+            "new_data_since": "2026-12-01",
             "concept": "hicp_energy",
             "stale": false,
             "group": "hicp_components",
             "freq": "M",
-            "last_period": "Oct 2026",
+            "last_period": "Nov 2026",
             "views": [
                 {
                     "label": "% change, y/y",
@@ -2455,7 +2455,7 @@
             "unit": "index, 2025 = 100",
             "title": "Energy",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-18",
+            "dataset_updated": "2026-12-01",
             "source_ref": "prc_hicp_minr"
         },
         {
@@ -3207,7 +3207,7 @@
             "unit": "thousand persons",
             "title": "Employment (national accounts)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-30",
+            "dataset_updated": "2026-12-01",
             "source_ref": "namq_10_pe"
         },
         {
@@ -3264,7 +3264,7 @@
             "unit": "thousand persons",
             "title": "Employment (national accounts)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-30",
+            "dataset_updated": "2026-12-01",
             "source_ref": "namq_10_pe"
         },
         {
@@ -3792,5 +3792,5 @@
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-12-01T07:51:56.336"
+    "generated": "2026-12-01T10:38:29.317"
 }
