@@ -396,257 +396,35 @@
         },
         {
             "geo": "LT",
-            "last_date": "2026-04-01",
-            "first_date": "1996-04-01",
-            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?geo=LT&s_adj=SCA&unit=CON_PPCH_PRE&lang=en&na_item=P31_S14_S15",
-            "geo_name": "Lithuania",
-            "id": "gdp_contrib_hh.LT",
-            "notes": "",
-            "latest": {
-                "level": {
-                    "change": 0.72,
-                    "date": "2026-04-01",
-                    "value": 0.99
-                }
-            },
-            "new_data_since": "",
-            "concept": "gdp_contrib_hh",
-            "stale": false,
-            "group": "gdp_contrib",
-            "freq": "Q",
-            "last_period": "2026 Q2",
-            "views": [
-                {
-                    "label": "Level",
-                    "id": "level",
-                    "unit": "pp of GDP growth, q/q"
-                }
-            ],
-            "source": "eurostat",
-            "section": "growth",
-            "default_view": "level",
-            "unit": "pp of GDP growth, q/q",
-            "title": "Household consumption",
-            "source_name": "Eurostat",
-            "dataset_updated": "2026-11-30",
-            "source_ref": "namq_10_gdp"
-        },
-        {
-            "geo": "LT",
-            "last_date": "2026-04-01",
-            "first_date": "1996-04-01",
-            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?geo=LT&s_adj=SCA&unit=CON_PPCH_PRE&lang=en&na_item=P3_S13",
-            "geo_name": "Lithuania",
-            "id": "gdp_contrib_gov.LT",
-            "notes": "",
-            "latest": {
-                "level": {
-                    "change": -0.07,
-                    "date": "2026-04-01",
-                    "value": 0.02
-                }
-            },
-            "new_data_since": "",
-            "concept": "gdp_contrib_gov",
-            "stale": false,
-            "group": "gdp_contrib",
-            "freq": "Q",
-            "last_period": "2026 Q2",
-            "views": [
-                {
-                    "label": "Level",
-                    "id": "level",
-                    "unit": "pp of GDP growth, q/q"
-                }
-            ],
-            "source": "eurostat",
-            "section": "growth",
-            "default_view": "level",
-            "unit": "pp of GDP growth, q/q",
-            "title": "Government consumption",
-            "source_name": "Eurostat",
-            "dataset_updated": "2026-11-30",
-            "source_ref": "namq_10_gdp"
-        },
-        {
-            "geo": "LT",
-            "last_date": "2026-04-01",
-            "first_date": "1996-04-01",
-            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?geo=LT&s_adj=SCA&unit=CON_PPCH_PRE&lang=en&na_item=P51G",
-            "geo_name": "Lithuania",
-            "id": "gdp_contrib_inv.LT",
-            "notes": "",
-            "latest": {
-                "level": {
-                    "change": 2.97,
-                    "date": "2026-04-01",
-                    "value": 1.88
-                }
-            },
-            "new_data_since": "",
-            "concept": "gdp_contrib_inv",
-            "stale": false,
-            "group": "gdp_contrib",
-            "freq": "Q",
-            "last_period": "2026 Q2",
-            "views": [
-                {
-                    "label": "Level",
-                    "id": "level",
-                    "unit": "pp of GDP growth, q/q"
-                }
-            ],
-            "source": "eurostat",
-            "section": "growth",
-            "default_view": "level",
-            "unit": "pp of GDP growth, q/q",
-            "title": "Fixed investment",
-            "source_name": "Eurostat",
-            "dataset_updated": "2026-11-30",
-            "source_ref": "namq_10_gdp"
-        },
-        {
-            "geo": "LT",
-            "last_date": "2026-04-01",
-            "first_date": "1996-04-01",
-            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?geo=LT&s_adj=SCA&unit=CON_PPCH_PRE&lang=en&na_item=P52_P53",
-            "geo_name": "Lithuania",
-            "id": "gdp_contrib_stocks.LT",
-            "notes": "",
-            "latest": {
-                "level": {
-                    "change": -1.08,
-                    "date": "2026-04-01",
-                    "value": 0.02
-                }
-            },
-            "new_data_since": "",
-            "concept": "gdp_contrib_stocks",
-            "stale": false,
-            "group": "gdp_contrib",
-            "freq": "Q",
-            "last_period": "2026 Q2",
-            "views": [
-                {
-                    "label": "Level",
-                    "id": "level",
-                    "unit": "pp of GDP growth, q/q"
-                }
-            ],
-            "source": "eurostat",
-            "section": "growth",
-            "default_view": "level",
-            "unit": "pp of GDP growth, q/q",
-            "title": "Inventories",
-            "source_name": "Eurostat",
-            "dataset_updated": "2026-11-30",
-            "source_ref": "namq_10_gdp"
-        },
-        {
-            "geo": "LT",
-            "last_date": "2026-04-01",
-            "first_date": "1996-04-01",
-            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?geo=LT&s_adj=SCA&unit=CON_PPCH_PRE&lang=en&na_item=P6X7",
-            "geo_name": "Lithuania",
-            "id": "gdp_contrib_nx.LT",
-            "notes": "",
-            "latest": {
-                "level": {
-                    "change": -0.81,
-                    "date": "2026-04-01",
-                    "value": -1.36
-                }
-            },
-            "new_data_since": "",
-            "concept": "gdp_contrib_nx",
-            "stale": false,
-            "group": "gdp_contrib",
-            "freq": "Q",
-            "last_period": "2026 Q2",
-            "views": [
-                {
-                    "label": "Level",
-                    "id": "level",
-                    "unit": "pp of GDP growth, q/q"
-                }
-            ],
-            "source": "eurostat",
-            "section": "growth",
-            "default_view": "level",
-            "unit": "pp of GDP growth, q/q",
-            "title": "Net exports",
-            "source_name": "Eurostat",
-            "dataset_updated": "2026-11-30",
-            "source_ref": "namq_10_gdp"
-        },
-        {
-            "geo": "LT",
             "last_date": "2026-07-01",
-            "first_date": "1995-04-01",
-            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?geo=LT&s_adj=SCA&unit=CON_PPCH_PRE&lang=en&na_item=B1GQ",
-            "geo_name": "Lithuania",
-            "id": "gdp_contrib_total.LT",
-            "notes": "",
-            "latest": {
-                "level": {
-                    "change": -2.42,
-                    "date": "2026-07-01",
-                    "value": -0.98
-                }
-            },
-            "new_data_since": "2026-11-16",
-            "concept": "gdp_contrib_total",
-            "stale": false,
-            "group": "gdp_contrib",
-            "freq": "Q",
-            "last_period": "2026 Q3",
-            "views": [
-                {
-                    "label": "Level",
-                    "id": "level",
-                    "unit": "% q/q"
-                }
-            ],
-            "source": "eurostat",
-            "section": "growth",
-            "default_view": "level",
-            "unit": "% q/q",
-            "title": "GDP growth",
-            "source_name": "Eurostat",
-            "dataset_updated": "2026-11-30",
-            "source_ref": "namq_10_gdp"
-        },
-        {
-            "geo": "LT",
-            "last_date": "2026-04-01",
             "first_date": "1995-01-01",
-            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?geo=LT&s_adj=SCA&unit=CLV20_MEUR&lang=en&na_item=P31_S14_S15",
+            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S7R208",
             "geo_name": "Lithuania",
             "id": "consumption_real.LT",
-            "notes": "",
+            "notes": "Statistics Lithuania. Households and non-profit institutions serving households, seasonally and calendar adjusted.",
             "latest": {
                 "pop": {
-                    "change": 1.336203,
-                    "date": "2026-04-01",
-                    "value": 1.838776
+                    "change": -2.498201,
+                    "date": "2026-07-01",
+                    "value": -0.6601332
                 },
                 "yoy": {
-                    "change": 1.66926,
-                    "date": "2026-04-01",
-                    "value": 4.952315
+                    "change": -2.070469,
+                    "date": "2026-07-01",
+                    "value": 2.881304
                 },
                 "level": {
-                    "change": 152.6,
-                    "date": "2026-04-01",
-                    "value": 8451.6
+                    "change": -58.291,
+                    "date": "2026-07-01",
+                    "value": 8771.879
                 }
             },
-            "new_data_since": "",
+            "new_data_since": "2026-12-01",
             "concept": "consumption_real",
             "stale": false,
             "group": "gdp_components",
             "freq": "Q",
-            "last_period": "2026 Q2",
+            "last_period": "2026 Q3",
             "views": [
                 {
                     "label": "% change, y/y",
@@ -661,49 +439,106 @@
                 {
                     "label": "Level",
                     "id": "level",
-                    "unit": "EUR million, chain-linked volumes (2020)"
+                    "unit": "EUR million, chain-linked volumes"
                 }
             ],
-            "source": "eurostat",
+            "source": "osp",
             "section": "growth",
             "default_view": "yoy",
-            "unit": "EUR million, chain-linked volumes (2020)",
+            "unit": "EUR million, chain-linked volumes",
             "title": "Household consumption, real",
-            "source_name": "Eurostat",
-            "dataset_updated": "2026-11-30",
-            "source_ref": "namq_10_gdp"
+            "source_name": "Statistics Lithuania",
+            "dataset_updated": "2026-12-01",
+            "source_ref": "S7R208_M2110107_2"
         },
         {
             "geo": "LT",
-            "last_date": "2026-04-01",
+            "last_date": "2026-07-01",
             "first_date": "1995-01-01",
-            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?geo=LT&s_adj=SCA&unit=CLV20_MEUR&lang=en&na_item=P51G",
+            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S7R208",
             "geo_name": "Lithuania",
-            "id": "investment_real.LT",
-            "notes": "",
+            "id": "government_real.LT",
+            "notes": "Statistics Lithuania, seasonally and calendar adjusted.",
             "latest": {
                 "pop": {
-                    "change": 13.78267,
-                    "date": "2026-04-01",
-                    "value": 8.909707
+                    "change": -0.4735238,
+                    "date": "2026-07-01",
+                    "value": -0.3881965
                 },
                 "yoy": {
-                    "change": 13.16463,
-                    "date": "2026-04-01",
-                    "value": 9.740912
+                    "change": -0.6274092,
+                    "date": "2026-07-01",
+                    "value": -0.05064899
                 },
                 "level": {
-                    "change": 312.9,
-                    "date": "2026-04-01",
-                    "value": 3824.8
+                    "change": -10.218,
+                    "date": "2026-07-01",
+                    "value": 2621.982
                 }
             },
-            "new_data_since": "",
+            "new_data_since": "2026-12-01",
+            "concept": "government_real",
+            "stale": false,
+            "group": "gdp_components",
+            "freq": "Q",
+            "last_period": "2026 Q3",
+            "views": [
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                },
+                {
+                    "label": "% change, q/q",
+                    "id": "pop",
+                    "unit": "%"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "EUR million, chain-linked volumes"
+                }
+            ],
+            "source": "osp",
+            "section": "growth",
+            "default_view": "yoy",
+            "unit": "EUR million, chain-linked volumes",
+            "title": "Government consumption, real",
+            "source_name": "Statistics Lithuania",
+            "dataset_updated": "2026-12-01",
+            "source_ref": "S7R208_M2110107_2"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-07-01",
+            "first_date": "1995-01-01",
+            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S7R208",
+            "geo_name": "Lithuania",
+            "id": "investment_real.LT",
+            "notes": "Statistics Lithuania, seasonally and calendar adjusted.",
+            "latest": {
+                "pop": {
+                    "change": -14.0947,
+                    "date": "2026-07-01",
+                    "value": -5.184625
+                },
+                "yoy": {
+                    "change": -7.770329,
+                    "date": "2026-07-01",
+                    "value": 1.972058
+                },
+                "level": {
+                    "change": -207.64,
+                    "date": "2026-07-01",
+                    "value": 3797.275
+                }
+            },
+            "new_data_since": "2026-12-01",
             "concept": "investment_real",
             "stale": false,
             "group": "gdp_components",
             "freq": "Q",
-            "last_period": "2026 Q2",
+            "last_period": "2026 Q3",
             "views": [
                 {
                     "label": "% change, y/y",
@@ -718,49 +553,49 @@
                 {
                     "label": "Level",
                     "id": "level",
-                    "unit": "EUR million, chain-linked volumes (2020)"
+                    "unit": "EUR million, chain-linked volumes"
                 }
             ],
-            "source": "eurostat",
+            "source": "osp",
             "section": "growth",
             "default_view": "yoy",
-            "unit": "EUR million, chain-linked volumes (2020)",
+            "unit": "EUR million, chain-linked volumes",
             "title": "Gross fixed capital formation, real",
-            "source_name": "Eurostat",
-            "dataset_updated": "2026-11-30",
-            "source_ref": "namq_10_gdp"
+            "source_name": "Statistics Lithuania",
+            "dataset_updated": "2026-12-01",
+            "source_ref": "S7R208_M2110107_2"
         },
         {
             "geo": "LT",
-            "last_date": "2026-04-01",
+            "last_date": "2026-07-01",
             "first_date": "1995-01-01",
-            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?geo=LT&s_adj=SCA&unit=CLV20_MEUR&lang=en&na_item=P6",
+            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S7R208",
             "geo_name": "Lithuania",
             "id": "exports_real.LT",
-            "notes": "",
+            "notes": "Statistics Lithuania, seasonally and calendar adjusted.",
             "latest": {
                 "pop": {
-                    "change": 0.238515,
-                    "date": "2026-04-01",
-                    "value": 3.728044
+                    "change": -6.897873,
+                    "date": "2026-07-01",
+                    "value": -3.170429
                 },
                 "yoy": {
-                    "change": 3.677527,
-                    "date": "2026-04-01",
-                    "value": 9.13387
+                    "change": -3.81559,
+                    "date": "2026-07-01",
+                    "value": 5.318136
                 },
                 "level": {
-                    "change": 473.1,
-                    "date": "2026-04-01",
-                    "value": 13163.4
+                    "change": -446.59,
+                    "date": "2026-07-01",
+                    "value": 13639.6
                 }
             },
-            "new_data_since": "",
+            "new_data_since": "2026-12-01",
             "concept": "exports_real",
             "stale": false,
             "group": "gdp_components",
             "freq": "Q",
-            "last_period": "2026 Q2",
+            "last_period": "2026 Q3",
             "views": [
                 {
                     "label": "% change, y/y",
@@ -775,49 +610,49 @@
                 {
                     "label": "Level",
                     "id": "level",
-                    "unit": "EUR million, chain-linked volumes (2020)"
+                    "unit": "EUR million, chain-linked volumes"
                 }
             ],
-            "source": "eurostat",
+            "source": "osp",
             "section": "growth",
             "default_view": "yoy",
-            "unit": "EUR million, chain-linked volumes (2020)",
+            "unit": "EUR million, chain-linked volumes",
             "title": "Exports of goods and services, real",
-            "source_name": "Eurostat",
-            "dataset_updated": "2026-11-30",
-            "source_ref": "namq_10_gdp"
+            "source_name": "Statistics Lithuania",
+            "dataset_updated": "2026-12-01",
+            "source_ref": "S7R208_M2110107_2"
         },
         {
             "geo": "LT",
-            "last_date": "2026-04-01",
+            "last_date": "2026-07-01",
             "first_date": "1995-01-01",
-            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?geo=LT&s_adj=SCA&unit=CLV20_MEUR&lang=en&na_item=P7",
+            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S7R208",
             "geo_name": "Lithuania",
             "id": "imports_real.LT",
-            "notes": "",
+            "notes": "Statistics Lithuania, seasonally and calendar adjusted.",
             "latest": {
                 "pop": {
-                    "change": 1.345849,
-                    "date": "2026-04-01",
-                    "value": 5.7725
+                    "change": -9.919812,
+                    "date": "2026-07-01",
+                    "value": -4.147606
                 },
                 "yoy": {
-                    "change": 8.921426,
-                    "date": "2026-04-01",
-                    "value": 13.70698
+                    "change": -7.218459,
+                    "date": "2026-07-01",
+                    "value": 6.487741
                 },
                 "level": {
-                    "change": 672.3,
-                    "date": "2026-04-01",
-                    "value": 12318.9
+                    "change": -578.78,
+                    "date": "2026-07-01",
+                    "value": 13375.92
                 }
             },
-            "new_data_since": "",
+            "new_data_since": "2026-12-01",
             "concept": "imports_real",
             "stale": false,
             "group": "gdp_components",
             "freq": "Q",
-            "last_period": "2026 Q2",
+            "last_period": "2026 Q3",
             "views": [
                 {
                     "label": "% change, y/y",
@@ -832,17 +667,356 @@
                 {
                     "label": "Level",
                     "id": "level",
-                    "unit": "EUR million, chain-linked volumes (2020)"
+                    "unit": "EUR million, chain-linked volumes"
                 }
             ],
-            "source": "eurostat",
+            "source": "osp",
             "section": "growth",
             "default_view": "yoy",
-            "unit": "EUR million, chain-linked volumes (2020)",
+            "unit": "EUR million, chain-linked volumes",
             "title": "Imports of goods and services, real",
-            "source_name": "Eurostat",
-            "dataset_updated": "2026-11-30",
-            "source_ref": "namq_10_gdp"
+            "source_name": "Statistics Lithuania",
+            "dataset_updated": "2026-12-01",
+            "source_ref": "S7R208_M2110107_2"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-07-01",
+            "first_date": "1995-01-01",
+            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S7R208",
+            "geo_name": "Lithuania",
+            "id": "gdp_real_osp.LT",
+            "notes": "Statistics Lithuania, seasonally and calendar adjusted. Same concept as Real GDP (Eurostat), but available on Statistics Lithuania's release day.",
+            "latest": {
+                "pop": {
+                    "change": -2.269322,
+                    "date": "2026-07-01",
+                    "value": -0.8288803
+                },
+                "yoy": {
+                    "change": -1.523936,
+                    "date": "2026-07-01",
+                    "value": 2.415159
+                },
+                "level": {
+                    "change": -134.17,
+                    "date": "2026-07-01",
+                    "value": 16052.92
+                }
+            },
+            "new_data_since": "2026-12-01",
+            "concept": "gdp_real_osp",
+            "stale": false,
+            "group": "gdp_components",
+            "freq": "Q",
+            "last_period": "2026 Q3",
+            "views": [
+                {
+                    "label": "% change, q/q",
+                    "id": "pop",
+                    "unit": "%"
+                },
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "EUR million, chain-linked volumes"
+                }
+            ],
+            "source": "osp",
+            "section": "growth",
+            "default_view": "pop",
+            "unit": "EUR million, chain-linked volumes",
+            "title": "Real GDP (Statistics Lithuania)",
+            "source_name": "Statistics Lithuania",
+            "dataset_updated": "2026-12-01",
+            "source_ref": "S7R208_M2110107_2"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-07-01",
+            "first_date": "1995-01-01",
+            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S7R192",
+            "geo_name": "Lithuania",
+            "id": "gdp_cp_osp.LT",
+            "notes": "",
+            "latest": {
+                "yoy": {
+                    "change": 0.094543,
+                    "date": "2026-07-01",
+                    "value": 9.647681
+                },
+                "level": {
+                    "change": 420.19,
+                    "date": "2026-07-01",
+                    "value": 23512.48
+                }
+            },
+            "new_data_since": "2026-12-01",
+            "concept": "gdp_cp_osp",
+            "stale": false,
+            "group": "gdp_components",
+            "freq": "Q",
+            "last_period": "2026 Q3",
+            "views": [
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "EUR million, current prices"
+                }
+            ],
+            "source": "osp",
+            "section": "growth",
+            "default_view": "yoy",
+            "unit": "EUR million, current prices",
+            "title": "Nominal GDP (Statistics Lithuania)",
+            "source_name": "Statistics Lithuania",
+            "dataset_updated": "2026-12-01",
+            "source_ref": "S7R192_M2110107_1"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-07-01",
+            "first_date": "1995-01-01",
+            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S7R192",
+            "geo_name": "Lithuania",
+            "id": "consumption_cp.LT",
+            "notes": "",
+            "latest": {
+                "yoy": {
+                    "change": -1.496313,
+                    "date": "2026-07-01",
+                    "value": 8.832647
+                },
+                "level": {
+                    "change": -4.53,
+                    "date": "2026-07-01",
+                    "value": 12515.75
+                }
+            },
+            "new_data_since": "2026-12-01",
+            "concept": "consumption_cp",
+            "stale": false,
+            "group": "gdp_components",
+            "freq": "Q",
+            "last_period": "2026 Q3",
+            "views": [
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "EUR million, current prices"
+                }
+            ],
+            "source": "osp",
+            "section": "growth",
+            "default_view": "yoy",
+            "unit": "EUR million, current prices",
+            "title": "Household consumption, current prices",
+            "source_name": "Statistics Lithuania",
+            "dataset_updated": "2026-12-01",
+            "source_ref": "S7R192_M2110107_1"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-07-01",
+            "first_date": "1995-01-01",
+            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S7R192",
+            "geo_name": "Lithuania",
+            "id": "government_cp.LT",
+            "notes": "",
+            "latest": {
+                "yoy": {
+                    "change": 0.40731,
+                    "date": "2026-07-01",
+                    "value": 10.92937
+                },
+                "level": {
+                    "change": 145.44,
+                    "date": "2026-07-01",
+                    "value": 4727.025
+                }
+            },
+            "new_data_since": "2026-12-01",
+            "concept": "government_cp",
+            "stale": false,
+            "group": "gdp_components",
+            "freq": "Q",
+            "last_period": "2026 Q3",
+            "views": [
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "EUR million, current prices"
+                }
+            ],
+            "source": "osp",
+            "section": "growth",
+            "default_view": "yoy",
+            "unit": "EUR million, current prices",
+            "title": "Government consumption, current prices",
+            "source_name": "Statistics Lithuania",
+            "dataset_updated": "2026-12-01",
+            "source_ref": "S7R192_M2110107_1"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-07-01",
+            "first_date": "1995-01-01",
+            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S7R192",
+            "geo_name": "Lithuania",
+            "id": "investment_cp.LT",
+            "notes": "",
+            "latest": {
+                "yoy": {
+                    "change": -4.094244,
+                    "date": "2026-07-01",
+                    "value": 3.81931
+                },
+                "level": {
+                    "change": -72.069,
+                    "date": "2026-07-01",
+                    "value": 4859.174
+                }
+            },
+            "new_data_since": "2026-12-01",
+            "concept": "investment_cp",
+            "stale": false,
+            "group": "gdp_components",
+            "freq": "Q",
+            "last_period": "2026 Q3",
+            "views": [
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "EUR million, current prices"
+                }
+            ],
+            "source": "osp",
+            "section": "growth",
+            "default_view": "yoy",
+            "unit": "EUR million, current prices",
+            "title": "Gross fixed capital formation, current prices",
+            "source_name": "Statistics Lithuania",
+            "dataset_updated": "2026-12-01",
+            "source_ref": "S7R192_M2110107_1"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-07-01",
+            "first_date": "1995-01-01",
+            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S7R192",
+            "geo_name": "Lithuania",
+            "id": "exports_cp.LT",
+            "notes": "",
+            "latest": {
+                "yoy": {
+                    "change": -2.14337,
+                    "date": "2026-07-01",
+                    "value": 15.1694
+                },
+                "level": {
+                    "change": -110.26,
+                    "date": "2026-07-01",
+                    "value": 17378.81
+                }
+            },
+            "new_data_since": "2026-12-01",
+            "concept": "exports_cp",
+            "stale": false,
+            "group": "gdp_components",
+            "freq": "Q",
+            "last_period": "2026 Q3",
+            "views": [
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "EUR million, current prices"
+                }
+            ],
+            "source": "osp",
+            "section": "growth",
+            "default_view": "yoy",
+            "unit": "EUR million, current prices",
+            "title": "Exports, current prices",
+            "source_name": "Statistics Lithuania",
+            "dataset_updated": "2026-12-01",
+            "source_ref": "S7R192_M2110107_1"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-07-01",
+            "first_date": "1995-01-01",
+            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S7R192",
+            "geo_name": "Lithuania",
+            "id": "imports_cp.LT",
+            "notes": "",
+            "latest": {
+                "yoy": {
+                    "change": -7.05069,
+                    "date": "2026-07-01",
+                    "value": 14.04913
+                },
+                "level": {
+                    "change": -766.97,
+                    "date": "2026-07-01",
+                    "value": 16467.18
+                }
+            },
+            "new_data_since": "2026-12-01",
+            "concept": "imports_cp",
+            "stale": false,
+            "group": "gdp_components",
+            "freq": "Q",
+            "last_period": "2026 Q3",
+            "views": [
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "EUR million, current prices"
+                }
+            ],
+            "source": "osp",
+            "section": "growth",
+            "default_view": "yoy",
+            "unit": "EUR million, current prices",
+            "title": "Imports, current prices",
+            "source_name": "Statistics Lithuania",
+            "dataset_updated": "2026-12-01",
+            "source_ref": "S7R192_M2110107_1"
         },
         {
             "geo": "LT",
@@ -1373,6 +1547,302 @@
             "source_name": "Eurostat",
             "dataset_updated": "2026-11-27",
             "source_ref": "ei_bssi_m_r2"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-07-01",
+            "first_date": "1995-04-01",
+            "source_url": "",
+            "geo_name": "Lithuania",
+            "id": "gdp_contrib_total.LT",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": -2.269322,
+                    "date": "2026-07-01",
+                    "value": -0.8288803
+                }
+            },
+            "new_data_since": "2026-11-16",
+            "concept": "gdp_contrib_total",
+            "stale": false,
+            "group": "gdp_contrib",
+            "freq": "Q",
+            "last_period": "2026 Q3",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% q/q"
+                }
+            ],
+            "source": "derived",
+            "section": "growth",
+            "default_view": "level",
+            "unit": "% q/q",
+            "title": "GDP growth",
+            "source_name": "Statistics Lithuania",
+            "dataset_updated": "2026-12-01",
+            "source_ref": "contrib(gdp_real_osp.LT, gdp_cp_osp.LT, gdp_cp_osp.LT)"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-07-01",
+            "first_date": "1995-04-01",
+            "source_url": "",
+            "geo_name": "Lithuania",
+            "id": "gdp_contrib_hh.LT",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": -1.363056,
+                    "date": "2026-07-01",
+                    "value": -0.357914
+                }
+            },
+            "new_data_since": "2026-12-01",
+            "concept": "gdp_contrib_hh",
+            "stale": false,
+            "group": "gdp_contrib",
+            "freq": "Q",
+            "last_period": "2026 Q3",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "pp of GDP growth, q/q"
+                }
+            ],
+            "source": "derived",
+            "section": "growth",
+            "default_view": "level",
+            "unit": "pp of GDP growth, q/q",
+            "title": "Household consumption",
+            "source_name": "Statistics Lithuania",
+            "dataset_updated": "2026-12-01",
+            "source_ref": "contrib(consumption_real.LT, consumption_cp.LT, gdp_cp_osp.LT)"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-07-01",
+            "first_date": "1995-04-01",
+            "source_url": "",
+            "geo_name": "Lithuania",
+            "id": "gdp_contrib_gov.LT",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": -0.09409082,
+                    "date": "2026-07-01",
+                    "value": -0.07701946
+                }
+            },
+            "new_data_since": "2026-12-01",
+            "concept": "gdp_contrib_gov",
+            "stale": false,
+            "group": "gdp_contrib",
+            "freq": "Q",
+            "last_period": "2026 Q3",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "pp of GDP growth, q/q"
+                }
+            ],
+            "source": "derived",
+            "section": "growth",
+            "default_view": "level",
+            "unit": "pp of GDP growth, q/q",
+            "title": "Government consumption",
+            "source_name": "Statistics Lithuania",
+            "dataset_updated": "2026-12-01",
+            "source_ref": "contrib(government_real.LT, government_cp.LT, gdp_cp_osp.LT)"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-07-01",
+            "first_date": "1995-04-01",
+            "source_url": "",
+            "geo_name": "Lithuania",
+            "id": "gdp_contrib_inv.LT",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": -3.00805,
+                    "date": "2026-07-01",
+                    "value": -1.107151
+                }
+            },
+            "new_data_since": "2026-12-01",
+            "concept": "gdp_contrib_inv",
+            "stale": false,
+            "group": "gdp_contrib",
+            "freq": "Q",
+            "last_period": "2026 Q3",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "pp of GDP growth, q/q"
+                }
+            ],
+            "source": "derived",
+            "section": "growth",
+            "default_view": "level",
+            "unit": "pp of GDP growth, q/q",
+            "title": "Fixed investment",
+            "source_name": "Statistics Lithuania",
+            "dataset_updated": "2026-12-01",
+            "source_ref": "contrib(investment_real.LT, investment_cp.LT, gdp_cp_osp.LT)"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-07-01",
+            "first_date": "1995-04-01",
+            "source_url": "",
+            "geo_name": "Lithuania",
+            "id": "gdp_contrib_x.LT",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": -5.133634,
+                    "date": "2026-07-01",
+                    "value": -2.401142
+                }
+            },
+            "new_data_since": "2026-12-01",
+            "concept": "gdp_contrib_x",
+            "stale": false,
+            "group": "gdp_contrib",
+            "freq": "Q",
+            "last_period": "2026 Q3",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "pp of GDP growth, q/q"
+                }
+            ],
+            "source": "derived",
+            "section": "growth",
+            "default_view": "level",
+            "unit": "pp of GDP growth, q/q",
+            "title": "Exports",
+            "source_name": "Statistics Lithuania",
+            "dataset_updated": "2026-12-01",
+            "source_ref": "contrib(exports_real.LT, exports_cp.LT, gdp_cp_osp.LT)"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-07-01",
+            "first_date": "1995-04-01",
+            "source_url": "",
+            "geo_name": "Lithuania",
+            "id": "gdp_contrib_m.LT",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": -7.118593,
+                    "date": "2026-07-01",
+                    "value": -3.095426
+                }
+            },
+            "new_data_since": "2026-12-01",
+            "concept": "gdp_contrib_m",
+            "stale": false,
+            "group": "gdp_contrib",
+            "freq": "Q",
+            "last_period": "2026 Q3",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "pp of GDP growth, q/q"
+                }
+            ],
+            "source": "derived",
+            "section": "growth",
+            "default_view": "level",
+            "unit": "pp of GDP growth, q/q",
+            "title": "Imports",
+            "source_name": "Statistics Lithuania",
+            "dataset_updated": "2026-12-01",
+            "source_ref": "contrib(imports_real.LT, imports_cp.LT, gdp_cp_osp.LT)"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-07-01",
+            "first_date": "1995-04-01",
+            "source_url": "",
+            "geo_name": "Lithuania",
+            "id": "gdp_contrib_nx.LT",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": 1.984959,
+                    "date": "2026-07-01",
+                    "value": 0.6942841
+                }
+            },
+            "new_data_since": "2026-12-01",
+            "concept": "gdp_contrib_nx",
+            "stale": false,
+            "group": "gdp_contrib",
+            "freq": "Q",
+            "last_period": "2026 Q3",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "pp of GDP growth, q/q"
+                }
+            ],
+            "source": "derived",
+            "section": "growth",
+            "default_view": "level",
+            "unit": "pp of GDP growth, q/q",
+            "title": "Net exports",
+            "source_name": "Statistics Lithuania",
+            "dataset_updated": "2026-12-01",
+            "source_ref": "diff(gdp_contrib_x.LT, gdp_contrib_m.LT)"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-07-01",
+            "first_date": "1995-04-01",
+            "source_url": "",
+            "geo_name": "Lithuania",
+            "id": "gdp_contrib_stocks.LT",
+            "notes": "Changes in inventories and valuables, including the statistical discrepancy (residual).",
+            "latest": {
+                "level": {
+                    "change": 0.2109151,
+                    "date": "2026-07-01",
+                    "value": 0.01892009
+                }
+            },
+            "new_data_since": "2026-12-01",
+            "concept": "gdp_contrib_stocks",
+            "stale": false,
+            "group": "gdp_contrib",
+            "freq": "Q",
+            "last_period": "2026 Q3",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "pp of GDP growth, q/q"
+                }
+            ],
+            "source": "derived",
+            "section": "growth",
+            "default_view": "level",
+            "unit": "pp of GDP growth, q/q",
+            "title": "Inventories",
+            "source_name": "Statistics Lithuania",
+            "dataset_updated": "2026-12-01",
+            "source_ref": "residual(gdp_contrib_total.LT, gdp_contrib_hh.LT, gdp_contrib_gov.LT, gdp_contrib_inv.LT, gdp_contrib_nx.LT)"
         },
         {
             "geo": "LT",
@@ -3265,5 +3735,5 @@
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-12-01T06:46:16.282"
+    "generated": "2026-12-01T07:34:48.420"
 }
