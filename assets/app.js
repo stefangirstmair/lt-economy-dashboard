@@ -50,7 +50,7 @@ function slotColor(slot) {
 // ── data ──────────────────────────────────────────────────────────────────────
 async function getSeries(id) {
   if (!state.cache.has(id)) {
-    state.cache.set(id, fetch(`data/series/${encodeURIComponent(id)}.json`).then((r) => {
+    state.cache.set(id, fetch(`data/series/${encodeURIComponent(id)}.json?v=${encodeURIComponent(state.catalogue?.generated ?? "")}`).then((r) => {
       if (!r.ok) throw new Error(`${id}: HTTP ${r.status}`);
       return r.json();
     }).then((j) => ({ ...j, dates: j.dates.map(utc) })));
@@ -167,7 +167,7 @@ function calendarCard() {
   const card = el("div", { class: "card", id: "calendar" }, el("h3", {}, "Coming up"),
     el("p", { class: "subtitle" }, "Scheduled data releases, Vilnius time. From the official calendars of Statistics Lithuania and Eurostat"),
     list, status);
-  fetch("data/calendar.json").then((r) => r.json()).then((d) => {
+  fetch("data/calendar.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => {
     const today = new Date().toISOString().slice(0, 10);
     const ev = d.events.filter((e) => e.date >= today);
     if (!ev.length) {
@@ -401,7 +401,11 @@ function colorOf(s) { return s.slot === "headline" ? css("--text") : slotColor(s
 
 function renderFoot(foot, series, st, c, redraw, shown, unit) {
   const metas = series.map((s) => meta(s.id)).filter(Boolean);
-  const sources = [...new Set(metas.map((m) => `${m.source_name}${m.source === "derived" ? "" : ` (${m.source_ref})`}`))];
+  // derived series list their sources by name only; drop a name already shown with its dataset code
+  const parts = metas.flatMap((m) => m.source === "derived"
+    ? m.source_name.split("; ").map((n) => ({ n, ref: null })) : [{ n: m.source_name, ref: m.source_ref }]);
+  const withRef = new Set(parts.filter((p) => p.ref).map((p) => p.n));
+  const sources = [...new Set(parts.filter((p) => p.ref || !withRef.has(p.n)).map((p) => p.ref ? `${p.n} (${p.ref})` : p.n))];
   // contribution charts: "latest" refers to the bars, not the (often longer) total
   const latestPool = c.type === "contrib" ? metas.filter((m) => c.bars.some((b) => b.id === m.id)) : metas;
   const latest = latestPool.reduce((a, m) => (m.last_date > a.last_date ? m : a), latestPool[0]);
@@ -630,7 +634,7 @@ function setupTheme() {
 async function main() {
   const root = document.getElementById("content");
   try {
-    const r = await fetch("data/catalogue.json");
+    const r = await fetch("data/catalogue.json", { cache: "no-cache" });   // revalidate: new data shows at once
     if (!r.ok) throw new Error(`catalogue.json: HTTP ${r.status} — run "julia --project=. build.jl" first`);
     state.catalogue = await r.json();
   } catch (e) {
