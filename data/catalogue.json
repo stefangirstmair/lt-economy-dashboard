@@ -1,5 +1,5 @@
 {
-    "today": "2026-12-01",
+    "today": "2026-12-02",
     "geo_names": {
         "EA21": "Euro area",
         "LT": "Lithuania",
@@ -113,7 +113,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-30",
+            "dataset_updated": "2026-12-01",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -190,7 +190,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-30",
+            "dataset_updated": "2026-12-01",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -267,7 +267,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-30",
+            "dataset_updated": "2026-12-01",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -280,19 +280,19 @@
             "notes": "",
             "latest": {
                 "pop": {
-                    "change": -2.418063,
+                    "change": -2.269631,
                     "date": "2026-07-01",
-                    "value": -0.9774499
+                    "value": -0.8290176
                 },
                 "yoy": {
-                    "change": -1.677343,
+                    "change": -1.524055,
                     "date": "2026-07-01",
-                    "value": 2.261835
+                    "value": 2.415123
                 },
                 "level": {
-                    "change": -150.8,
+                    "change": -127.9,
                     "date": "2026-07-01",
-                    "value": 15277.1
+                    "value": 15300
                 }
             },
             "new_data_since": "2026-11-30",
@@ -324,7 +324,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP (Eurostat)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-30",
+            "dataset_updated": "2026-12-01",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -337,14 +337,14 @@
             "notes": "",
             "latest": {
                 "yoy": {
-                    "change": -0.284835,
+                    "change": 0.094298,
                     "date": "2026-07-01",
-                    "value": 9.268456
+                    "value": 9.647589
                 },
                 "level": {
-                    "change": 338.9,
+                    "change": 420.2,
                     "date": "2026-07-01",
-                    "value": 23431.2
+                    "value": 23512.5
                 }
             },
             "new_data_since": "2026-11-16",
@@ -371,7 +371,7 @@
             "unit": "EUR million, current prices",
             "title": "Nominal GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-30",
+            "dataset_updated": "2026-12-01",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -1602,7 +1602,7 @@
             "unit": "EUR million, chain-linked volumes",
             "title": "Real GDP",
             "source_name": "Statistics Lithuania; Eurostat",
-            "dataset_updated": "2026-11-30",
+            "dataset_updated": "2026-12-01",
             "source_ref": "extend(gdp_real_osp.LT, gdp_real_estat.LT)"
         },
         {
@@ -2468,14 +2468,14 @@
             "notes": "",
             "latest": {
                 "yoy": {
-                    "change": 1.450683,
+                    "change": 1.661077,
                     "date": "2026-07-01",
-                    "value": 6.851749
+                    "value": 7.062143
                 },
                 "level": {
-                    "change": 3.696,
+                    "change": 3.998,
                     "date": "2026-07-01",
-                    "value": 153.375
+                    "value": 153.677
                 }
             },
             "new_data_since": "2026-11-16",
@@ -2502,7 +2502,7 @@
             "unit": "index, 2020 = 100",
             "title": "GDP deflator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-30",
+            "dataset_updated": "2026-12-01",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -2549,7 +2549,7 @@
             "unit": "index, 2020 = 100",
             "title": "GDP deflator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-30",
+            "dataset_updated": "2026-12-01",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -3163,19 +3163,19 @@
             "notes": "Total employment, domestic concept, seasonally and calendar adjusted.",
             "latest": {
                 "pop": {
-                    "change": -0.068174,
+                    "change": 0.1828664,
                     "date": "2026-07-01",
-                    "value": 0.1268627
+                    "value": 0.3779031
                 },
                 "yoy": {
-                    "change": -0.5646723,
+                    "change": -0.3145519,
                     "date": "2026-07-01",
-                    "value": -0.2400888
+                    "value": 0.01003157
                 },
                 "level": {
-                    "change": 1.89,
+                    "change": 5.63,
                     "date": "2026-07-01",
-                    "value": 1491.69
+                    "value": 1495.43
                 }
             },
             "new_data_since": "2026-11-16",
@@ -3792,5 +3792,5 @@
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-12-01T10:38:29.317"
+    "generated": "2026-12-02T03:33:39.100"
 }
