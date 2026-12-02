@@ -1134,7 +1134,7 @@
         },
         {
             "geo": "LT",
-            "last_date": "2026-09-01",
+            "last_date": "2026-10-01",
             "first_date": "1998-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_trtu_m?geo=LT&s_adj=SCA&indic_bt=VOL_SLS&unit=I21&lang=en&nace_r2=G47",
             "geo_name": "Lithuania",
@@ -1142,32 +1142,32 @@
             "notes": "",
             "latest": {
                 "yoy_ma:3": {
-                    "change": 0.045322,
-                    "date": "2026-09-01",
-                    "value": 5.207606
+                    "change": -0.375695,
+                    "date": "2026-10-01",
+                    "value": 4.801386
                 },
                 "yoy": {
-                    "change": 1.79209,
-                    "date": "2026-09-01",
-                    "value": 5.860806
+                    "change": -1.203021,
+                    "date": "2026-10-01",
+                    "value": 4.56621
                 },
                 "level": {
-                    "change": 0.5,
-                    "date": "2026-09-01",
-                    "value": 115.6
+                    "change": -1,
+                    "date": "2026-10-01",
+                    "value": 114.5
                 },
                 "index:2019": {
-                    "change": 0.5791,
-                    "date": "2026-09-01",
-                    "value": 133.8867
+                    "change": -1.1582,
+                    "date": "2026-10-01",
+                    "value": 132.6127
                 }
             },
-            "new_data_since": "2026-11-14",
+            "new_data_since": "2026-12-02",
             "concept": "retail_trade",
             "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Sep 2026",
+            "last_period": "Oct 2026",
             "views": [
                 {
                     "label": "% change, y/y",
@@ -1196,7 +1196,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": "2026-12-02",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -1263,7 +1263,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": "2026-12-02",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -2554,7 +2554,7 @@
         },
         {
             "geo": "LT",
-            "last_date": "2026-09-01",
+            "last_date": "2026-10-01",
             "first_date": "1998-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?geo=LT&s_adj=SA&unit=PC_ACT&lang=en&sex=T&age=TOTAL",
             "geo_name": "Lithuania",
@@ -2562,22 +2562,22 @@
             "notes": "Monthly, seasonally adjusted, ages 15-74. Monthly figures for LT are model-based estimates benchmarked to the quarterly Labour Force Survey.",
             "latest": {
                 "yoy_diff": {
-                    "change": 0.4,
-                    "date": "2026-09-01",
-                    "value": -0.4
+                    "change": -0.2,
+                    "date": "2026-10-01",
+                    "value": -0.1
                 },
                 "level": {
-                    "change": 0.1,
-                    "date": "2026-09-01",
-                    "value": 6.2
+                    "change": -0.1,
+                    "date": "2026-10-01",
+                    "value": 6.6
                 }
             },
-            "new_data_since": "2026-11-05",
+            "new_data_since": "2026-12-02",
             "concept": "unemp_rate",
             "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Sep 2026",
+            "last_period": "Oct 2026",
             "views": [
                 {
                     "label": "Level",
@@ -2596,12 +2596,12 @@
             "unit": "% of labour force",
             "title": "Unemployment rate",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-24",
+            "dataset_updated": "2026-12-02",
             "source_ref": "une_rt_m"
         },
         {
             "geo": "EA21",
-            "last_date": "2026-09-01",
+            "last_date": "2026-10-01",
             "first_date": "2000-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?geo=EA21&s_adj=SA&unit=PC_ACT&lang=en&sex=T&age=TOTAL",
             "geo_name": "Euro area",
@@ -2609,22 +2609,22 @@
             "notes": "Monthly, seasonally adjusted, ages 15-74. Monthly figures for LT are model-based estimates benchmarked to the quarterly Labour Force Survey.",
             "latest": {
                 "yoy_diff": {
-                    "change": 0,
-                    "date": "2026-09-01",
-                    "value": 0.2
+                    "change": 0.1,
+                    "date": "2026-10-01",
+                    "value": 0.3
                 },
                 "level": {
-                    "change": 0,
-                    "date": "2026-09-01",
-                    "value": 6.5
+                    "change": 0.1,
+                    "date": "2026-10-01",
+                    "value": 6.6
                 }
             },
-            "new_data_since": "2026-11-05",
+            "new_data_since": "2026-12-02",
             "concept": "unemp_rate",
             "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Sep 2026",
+            "last_period": "Oct 2026",
             "views": [
                 {
                     "label": "Level",
@@ -2643,12 +2643,12 @@
             "unit": "% of labour force",
             "title": "Unemployment rate",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-24",
+            "dataset_updated": "2026-12-02",
             "source_ref": "une_rt_m"
         },
         {
             "geo": "LV",
-            "last_date": "2026-09-01",
+            "last_date": "2026-10-01",
             "first_date": "1998-04-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?geo=LV&s_adj=SA&unit=PC_ACT&lang=en&sex=T&age=TOTAL",
             "geo_name": "Latvia",
@@ -2656,22 +2656,22 @@
             "notes": "Monthly, seasonally adjusted, ages 15-74. Monthly figures for LT are model-based estimates benchmarked to the quarterly Labour Force Survey.",
             "latest": {
                 "yoy_diff": {
-                    "change": 0.2,
-                    "date": "2026-09-01",
-                    "value": 0.3
+                    "change": 0.3,
+                    "date": "2026-10-01",
+                    "value": -0.1
                 },
                 "level": {
-                    "change": 0,
-                    "date": "2026-09-01",
-                    "value": 7.3
+                    "change": 0.1,
+                    "date": "2026-10-01",
+                    "value": 6.8
                 }
             },
-            "new_data_since": "2026-11-05",
+            "new_data_since": "2026-12-02",
             "concept": "unemp_rate",
             "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Sep 2026",
+            "last_period": "Oct 2026",
             "views": [
                 {
                     "label": "Level",
@@ -2690,12 +2690,12 @@
             "unit": "% of labour force",
             "title": "Unemployment rate",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-24",
+            "dataset_updated": "2026-12-02",
             "source_ref": "une_rt_m"
         },
         {
             "geo": "EE",
-            "last_date": "2026-09-01",
+            "last_date": "2026-10-01",
             "first_date": "2000-02-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?geo=EE&s_adj=SA&unit=PC_ACT&lang=en&sex=T&age=TOTAL",
             "geo_name": "Estonia",
@@ -2703,22 +2703,22 @@
             "notes": "Monthly, seasonally adjusted, ages 15-74. Monthly figures for LT are model-based estimates benchmarked to the quarterly Labour Force Survey.",
             "latest": {
                 "yoy_diff": {
-                    "change": 0.2,
-                    "date": "2026-09-01",
-                    "value": 0.9
+                    "change": 0.4,
+                    "date": "2026-10-01",
+                    "value": 1.4
                 },
                 "level": {
-                    "change": 0.2,
-                    "date": "2026-09-01",
-                    "value": 8
+                    "change": 0.1,
+                    "date": "2026-10-01",
+                    "value": 8.2
                 }
             },
-            "new_data_since": "2026-11-05",
+            "new_data_since": "2026-12-02",
             "concept": "unemp_rate",
             "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Sep 2026",
+            "last_period": "Oct 2026",
             "views": [
                 {
                     "label": "Level",
@@ -2737,12 +2737,12 @@
             "unit": "% of labour force",
             "title": "Unemployment rate",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-24",
+            "dataset_updated": "2026-12-02",
             "source_ref": "une_rt_m"
         },
         {
             "geo": "LT",
-            "last_date": "2026-09-01",
+            "last_date": "2026-10-01",
             "first_date": "1998-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?geo=LT&s_adj=SA&unit=PC_ACT&lang=en&sex=T&age=Y_LT25",
             "geo_name": "Lithuania",
@@ -2750,22 +2750,22 @@
             "notes": "",
             "latest": {
                 "ma:3": {
-                    "change": 0.83334,
-                    "date": "2026-09-01",
-                    "value": 12.86667
+                    "change": 0.23333,
+                    "date": "2026-10-01",
+                    "value": 16.03333
                 },
                 "level": {
-                    "change": 1.5,
-                    "date": "2026-09-01",
-                    "value": 14
+                    "change": -0.6,
+                    "date": "2026-10-01",
+                    "value": 15.9
                 }
             },
-            "new_data_since": "2026-11-05",
+            "new_data_since": "2026-12-02",
             "concept": "youth_unemp_rate",
             "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Sep 2026",
+            "last_period": "Oct 2026",
             "views": [
                 {
                     "label": "Level",
@@ -2784,12 +2784,12 @@
             "unit": "% of labour force under 25",
             "title": "Youth unemployment rate (under 25)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-24",
+            "dataset_updated": "2026-12-02",
             "source_ref": "une_rt_m"
         },
         {
             "geo": "EA21",
-            "last_date": "2026-09-01",
+            "last_date": "2026-10-01",
             "first_date": "2000-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?geo=EA21&s_adj=SA&unit=PC_ACT&lang=en&sex=T&age=Y_LT25",
             "geo_name": "Euro area",
@@ -2797,22 +2797,22 @@
             "notes": "",
             "latest": {
                 "ma:3": {
-                    "change": 0.06667,
-                    "date": "2026-09-01",
-                    "value": 15.2
+                    "change": 0.1,
+                    "date": "2026-10-01",
+                    "value": 15.56667
                 },
                 "level": {
-                    "change": 0.3,
-                    "date": "2026-09-01",
-                    "value": 15.4
+                    "change": 0.1,
+                    "date": "2026-10-01",
+                    "value": 15.7
                 }
             },
-            "new_data_since": "2026-11-05",
+            "new_data_since": "2026-12-02",
             "concept": "youth_unemp_rate",
             "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Sep 2026",
+            "last_period": "Oct 2026",
             "views": [
                 {
                     "label": "Level",
@@ -2831,7 +2831,7 @@
             "unit": "% of labour force under 25",
             "title": "Youth unemployment rate (under 25)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-24",
+            "dataset_updated": "2026-12-02",
             "source_ref": "une_rt_m"
         },
         {
@@ -3521,7 +3521,7 @@
         },
         {
             "geo": "LT",
-            "last_date": "2026-04-01",
+            "last_date": "2026-07-01",
             "first_date": "2011-01-01",
             "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S3R0050",
             "geo_name": "Lithuania",
@@ -3529,22 +3529,22 @@
             "notes": "Statistics Lithuania, whole economy including sole proprietorships, both sexes, gross. Break in 2019 Q1: the tax reform moved employer social contributions to employees and raised gross wages by a factor of 1.289, so y/y growth during 2019 is not comparable.",
             "latest": {
                 "yoy": {
-                    "change": 0.840746,
-                    "date": "2026-04-01",
-                    "value": 10.14737
+                    "change": -0.572506,
+                    "date": "2026-07-01",
+                    "value": 9.574864
                 },
                 "level": {
-                    "change": 73.2,
-                    "date": "2026-04-01",
-                    "value": 2616
+                    "change": 31,
+                    "date": "2026-07-01",
+                    "value": 2647
                 }
             },
-            "new_data_since": "2026-09-16",
+            "new_data_since": "2026-12-02",
             "concept": "wages",
             "stale": false,
             "group": "",
             "freq": "Q",
-            "last_period": "2026 Q2",
+            "last_period": "2026 Q3",
             "views": [
                 {
                     "label": "% change, y/y",
@@ -3563,7 +3563,7 @@
             "unit": "EUR per month",
             "title": "Average gross monthly earnings",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-09-16",
+            "dataset_updated": "2026-12-02",
             "source_ref": "S3R0050_M3060322"
         },
         {
@@ -3746,7 +3746,7 @@
         },
         {
             "geo": "LT",
-            "last_date": "2026-04-01",
+            "last_date": "2026-07-01",
             "first_date": "2011-01-01",
             "source_url": "",
             "geo_name": "Lithuania",
@@ -3754,22 +3754,22 @@
             "notes": "Gross earnings deflated by the HICP (quarterly average, 2025 = 100). Inherits the 2019 Q1 break in gross wages (tax reform, wages ×1.289).",
             "latest": {
                 "yoy": {
-                    "change": -0.833901,
-                    "date": "2026-04-01",
-                    "value": 4.783616
+                    "change": -1.107635,
+                    "date": "2026-07-01",
+                    "value": 3.675981
                 },
                 "level": {
-                    "change": 18.873,
-                    "date": "2026-04-01",
-                    "value": 2489.69
+                    "change": 13.225,
+                    "date": "2026-07-01",
+                    "value": 2502.915
                 }
             },
-            "new_data_since": "2026-09-16",
+            "new_data_since": "2026-12-02",
             "concept": "real_wages",
             "stale": false,
             "group": "",
             "freq": "Q",
-            "last_period": "2026 Q2",
+            "last_period": "2026 Q3",
             "views": [
                 {
                     "label": "% change, y/y",
@@ -3788,9 +3788,9 @@
             "unit": "EUR per month, 2025 prices",
             "title": "Real average gross earnings",
             "source_name": "Statistics Lithuania; Eurostat",
-            "dataset_updated": "2026-09-16",
+            "dataset_updated": "2026-12-01",
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-12-02T03:33:39.100"
+    "generated": "2026-12-02T10:36:56.467"
 }
