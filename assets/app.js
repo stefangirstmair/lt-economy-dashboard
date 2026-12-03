@@ -91,11 +91,10 @@ function renderChrome() {
 
   const nav = document.getElementById("nav-links");
   const home = PAGE ? ROOT : "";
-  const links = [[`${home}#overview`, "Overview"], ...SECTIONS.map((s) => [`${ROOT}${s.slug}/`, s.title, s.id]),
-    [`${home}#calendar`, "Calendar"], [`${home}#about`, "About"]];
+  const links = [[`${home}#overview`, "Overview"], ...SECTIONS.map((s) => [`${ROOT}${s.slug}/`, s.title, s.id])];
   nav.replaceChildren(...links.map(([href, t, id]) => el("li", {},
-    el("a", { href, "data-sec": id ?? href.split("#")[1], class: PAGE && id === PAGE ? "active" : null,
-      "aria-current": PAGE && id === PAGE ? "page" : null }, t))));
+    el("a", { href, class: (id ?? null) === PAGE ? "active" : null,
+      "aria-current": (id ?? null) === PAGE ? "page" : null }, t))));
 
   const rc = document.getElementById("range");
   const group = el("div", { class: "segmented", role: "group", "aria-label": "Time range" },
@@ -104,15 +103,6 @@ function renderChrome() {
       onclick: () => { state.range = r.id; save("range", r.id); renderChrome(); rerenderAll(); },
     }, r.label)));
   rc.replaceChildren(el("span", {}, "Period"), group);
-
-  // highlight the section in view (home page; a topic page keeps its own tab highlighted)
-  if (PAGE) return;
-  const obs = new IntersectionObserver((entries) => {
-    for (const e of entries) if (e.isIntersecting) {
-      nav.querySelectorAll("a").forEach((a) => a.classList.toggle("active", a.dataset.sec === e.target.id));
-    }
-  }, { rootMargin: "-40% 0px -55% 0px" });
-  document.querySelectorAll("section.block").forEach((s) => obs.observe(s));
 }
 
 // ── overview ─────────────────────────────────────────────────────────────────
