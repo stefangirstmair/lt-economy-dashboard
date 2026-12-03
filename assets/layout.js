@@ -7,6 +7,7 @@
 //   contrib : stacked bars of contributions + a total (GDP growth decomposition)
 //   scatter : connected scatter of two series over time (Beveridge curve)
 //
+// `home: true`: also shown on the Overview (home page); the section's own page shows all its charts.
 // Sections: `slug` is the folder of the section's own page (catalogue/site/pages/pages.toml),
 // `title` is the short label in the navigation, `heading` the section's H2 on the page.
 
@@ -23,11 +24,12 @@ export const SECTIONS = [
   {
     id: "growth",
     slug: "growth",
+    more: "growth",
     title: "Growth",
     heading: "Economic growth in Lithuania",
     intro: "Output, its expenditure components, monthly activity and sentiment.",
     charts: [
-      { type: "lines", title: "Real GDP", concept: "gdp_real", view: "yoy" },
+      { type: "lines", home: true, title: "Real GDP", concept: "gdp_real", view: "yoy" },
       {
         type: "contrib", title: "What drove GDP growth",
         bars: [
@@ -42,7 +44,7 @@ export const SECTIONS = [
         maxYears: 6,
       },
       {
-        type: "lines", title: "GDP components, real", view: "yoy",
+        type: "lines", home: true, title: "GDP components, real", view: "yoy",
         series: [
           { id: "consumption_real.LT", label: "Consumption" },
           { id: "investment_real.LT",  label: "Investment" },
@@ -58,12 +60,13 @@ export const SECTIONS = [
   },
   {
     id: "labour",
-    slug: "labour-market",
-    title: "Labour market",
-    heading: "Lithuania's labour market",
+    slug: "labor-market",
+    more: "the labor market",
+    title: "Labor market",
+    heading: "Lithuania's labor market",
     intro: "Unemployment, employment, vacancies and wages.",
     charts: [
-      { type: "lines", title: "Unemployment rate", concept: "unemp_rate" },
+      { type: "lines", home: true, title: "Unemployment rate", concept: "unemp_rate" },
       { type: "lines", title: "Employment rate (20-64)", concept: "emp_rate" },
       { type: "lines", title: "Job vacancy rate", concept: "jvr" },
       {
@@ -75,14 +78,14 @@ export const SECTIONS = [
       { type: "lines", title: "Vacancies per unemployed person", series: [{ id: "vu_ratio.LT", label: "Lithuania" }] },
       { type: "lines", title: "Job vacancies, monthly (experimental)", series: [{ id: "vacancies_m.LT", label: "Lithuania" }] },
       {
-        type: "lines", title: "Average gross wages", view: "yoy",
+        type: "lines", home: true, title: "Average gross wages", view: "yoy",
         series: [
           { id: "wages.LT",      label: "Nominal" },
           { id: "real_wages.LT", label: "Real (HICP-deflated)" },
         ],
       },
       { type: "lines", title: "Gross wages, monthly (experimental)", series: [{ id: "wages_m.LT", label: "Lithuania" }] },
-      { type: "lines", title: "Labour cost index", concept: "lci" },
+      { type: "lines", title: "Labor cost index", concept: "lci" },
       { type: "lines", title: "Employment (national accounts)", concept: "employment" },
       { type: "lines", title: "Youth unemployment rate", concept: "youth_unemp_rate" },
     ],
@@ -90,12 +93,13 @@ export const SECTIONS = [
   {
     id: "inflation",
     slug: "inflation",
+    more: "inflation",
     title: "Inflation",
     heading: "Inflation in Lithuania",
     intro: "Consumer prices (HICP) and the GDP deflator.",
     charts: [
-            { type: "lines", title: "HICP inflation", concept: "hicp", view: "yoy" },
-      { type: "lines", title: "Core inflation", concept: "hicp_core", view: "yoy" },
+            { type: "lines", home: true, title: "HICP inflation", concept: "hicp", view: "yoy" },
+      { type: "lines", home: true, title: "Core inflation", concept: "hicp_core", view: "yoy" },
       {
         type: "lines", title: "Inflation by component, Lithuania", view: "yoy",
         series: [

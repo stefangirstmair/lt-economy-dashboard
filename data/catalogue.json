@@ -92,7 +92,7 @@
                     "unit": "%"
                 },
                 {
-                    "label": "% change, q/q annualised",
+                    "label": "% change, q/q annualized",
                     "id": "pop_ann",
                     "unit": "%"
                 },
@@ -169,7 +169,7 @@
                     "unit": "%"
                 },
                 {
-                    "label": "% change, q/q annualised",
+                    "label": "% change, q/q annualized",
                     "id": "pop_ann",
                     "unit": "%"
                 },
@@ -246,7 +246,7 @@
                     "unit": "%"
                 },
                 {
-                    "label": "% change, q/q annualised",
+                    "label": "% change, q/q annualized",
                     "id": "pop_ann",
                     "unit": "%"
                 },
@@ -1581,7 +1581,7 @@
                     "unit": "%"
                 },
                 {
-                    "label": "% change, q/q annualised",
+                    "label": "% change, q/q annualized",
                     "id": "pop_ann",
                     "unit": "%"
                 },
@@ -1908,7 +1908,7 @@
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=LT&coicop18=TOTAL&unit=I25&lang=en",
             "geo_name": "Lithuania",
             "id": "hicp.LT",
-            "notes": "Harmonised index of consumer prices, all items, not seasonally adjusted.",
+            "notes": "Harmonized index of consumer prices, all items, not seasonally adjusted.",
             "latest": {
                 "pop": {
                     "change": 0.3005955,
@@ -1965,7 +1965,7 @@
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=EA21&coicop18=TOTAL&unit=I25&lang=en",
             "geo_name": "Euro area",
             "id": "hicp.EA21",
-            "notes": "Harmonised index of consumer prices, all items, not seasonally adjusted.",
+            "notes": "Harmonized index of consumer prices, all items, not seasonally adjusted.",
             "latest": {
                 "pop": {
                     "change": -1.080352,
@@ -2022,7 +2022,7 @@
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=LV&coicop18=TOTAL&unit=I25&lang=en",
             "geo_name": "Latvia",
             "id": "hicp.LV",
-            "notes": "Harmonised index of consumer prices, all items, not seasonally adjusted.",
+            "notes": "Harmonized index of consumer prices, all items, not seasonally adjusted.",
             "latest": {
                 "pop": {
                     "change": -0.5010843,
@@ -2079,7 +2079,7 @@
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=EE&coicop18=TOTAL&unit=I25&lang=en",
             "geo_name": "Estonia",
             "id": "hicp.EE",
-            "notes": "Harmonised index of consumer prices, all items, not seasonally adjusted.",
+            "notes": "Harmonized index of consumer prices, all items, not seasonally adjusted.",
             "latest": {
                 "pop": {
                     "change": -0.3564467,
@@ -2559,7 +2559,7 @@
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?geo=LT&s_adj=SA&unit=PC_ACT&lang=en&sex=T&age=TOTAL",
             "geo_name": "Lithuania",
             "id": "unemp_rate.LT",
-            "notes": "Monthly, seasonally adjusted, ages 15-74. Monthly figures for LT are model-based estimates benchmarked to the quarterly Labour Force Survey.",
+            "notes": "Monthly, seasonally adjusted, ages 15-74. Monthly figures for LT are model-based estimates benchmarked to the quarterly Labor Force Survey.",
             "latest": {
                 "yoy_diff": {
                     "change": -0.2,
@@ -2582,7 +2582,7 @@
                 {
                     "label": "Level",
                     "id": "level",
-                    "unit": "% of labour force"
+                    "unit": "% of labor force"
                 },
                 {
                     "label": "Change on a year earlier",
@@ -2593,7 +2593,7 @@
             "source": "eurostat",
             "section": "labour",
             "default_view": "level",
-            "unit": "% of labour force",
+            "unit": "% of labor force",
             "title": "Unemployment rate",
             "source_name": "Eurostat",
             "dataset_updated": "2026-12-02",
@@ -2606,7 +2606,7 @@
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?geo=EA21&s_adj=SA&unit=PC_ACT&lang=en&sex=T&age=TOTAL",
             "geo_name": "Euro area",
             "id": "unemp_rate.EA21",
-            "notes": "Monthly, seasonally adjusted, ages 15-74. Monthly figures for LT are model-based estimates benchmarked to the quarterly Labour Force Survey.",
+            "notes": "Monthly, seasonally adjusted, ages 15-74. Monthly figures for LT are model-based estimates benchmarked to the quarterly Labor Force Survey.",
             "latest": {
                 "yoy_diff": {
                     "change": 0.1,
@@ -2629,7 +2629,7 @@
                 {
                     "label": "Level",
                     "id": "level",
-                    "unit": "% of labour force"
+                    "unit": "% of labor force"
                 },
                 {
                     "label": "Change on a year earlier",
@@ -2640,7 +2640,7 @@
             "source": "eurostat",
             "section": "labour",
             "default_view": "level",
-            "unit": "% of labour force",
+            "unit": "% of labor force",
             "title": "Unemployment rate",
             "source_name": "Eurostat",
             "dataset_updated": "2026-12-02",
@@ -2653,7 +2653,7 @@
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?geo=LV&s_adj=SA&unit=PC_ACT&lang=en&sex=T&age=TOTAL",
             "geo_name": "Latvia",
             "id": "unemp_rate.LV",
-            "notes": "Monthly, seasonally adjusted, ages 15-74. Monthly figures for LT are model-based estimates benchmarked to the quarterly Labour Force Survey.",
+            "notes": "Monthly, seasonally adjusted, ages 15-74. Monthly figures for LT are model-based estimates benchmarked to the quarterly Labor Force Survey.",
             "latest": {
                 "yoy_diff": {
                     "change": 0.3,
@@ -2676,7 +2676,7 @@
                 {
                     "label": "Level",
                     "id": "level",
-                    "unit": "% of labour force"
+                    "unit": "% of labor force"
                 },
                 {
                     "label": "Change on a year earlier",
@@ -2687,7 +2687,7 @@
             "source": "eurostat",
             "section": "labour",
             "default_view": "level",
-            "unit": "% of labour force",
+            "unit": "% of labor force",
             "title": "Unemployment rate",
             "source_name": "Eurostat",
             "dataset_updated": "2026-12-02",
@@ -2700,7 +2700,7 @@
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?geo=EE&s_adj=SA&unit=PC_ACT&lang=en&sex=T&age=TOTAL",
             "geo_name": "Estonia",
             "id": "unemp_rate.EE",
-            "notes": "Monthly, seasonally adjusted, ages 15-74. Monthly figures for LT are model-based estimates benchmarked to the quarterly Labour Force Survey.",
+            "notes": "Monthly, seasonally adjusted, ages 15-74. Monthly figures for LT are model-based estimates benchmarked to the quarterly Labor Force Survey.",
             "latest": {
                 "yoy_diff": {
                     "change": 0.4,
@@ -2723,7 +2723,7 @@
                 {
                     "label": "Level",
                     "id": "level",
-                    "unit": "% of labour force"
+                    "unit": "% of labor force"
                 },
                 {
                     "label": "Change on a year earlier",
@@ -2734,7 +2734,7 @@
             "source": "eurostat",
             "section": "labour",
             "default_view": "level",
-            "unit": "% of labour force",
+            "unit": "% of labor force",
             "title": "Unemployment rate",
             "source_name": "Eurostat",
             "dataset_updated": "2026-12-02",
@@ -2770,18 +2770,18 @@
                 {
                     "label": "Level",
                     "id": "level",
-                    "unit": "% of labour force under 25"
+                    "unit": "% of labor force under 25"
                 },
                 {
                     "label": "3-month moving average",
                     "id": "ma:3",
-                    "unit": "% of labour force under 25"
+                    "unit": "% of labor force under 25"
                 }
             ],
             "source": "eurostat",
             "section": "labour",
             "default_view": "level",
-            "unit": "% of labour force under 25",
+            "unit": "% of labor force under 25",
             "title": "Youth unemployment rate (under 25)",
             "source_name": "Eurostat",
             "dataset_updated": "2026-12-02",
@@ -2817,18 +2817,18 @@
                 {
                     "label": "Level",
                     "id": "level",
-                    "unit": "% of labour force under 25"
+                    "unit": "% of labor force under 25"
                 },
                 {
                     "label": "3-month moving average",
                     "id": "ma:3",
-                    "unit": "% of labour force under 25"
+                    "unit": "% of labor force under 25"
                 }
             ],
             "source": "eurostat",
             "section": "labour",
             "default_view": "level",
-            "unit": "% of labour force under 25",
+            "unit": "% of labor force under 25",
             "title": "Youth unemployment rate (under 25)",
             "source_name": "Eurostat",
             "dataset_updated": "2026-12-02",
@@ -2841,7 +2841,7 @@
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_q?geo=LT&s_adj=SA&unit=PC_ACT&lang=en&sex=T&age=Y15-74",
             "geo_name": "Lithuania",
             "id": "unemp_rate_q.LT",
-            "notes": "Quarterly Labour Force Survey; paired with the vacancy rate for the Beveridge curve.",
+            "notes": "Quarterly Labor Force Survey; paired with the vacancy rate for the Beveridge curve.",
             "latest": {
                 "level": {
                     "change": -0.7,
@@ -2859,13 +2859,13 @@
                 {
                     "label": "Level",
                     "id": "level",
-                    "unit": "% of labour force"
+                    "unit": "% of labor force"
                 }
             ],
             "source": "eurostat",
             "section": "labour",
             "default_view": "level",
-            "unit": "% of labour force",
+            "unit": "% of labor force",
             "title": "Unemployment rate (quarterly, LFS)",
             "source_name": "Eurostat",
             "dataset_updated": "2026-11-06",
@@ -3620,7 +3620,7 @@
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_r2_q?geo=LT&s_adj=SCA&lcstruct=D1_D4_MD5&unit=I20&lang=en&nace_r2=B-S",
             "geo_name": "Lithuania",
             "id": "lci.LT",
-            "notes": "Hourly labour costs, industry, construction and services (NACE Rev. 2 B-S).",
+            "notes": "Hourly labor costs, industry, construction and services (NACE Rev. 2 B-S).",
             "latest": {
                 "yoy": {
                     "change": 0.747704,
@@ -3655,7 +3655,7 @@
             "section": "labour",
             "default_view": "yoy",
             "unit": "index, 2020 = 100",
-            "title": "Labour cost index",
+            "title": "Labor cost index",
             "source_name": "Eurostat",
             "dataset_updated": "2026-11-19",
             "source_ref": "lc_lci_r2_q"
@@ -3667,7 +3667,7 @@
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_r2_q?geo=EA21&s_adj=SCA&lcstruct=D1_D4_MD5&unit=I20&lang=en&nace_r2=B-S",
             "geo_name": "Euro area",
             "id": "lci.EA21",
-            "notes": "Hourly labour costs, industry, construction and services (NACE Rev. 2 B-S).",
+            "notes": "Hourly labor costs, industry, construction and services (NACE Rev. 2 B-S).",
             "latest": {
                 "yoy": {
                     "change": 0.227715,
@@ -3702,7 +3702,7 @@
             "section": "labour",
             "default_view": "yoy",
             "unit": "index, 2020 = 100",
-            "title": "Labour cost index",
+            "title": "Labor cost index",
             "source_name": "Eurostat",
             "dataset_updated": "2026-11-19",
             "source_ref": "lc_lci_r2_q"
@@ -3714,7 +3714,7 @@
             "source_url": "",
             "geo_name": "Lithuania",
             "id": "vu_ratio.LT",
-            "notes": "Labour-market tightness: job vacancies divided by LFS unemployed persons.",
+            "notes": "Labor-market tightness: job vacancies divided by LFS unemployed persons.",
             "latest": {
                 "level": {
                     "change": 0.0320186,
@@ -3792,5 +3792,5 @@
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-12-03T14:18:57.295"
+    "generated": "2026-12-03T14:42:01.583"
 }

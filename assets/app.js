@@ -151,7 +151,7 @@ async function renderOverview(root) {
     const target = CARD_OF.get(s.id);
     const title = since(s) ? `New data on ${dayLabel(since(s))}` : null;
     return el("li", { title },
-      el("a", { href: `#${target}`, onclick: (ev) => { ev.preventDefault(); goToCard(target); } },
+      el("a", { href: CARD_HREF.get(target), onclick: (ev) => { if (document.getElementById(target)) { ev.preventDefault(); goToCard(target); } } },
         el("span", {}, s.title),
         el("span", { class: "when" }, s.last_period),
         el("span", { class: "val" }, `${fmt(L?.value, vm.unit)}${unitSuffix(vm.unit)}`)));
@@ -197,7 +197,7 @@ function calendarCard() {
           el("ul", {}, es.map((e) => el("li", {},
             el("span", { class: "cal-time" }, e.time),
             el("span", { class: "cal-title" },
-              e.section ? el("a", { href: `#${e.section}`, title: `Go to ${SECTION_NAME[e.section] ?? e.section}` }, e.title) : e.title,
+              e.section ? el("a", { href: `${ROOT}${SECTIONS.find((s) => s.id === e.section)?.slug ?? ""}/`, title: `Go to ${SECTION_NAME[e.section] ?? e.section}` }, e.title) : e.title,
               e.flash ? el("span", { class: "flash-tag" }, "Flash") : null),
             el("span", { class: "cal-period" }, e.period),
             el("span", { class: "cal-src" }, SRC_SHORT[e.source] ?? e.source)))))),
@@ -234,7 +234,8 @@ async function drawSpark(node, t) {
 }
 
 // ── chart anchors: each card gets an id; a series links to the first card that shows it ───────────────
-const CARD_OF = new Map();          // series id → card element id
+const CARD_OF = new Map();          // series id → card element id (an Overview chart if there is one)
+const CARD_HREF = new Map();        // card element id → link to it (this page, or the section's own page)
 const dayLabel = (iso) => { const d = utc(iso); return `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
 
 function cardSeriesIds(c) {
@@ -251,15 +252,17 @@ function indexCards() {
     for (let k = 2; used.has(id); k++) id = `${base}-${k}`;
     used.add(id);
     c._anchor = id;
-    for (const sid of cardSeriesIds(c)) if (!CARD_OF.has(sid)) CARD_OF.set(sid, id);
+    CARD_HREF.set(id, (PAGE ? sec.id === PAGE : c.home) ? `#${id}` : `${ROOT}${sec.slug}/#${id}`);
+    for (const sid of cardSeriesIds(c))
+      if (!CARD_OF.has(sid) || (c.home && !CARD_HREF.get(CARD_OF.get(sid)).startsWith("#"))) CARD_OF.set(sid, id);
   }
 }
 
-function goToCard(id) {
+function goToCard(id, smooth = true) {
   const card = document.getElementById(id);
   if (!card) return;
   history.replaceState(null, "", `#${id}`);
-  card.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+  card.scrollIntoView({ behavior: !smooth || matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
   card.classList.remove("flash"); void card.offsetWidth; card.classList.add("flash");
   setTimeout(() => card.classList.remove("flash"), 1700);
 }
@@ -270,10 +273,10 @@ function renderSections(root) {
     if (PAGE && sec.id !== PAGE) continue;
     const s = el("section", { class: "block", id: sec.id },
       el("h2", {}, PAGE ? "Charts" : sec.heading ?? sec.title),
-      el("p", { class: "intro" }, sec.intro,
-        PAGE ? null : [" ", el("a", { href: `${ROOT}${sec.slug}/` }, `${sec.title}: explanations and sources`)]));
+      PAGE ? el("p", { class: "intro" }, sec.intro) : el("p", { class: "intro" }));
     const grid = el("div", { class: "grid" });
     for (const c of sec.charts) {
+      if (!PAGE && !c.home) continue;
       if (c.type === "subhead") {
         grid.append(el("div", { class: "subhead" },
           el("h3", {}, c.title, c.tag ? el("span", { class: "tag" }, c.tag) : null),
@@ -284,6 +287,13 @@ function renderSections(root) {
       if (card) { if (c._anchor) card.id = c._anchor; grid.append(card); }
     }
     s.append(grid);
+    if (!PAGE) {
+      const more = sec.charts.filter((c) => c.type !== "subhead" && !c.home).length;
+      s.append(el("a", { class: "more-link", href: `${ROOT}${sec.slug}/` },
+        el("strong", {}, `More on ${sec.more}`),
+        el("span", { class: "more-what" }, `${more} more charts, explanations and sources`),
+        el("span", { class: "more-arrow", "aria-hidden": "true" }, "→")));
+    }
     root.append(s);
   }
 }
@@ -627,7 +637,7 @@ function downloadCsv(c, shown, view, unit) {
 }
 
 // ── lifecycle ────────────────────────────────────────────────────────────────
-function rerenderAll() { for (const c of state.charts) c.draw(c.node); }
+function rerenderAll() { return Promise.allSettled(state.charts.map((c) => c.draw(c.node))); }
 
 function setupTheme() {
   const btn = document.getElementById("theme-toggle");
@@ -667,11 +677,11 @@ async function main() {
   renderSections(root);
   renderChrome();
   setupTheme();
-  rerenderAll();
+  const drawn = rerenderAll();
   if (HASH_INFO[location.hash]) openInfo(HASH_INFO[location.hash]);
-  else if (location.hash.startsWith("#chart-")) requestAnimationFrame(() => goToCard(location.hash.slice(1)));
+  else if (location.hash.startsWith("#chart-")) drawn.then(() => goToCard(location.hash.slice(1), false));   // after the charts have their final height
   else if (location.hash.length > 1)      // e.g. ../#calendar from a topic page: drawn only now, so scroll now
-    requestAnimationFrame(() => document.getElementById(location.hash.slice(1))?.scrollIntoView());
+    drawn.then(() => document.getElementById(location.hash.slice(1))?.scrollIntoView());
 
   let t;
   let lastW = window.innerWidth;
