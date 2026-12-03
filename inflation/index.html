@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inflation in Lithuania: HICP, Core Inflation, Components</title>
+  <meta name="description" content="Lithuania's HICP and core inflation, services, goods, food and energy, and the GDP deflator, compared with the euro area, Latvia and Estonia. Eurostat data." />
+  <meta name="theme-color" content="#3b4a1e" />
+  <meta name="author" content="Stefan Girstmair" />
+  <link rel="canonical" href="https://stefangirstmair.github.io/lt-economy-dashboard/inflation/" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <!-- Sharing previews (Open Graph, X). og-image.png is a fixed picture with no data in it, so it never goes stale. -->
+  <meta property="og:site_name" content="Lithuanian Economy Dashboard" />
+  <meta property="og:title" content="Inflation in Lithuania: HICP, Core Inflation, Components" />
+  <meta property="og:description" content="Lithuania's HICP and core inflation, services, goods, food and energy, and the GDP deflator, compared with the euro area, Latvia and Estonia. Eurostat data." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:url" content="https://stefangirstmair.github.io/lt-economy-dashboard/inflation/" />
+  <meta property="og:image" content="https://stefangirstmair.github.io/lt-economy-dashboard/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Lithuanian Economy Dashboard: line charts of growth, labour market and inflation" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@GirstmairStefan" />
+  <!-- Structured data. No licence is declared until DECISIONS O4 is resolved. -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"inLanguage":"en","name":"Inflation in Lithuania: HICP, Core Inflation, Components","isPartOf":{"name":"Lithuanian Economy Dashboard","@type":"WebSite","url":"https://stefangirstmair.github.io/lt-economy-dashboard/"},"author":{"name":"Stefan Girstmair","@type":"Person","url":"https://stefangirstmair.github.io/"},"dateModified":"2026-12-01","@type":"WebPage","description":"Lithuania's HICP and core inflation, services, goods, food and energy, and the GDP deflator, compared with the euro area, Latvia and Estonia. Eurostat data.","url":"https://stefangirstmair.github.io/lt-economy-dashboard/inflation/"},{"itemListElement":[{"name":"Lithuanian Economy Dashboard","item":"https://stefangirstmair.github.io/lt-economy-dashboard/","position":1,"@type":"ListItem"},{"name":"Inflation","item":"https://stefangirstmair.github.io/lt-economy-dashboard/inflation/","position":2,"@type":"ListItem"}],"@type":"BreadcrumbList"}]}</script>
+  <!-- Google Analytics (same property as the distribution plotter) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D0HC79KE8B"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-D0HC79KE8B');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Slab:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/site.css" />
+  <!-- defer: no render blocking; deferred and module scripts still run in document order (d3, Plot, app.js) -->
+  <script defer src="../vendor/d3-7.9.0.min.js"></script>
+  <script defer src="../vendor/plot-0.6.16.umd.min.js"></script>
+  <script type="module" src="../assets/app.js"></script>
+</head>
+<body data-section="inflation">
+  <header class="site-header">
+    <div class="inner">
+      <div>
+        <h1>Inflation in Lithuania</h1>
+        <p class="lede">Consumer prices, core inflation, the main components and the GDP deflator. Part of the <a href="../">Lithuanian Economy Dashboard</a>.
+          A personal project, not an official publication of Lietuvos bankas.</p>
+        <p id="updated">Loading…</p>
+      </div>
+      <button id="theme-toggle" class="theme-toggle" type="button">Dark mode</button>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Sections">
+    <div class="inner">
+      <!-- Static links for crawlers and no-JavaScript readers; app.js rebuilds the list -->
+      <ul id="nav-links">
+        <li><a href="../#overview">Overview</a></li>
+        <li><a href="../growth/">Growth</a></li>
+        <li><a href="../labour-market/">Labour market</a></li>
+        <li><a href="../inflation/" class="active" aria-current="page">Inflation</a></li>
+        <li><a href="../#calendar">Calendar</a></li>
+        <li><a href="../#about">About</a></li>
+      </ul>
+      <div id="range" class="range-control"></div>
+    </div>
+  </nav>
+
+  <div class="about-wrap latest-wrap">
+    <section class="block" id="latest">
+      <h2>Latest figures</h2>
+      <div class="static-table"><table><thead><tr><th>Indicator</th><th>Period</th><th class="num">Lithuania</th><th class="num">Previous period</th><th class="num">Euro area</th></tr></thead><tbody>
+<tr><td>HICP inflation <small>(% change, y/y)</small></td><td>Nov 2026</td><td class="num main">6.1%</td><td class="num">6.1%</td><td class="num">3.7%</td></tr>
+<tr><td>HICP inflation <small>(% change, m/m)</small></td><td>Nov 2026</td><td class="num main">0.4%</td><td class="num">0.1%</td><td class="num">-0.6%</td></tr>
+<tr><td>Core inflation (excl. energy, food, alcohol, tobacco) <small>(% change, y/y)</small></td><td>Nov 2026</td><td class="num main">3.5%</td><td class="num">3.8%</td><td class="num">2.4%</td></tr>
+<tr><td>Services <small>(% change, y/y)</small></td><td>Nov 2026</td><td class="num main">6.2%</td><td class="num">6.7%</td><td class="num">3.1%</td></tr>
+<tr><td>Non-energy industrial goods <small>(% change, y/y)</small></td><td>Nov 2026</td><td class="num main">0.9%</td><td class="num">0.9%</td><td class="num">–</td></tr>
+<tr><td>Food, alcohol and tobacco <small>(% change, y/y)</small></td><td>Nov 2026</td><td class="num main">2.3%</td><td class="num">0.7%</td><td class="num">–</td></tr>
+<tr><td>Energy <small>(% change, y/y)</small></td><td>Nov 2026</td><td class="num main">29.3%</td><td class="num">32.6%</td><td class="num">–</td></tr>
+<tr><td>GDP deflator <small>(% change, y/y)</small></td><td>2026 Q3</td><td class="num main">7.1%</td><td class="num">5.4%</td><td class="num">–</td></tr>
+</tbody></table></div>
+      <p>Euro area: shown when a figure for the same period is available.</p>
+    </section>
+  </div>
+
+  <main id="content">
+    <noscript><p>The charts need JavaScript. The latest figures and the explanations work without it.</p></noscript>
+    <p class="loading">Loading data…</p>
+  </main>
+
+  <div class="about-wrap">
+    <section class="block" id="about">
+      <h2>How to read these figures</h2>
+      <p>Inflation is the rate at which prices rise. This page uses the Harmonised Index of Consumer Prices (HICP), which all EU countries calculate in the same way. Lithuania's figures can therefore be compared directly with those of Latvia, Estonia and the euro area. The HICP is also the index that the European Central Bank uses for its inflation target.</p>
+      <p>The usual headline number compares prices with the same month a year earlier (y/y). It can move even if prices do not change this month, because an unusual month a year ago drops out of the comparison. The month-on-month rate (m/m) is more up to date, but it is not adjusted for the season: sales and holiday prices can move it a lot.</p>
+      <p>Core inflation leaves out energy, food, alcohol and tobacco. These prices often swing for reasons outside the country, such as world oil prices or harvests, so core inflation gives a better idea of the underlying trend. The component chart shows which part is moving: services, goods, food or energy. Prices for services often depend more on wages at home, whereas goods and energy depend more on prices abroad.</p>
+      <p>The GDP deflator is a wider measure. It covers the prices of everything produced in Lithuania, including exports and investment goods, and leaves out imports. It can thus differ from consumer price inflation, especially when import prices change sharply.</p>
+    </section>
+    <section class="block" id="sources">
+      <h2>Sources</h2>
+      <div class="static-table"><table><thead><tr><th>Indicator (Lithuania)</th><th>Source</th><th>Dataset</th></tr></thead><tbody>
+<tr><td>HICP inflation</td><td>Eurostat</td><td>prc_hicp_minr</td></tr>
+<tr><td>Core inflation (excl. energy, food, alcohol, tobacco)</td><td>Eurostat</td><td>prc_hicp_minr</td></tr>
+<tr><td>Services</td><td>Eurostat</td><td>prc_hicp_minr</td></tr>
+<tr><td>Non-energy industrial goods</td><td>Eurostat</td><td>prc_hicp_minr</td></tr>
+<tr><td>Food, alcohol and tobacco</td><td>Eurostat</td><td>prc_hicp_minr</td></tr>
+<tr><td>Energy</td><td>Eurostat</td><td>prc_hicp_minr</td></tr>
+<tr><td>GDP deflator</td><td>Eurostat</td><td>namq_10_gdp</td></tr>
+</tbody></table></div>
+      <p>Each chart can be shown as a table or downloaded as CSV. Official releases:
+        <a href="https://ec.europa.eu/eurostat">Eurostat</a> and
+        <a href="https://osp.stat.gov.lt/">Statistics Lithuania</a>.
+        Next releases: <a href="../#calendar">release calendar</a>.</p>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <p>Sources: Eurostat and Statistics Lithuania (Oficialiosios statistikos portalas). Growth rates are computed from the published levels and checked against Eurostat's own rates.</p>
+      <p>A personal project by Stefan Girstmair, built in spare time and updated automatically every week. It is not an
+        official publication of Lietuvos bankas or any other institution, nor endorsed by them, and the views and any
+        errors are my own. For the forecasts and analysis of Lietuvos bankas, see its
+        <a href="https://www.lb.lt/en/" rel="noopener">website</a>.</p>
+      <p>&copy; Stefan Girstmair &mdash; <a href="https://stefangirstmair.github.io/" target="_blank" rel="noopener">Website</a></p>
+    </div>
+  </footer>
+</body>
+</html>

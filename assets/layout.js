@@ -7,7 +7,8 @@
 //   contrib : stacked bars of contributions + a total (GDP growth decomposition)
 //   scatter : connected scatter of two series over time (Beveridge curve)
 //
-// Sections: `title` is the short label in the navigation, `heading` the section's H2 on the page.
+// Sections: `slug` is the folder of the section's own page (catalogue/site/pages/pages.toml),
+// `title` is the short label in the navigation, `heading` the section's H2 on the page.
 
 export const TILES = [
   { id: "gdp_real.LT",   view: "yoy",   label: "Real GDP growth" },
@@ -21,6 +22,7 @@ export const TILES = [
 export const SECTIONS = [
   {
     id: "growth",
+    slug: "growth",
     title: "Growth",
     heading: "Economic growth in Lithuania",
     intro: "Output, its expenditure components, monthly activity and sentiment.",
@@ -56,6 +58,7 @@ export const SECTIONS = [
   },
   {
     id: "labour",
+    slug: "labour-market",
     title: "Labour market",
     heading: "Lithuania's labour market",
     intro: "Unemployment, employment, vacancies and wages.",
@@ -86,6 +89,7 @@ export const SECTIONS = [
   },
   {
     id: "inflation",
+    slug: "inflation",
     title: "Inflation",
     heading: "Inflation in Lithuania",
     intro: "Consumer prices (HICP) and the GDP deflator.",

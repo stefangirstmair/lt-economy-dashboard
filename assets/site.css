@@ -285,3 +285,13 @@ table.data th.ind { text-align: left; }
   .cal-day { grid-template-columns: minmax(0, 1fr); gap: 2px; }
   .cal-date { display: flex; gap: 8px; align-items: baseline; }
 }
+
+/* ── Topic pages: static tables (latest figures, sources) ───────────────── */
+.site-header .lede a { color: inherit; }
+.latest-wrap { padding-bottom: 0; }
+.static-table { overflow-x: auto; max-width: 860px; margin-bottom: 16px; }
+.static-table table { border-collapse: collapse; width: 100%; font-size: 14px; }
+.static-table th, .static-table td { padding: 7px 10px; border-bottom: 1px solid var(--border); text-align: left; }
+.static-table th { color: var(--text-2); font-weight: 500; }
+.static-table .num { text-align: right; white-space: nowrap; }
+.static-table td.main { font-weight: 700; }
