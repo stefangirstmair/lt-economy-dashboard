@@ -2,7 +2,7 @@
 
 Live site: https://stefangirstmair.github.io/lt-economy-dashboard/
 
-Growth, labour market and inflation in Lithuania, with Latvia, Estonia and the euro area. Data come from
+Growth, labor market and inflation in Lithuania, with Latvia, Estonia and the euro area. Data come from
 Eurostat and Statistics Lithuania and are refreshed automatically every week.
 
 A personal project by [Stefan Girstmair](https://stefangirstmair.github.io/). It is not an official publication
