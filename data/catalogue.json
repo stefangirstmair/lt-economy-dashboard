@@ -113,7 +113,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": "2026-12-03",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -190,7 +190,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": "2026-12-03",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -267,7 +267,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": "2026-12-03",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -324,7 +324,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP (Eurostat)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": "2026-12-03",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -371,7 +371,7 @@
             "unit": "EUR million, current prices",
             "title": "Nominal GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": "2026-12-03",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -1000,7 +1000,7 @@
         },
         {
             "geo": "LT",
-            "last_date": "2026-09-01",
+            "last_date": "2026-10-01",
             "first_date": "1998-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpr_m?geo=LT&s_adj=SCA&indic_bt=PRD&unit=I21&lang=en&nace_r2=B-D",
             "geo_name": "Lithuania",
@@ -1008,32 +1008,32 @@
             "notes": "Mining, manufacturing and energy (NACE B-D). Monthly data are volatile; the 3-month average of y/y growth is the default view.",
             "latest": {
                 "yoy_ma:3": {
-                    "change": 0.288746,
-                    "date": "2026-09-01",
-                    "value": 5.060181
+                    "change": 1.861522,
+                    "date": "2026-10-01",
+                    "value": 7.461385
                 },
                 "yoy": {
-                    "change": 3.771838,
-                    "date": "2026-09-01",
-                    "value": 6.952381
+                    "change": 2.060751,
+                    "date": "2026-10-01",
+                    "value": 10.63218
                 },
                 "level": {
-                    "change": 2,
-                    "date": "2026-09-01",
-                    "value": 112.3
+                    "change": 1.5,
+                    "date": "2026-10-01",
+                    "value": 115.5
                 },
                 "index:2019": {
-                    "change": 2.406,
-                    "date": "2026-09-01",
-                    "value": 135.0977
+                    "change": 1.8045,
+                    "date": "2026-10-01",
+                    "value": 138.9474
                 }
             },
-            "new_data_since": "2026-11-16",
+            "new_data_since": "2026-12-03",
             "concept": "industrial_production",
             "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Sep 2026",
+            "last_period": "Oct 2026",
             "views": [
                 {
                     "label": "% change, y/y",
@@ -1062,7 +1062,7 @@
             "unit": "index, 2021 = 100",
             "title": "Industrial production",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-19",
+            "dataset_updated": "2026-12-03",
             "source_ref": "sts_inpr_m"
         },
         {
@@ -1129,7 +1129,7 @@
             "unit": "index, 2021 = 100",
             "title": "Industrial production",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-19",
+            "dataset_updated": "2026-12-03",
             "source_ref": "sts_inpr_m"
         },
         {
@@ -1196,7 +1196,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-02",
+            "dataset_updated": "2026-12-03",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -1263,7 +1263,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-02",
+            "dataset_updated": "2026-12-03",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -2502,7 +2502,7 @@
             "unit": "index, 2020 = 100",
             "title": "GDP deflator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": "2026-12-03",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -2549,7 +2549,7 @@
             "unit": "index, 2020 = 100",
             "title": "GDP deflator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": "2026-12-03",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -3207,7 +3207,7 @@
             "unit": "thousand persons",
             "title": "Employment (national accounts)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-02",
+            "dataset_updated": "2026-12-03",
             "source_ref": "namq_10_pe"
         },
         {
@@ -3264,7 +3264,7 @@
             "unit": "thousand persons",
             "title": "Employment (national accounts)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-02",
+            "dataset_updated": "2026-12-03",
             "source_ref": "namq_10_pe"
         },
         {
@@ -3792,5 +3792,5 @@
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-12-03T06:51:39.252"
+    "generated": "2026-12-03T10:41:04.488"
 }
