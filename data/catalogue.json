@@ -1,5 +1,5 @@
 {
-    "today": "2026-12-02",
+    "today": "2026-12-03",
     "geo_names": {
         "EA21": "Euro area",
         "LT": "Lithuania",
@@ -3207,7 +3207,7 @@
             "unit": "thousand persons",
             "title": "Employment (national accounts)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": "2026-12-02",
             "source_ref": "namq_10_pe"
         },
         {
@@ -3264,7 +3264,7 @@
             "unit": "thousand persons",
             "title": "Employment (national accounts)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": "2026-12-02",
             "source_ref": "namq_10_pe"
         },
         {
@@ -3792,5 +3792,5 @@
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-12-02T10:36:56.467"
+    "generated": "2026-12-03T06:51:39.252"
 }
