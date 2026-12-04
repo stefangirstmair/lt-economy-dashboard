@@ -283,10 +283,10 @@
     ],
     "errors": [
     ],
-    "built": "2026-12-03",
+    "built": "2026-12-04",
     "notes": [
         "Statistics Lithuania: site not reachable from the build server, stored calendar used (2026_OSP_kalendorius.xlsx)"
     ],
-    "to": "2027-02-11",
-    "from": "2026-12-03"
+    "to": "2027-02-12",
+    "from": "2026-12-04"
 }

@@ -1,5 +1,5 @@
 {
-    "today": "2026-12-03",
+    "today": "2026-12-04",
     "geo_names": {
         "EA21": "Euro area",
         "LT": "Lithuania",
@@ -118,7 +118,7 @@
         },
         {
             "geo": "LV",
-            "last_date": "2026-04-01",
+            "last_date": "2026-07-01",
             "first_date": "1995-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?geo=LV&s_adj=SCA&unit=CLV20_MEUR&lang=en&na_item=B1GQ",
             "geo_name": "Latvia",
@@ -126,37 +126,37 @@
             "notes": "Seasonally and calendar adjusted. The latest quarter is often the flash estimate (GDP only, no components).",
             "latest": {
                 "level": {
-                    "change": 74.8,
-                    "date": "2026-04-01",
-                    "value": 8309.5
+                    "change": 38.9,
+                    "date": "2026-07-01",
+                    "value": 8330.8
                 },
                 "pop": {
-                    "change": 0.1534264,
-                    "date": "2026-04-01",
-                    "value": 0.9083512
+                    "change": -0.3307605,
+                    "date": "2026-07-01",
+                    "value": 0.4691325
                 },
                 "yoy": {
-                    "change": 0.57261,
-                    "date": "2026-04-01",
-                    "value": 3.449778
+                    "change": -0.617,
+                    "date": "2026-07-01",
+                    "value": 2.618807
                 },
                 "pop_ann": {
-                    "change": 0.629146,
-                    "date": "2026-04-01",
-                    "value": 3.683212
+                    "change": -1.34839,
+                    "date": "2026-07-01",
+                    "value": 1.889777
                 },
                 "index:2019": {
-                    "change": 0.9897,
-                    "date": "2026-04-01",
-                    "value": 109.9431
+                    "change": 0.5147,
+                    "date": "2026-07-01",
+                    "value": 110.2249
                 }
             },
-            "new_data_since": "2026-11-16",
+            "new_data_since": "2026-12-04",
             "concept": "gdp_real",
             "stale": false,
             "group": "",
             "freq": "Q",
-            "last_period": "2026 Q2",
+            "last_period": "2026 Q3",
             "views": [
                 {
                     "label": "% change, q/q",
@@ -203,29 +203,29 @@
             "notes": "Seasonally and calendar adjusted. The latest quarter is often the flash estimate (GDP only, no components).",
             "latest": {
                 "level": {
-                    "change": 43.9,
+                    "change": 72.5,
                     "date": "2026-07-01",
-                    "value": 7664.4
+                    "value": 7709.8
                 },
                 "pop": {
-                    "change": 0.2297608,
+                    "change": 0.412199,
                     "date": "2026-07-01",
-                    "value": 0.5760777
+                    "value": 0.9492884
                 },
                 "yoy": {
-                    "change": 0.43069,
+                    "change": 0.904801,
                     "date": "2026-07-01",
-                    "value": 2.204265
+                    "value": 2.874146
                 },
                 "pop_ann": {
-                    "change": 0.931819,
+                    "change": 1.685837,
                     "date": "2026-07-01",
-                    "value": 2.324299
+                    "value": 3.851565
                 },
                 "index:2019": {
-                    "change": 0.6136,
+                    "change": 1.0133,
                     "date": "2026-07-01",
-                    "value": 107.1274
+                    "value": 107.7615
                 }
             },
             "new_data_since": "2026-11-16",
@@ -3792,5 +3792,5 @@
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-12-03T15:03:32.582"
+    "generated": "2026-12-04T06:47:26.575"
 }
