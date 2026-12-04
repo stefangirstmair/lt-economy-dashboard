@@ -113,7 +113,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-03",
+            "dataset_updated": "2026-12-04",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -190,7 +190,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-03",
+            "dataset_updated": "2026-12-04",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -267,7 +267,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-03",
+            "dataset_updated": "2026-12-04",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -324,7 +324,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP (Eurostat)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-03",
+            "dataset_updated": "2026-12-04",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -371,7 +371,7 @@
             "unit": "EUR million, current prices",
             "title": "Nominal GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-03",
+            "dataset_updated": "2026-12-04",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -1062,7 +1062,7 @@
             "unit": "index, 2021 = 100",
             "title": "Industrial production",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-03",
+            "dataset_updated": "2026-12-04",
             "source_ref": "sts_inpr_m"
         },
         {
@@ -1129,7 +1129,7 @@
             "unit": "index, 2021 = 100",
             "title": "Industrial production",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-03",
+            "dataset_updated": "2026-12-04",
             "source_ref": "sts_inpr_m"
         },
         {
@@ -1196,12 +1196,12 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-03",
+            "dataset_updated": "2026-12-04",
             "source_ref": "sts_trtu_m"
         },
         {
             "geo": "EA21",
-            "last_date": "2026-09-01",
+            "last_date": "2026-10-01",
             "first_date": "2000-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_trtu_m?geo=EA21&s_adj=SCA&indic_bt=VOL_SLS&unit=I21&lang=en&nace_r2=G47",
             "geo_name": "Euro area",
@@ -1209,32 +1209,32 @@
             "notes": "",
             "latest": {
                 "yoy_ma:3": {
-                    "change": -0.3543606,
-                    "date": "2026-09-01",
-                    "value": 0.7412704
+                    "change": -0.1617443,
+                    "date": "2026-10-01",
+                    "value": 0.579932
                 },
                 "yoy": {
-                    "change": -0.8709667,
-                    "date": "2026-09-01",
-                    "value": 0.2895753
+                    "change": 0.0955975,
+                    "date": "2026-10-01",
+                    "value": 0.2884615
                 },
                 "level": {
-                    "change": -0.7,
-                    "date": "2026-09-01",
-                    "value": 103.9
+                    "change": 0.4,
+                    "date": "2026-10-01",
+                    "value": 104.3
                 },
                 "index:2019": {
-                    "change": -0.7291,
-                    "date": "2026-09-01",
-                    "value": 108.2292
+                    "change": 0.4167,
+                    "date": "2026-10-01",
+                    "value": 108.6647
                 }
             },
-            "new_data_since": "2026-11-14",
+            "new_data_since": "2026-12-04",
             "concept": "retail_trade",
             "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Sep 2026",
+            "last_period": "Oct 2026",
             "views": [
                 {
                     "label": "% change, y/y",
@@ -1263,7 +1263,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-03",
+            "dataset_updated": "2026-12-04",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -2502,7 +2502,7 @@
             "unit": "index, 2020 = 100",
             "title": "GDP deflator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-03",
+            "dataset_updated": "2026-12-04",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -2549,7 +2549,7 @@
             "unit": "index, 2020 = 100",
             "title": "GDP deflator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-03",
+            "dataset_updated": "2026-12-04",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -3207,7 +3207,7 @@
             "unit": "thousand persons",
             "title": "Employment (national accounts)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-03",
+            "dataset_updated": "2026-12-04",
             "source_ref": "namq_10_pe"
         },
         {
@@ -3264,7 +3264,7 @@
             "unit": "thousand persons",
             "title": "Employment (national accounts)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-03",
+            "dataset_updated": "2026-12-04",
             "source_ref": "namq_10_pe"
         },
         {
@@ -3792,5 +3792,5 @@
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-12-04T06:47:26.575"
+    "generated": "2026-12-04T10:38:03.337"
 }
