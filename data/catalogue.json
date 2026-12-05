@@ -1,5 +1,5 @@
 {
-    "today": "2026-12-04",
+    "today": "2026-12-05",
     "geo_names": {
         "EA21": "Euro area",
         "LT": "Lithuania",
@@ -1062,7 +1062,7 @@
             "unit": "index, 2021 = 100",
             "title": "Industrial production",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-04",
+            "dataset_updated": "2026-12-05",
             "source_ref": "sts_inpr_m"
         },
         {
@@ -1129,7 +1129,7 @@
             "unit": "index, 2021 = 100",
             "title": "Industrial production",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-04",
+            "dataset_updated": "2026-12-05",
             "source_ref": "sts_inpr_m"
         },
         {
@@ -1196,7 +1196,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-04",
+            "dataset_updated": "2026-12-05",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -1263,7 +1263,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-04",
+            "dataset_updated": "2026-12-05",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -3792,5 +3792,5 @@
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-12-04T10:38:03.337"
+    "generated": "2026-12-05T10:36:13.579"
 }
