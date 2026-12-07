@@ -49,29 +49,29 @@
             "notes": "Seasonally and calendar adjusted. The latest quarter is often the flash estimate (GDP only, no components).",
             "latest": {
                 "level": {
-                    "change": 13840,
+                    "change": 13150,
                     "date": "2026-07-01",
-                    "value": 3373329
+                    "value": 3372896
                 },
                 "pop": {
-                    "change": -0.2330076,
+                    "change": -0.2649362,
                     "date": "2026-07-01",
-                    "value": 0.4119883
+                    "value": 0.3913897
                 },
                 "yoy": {
-                    "change": 0.095267,
+                    "change": 0.083585,
                     "date": "2026-07-01",
-                    "value": 1.297296
+                    "value": 1.286082
                 },
                 "pop_ann": {
-                    "change": -0.946887,
+                    "change": -1.076489,
                     "date": "2026-07-01",
-                    "value": 1.658165
+                    "value": 1.574774
                 },
                 "index:2019": {
-                    "change": 0.4446,
+                    "change": 0.4225,
                     "date": "2026-07-01",
-                    "value": 108.3667
+                    "value": 108.353
                 }
             },
             "new_data_since": "2026-11-16",
@@ -113,7 +113,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-04",
+            "dataset_updated": "2026-12-07",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -190,7 +190,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-04",
+            "dataset_updated": "2026-12-07",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -267,7 +267,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-04",
+            "dataset_updated": "2026-12-07",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -324,7 +324,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP (Eurostat)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-04",
+            "dataset_updated": "2026-12-07",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -371,7 +371,7 @@
             "unit": "EUR million, current prices",
             "title": "Nominal GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-04",
+            "dataset_updated": "2026-12-07",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -2502,12 +2502,12 @@
             "unit": "index, 2020 = 100",
             "title": "GDP deflator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-04",
+            "dataset_updated": "2026-12-07",
             "source_ref": "namq_10_gdp"
         },
         {
             "geo": "EA21",
-            "last_date": "2026-04-01",
+            "last_date": "2026-07-01",
             "first_date": "1995-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?geo=EA21&s_adj=SCA&unit=PD20_EUR&lang=en&na_item=B1GQ",
             "geo_name": "Euro area",
@@ -2515,22 +2515,22 @@
             "notes": "",
             "latest": {
                 "yoy": {
-                    "change": 0.057417,
-                    "date": "2026-04-01",
-                    "value": 2.433817
+                    "change": 0.487813,
+                    "date": "2026-07-01",
+                    "value": 3.019385
                 },
                 "level": {
-                    "change": 0.722,
-                    "date": "2026-04-01",
-                    "value": 122.812
+                    "change": 1.171,
+                    "date": "2026-07-01",
+                    "value": 124.092
                 }
             },
-            "new_data_since": "2026-11-16",
+            "new_data_since": "2026-12-07",
             "concept": "gdp_deflator",
             "stale": false,
             "group": "",
             "freq": "Q",
-            "last_period": "2026 Q2",
+            "last_period": "2026 Q3",
             "views": [
                 {
                     "label": "% change, y/y",
@@ -2549,7 +2549,7 @@
             "unit": "index, 2020 = 100",
             "title": "GDP deflator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-04",
+            "dataset_updated": "2026-12-07",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -3207,7 +3207,7 @@
             "unit": "thousand persons",
             "title": "Employment (national accounts)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-04",
+            "dataset_updated": "2026-12-07",
             "source_ref": "namq_10_pe"
         },
         {
@@ -3220,19 +3220,19 @@
             "notes": "Total employment, domestic concept, seasonally and calendar adjusted.",
             "latest": {
                 "pop": {
-                    "change": -0.1153259,
+                    "change": -0.0839244,
                     "date": "2026-07-01",
-                    "value": 0.006451952
+                    "value": 0.0499018
                 },
                 "yoy": {
-                    "change": -0.1595069,
+                    "change": -0.1407748,
                     "date": "2026-07-01",
-                    "value": 0.3468745
+                    "value": 0.3810888
                 },
                 "level": {
-                    "change": 11.4,
+                    "change": 88.1,
                     "date": "2026-07-01",
-                    "value": 176547.1
+                    "value": 176634.8
                 }
             },
             "new_data_since": "2026-11-16",
@@ -3264,7 +3264,7 @@
             "unit": "thousand persons",
             "title": "Employment (national accounts)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-04",
+            "dataset_updated": "2026-12-07",
             "source_ref": "namq_10_pe"
         },
         {
@@ -3792,5 +3792,5 @@
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-12-07T06:52:55.906"
+    "generated": "2026-12-07T10:32:39.921"
 }
