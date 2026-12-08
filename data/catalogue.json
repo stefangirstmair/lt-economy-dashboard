@@ -1062,7 +1062,7 @@
             "unit": "index, 2021 = 100",
             "title": "Industrial production",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-05",
+            "dataset_updated": "2026-12-08",
             "source_ref": "sts_inpr_m"
         },
         {
@@ -1129,7 +1129,7 @@
             "unit": "index, 2021 = 100",
             "title": "Industrial production",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-05",
+            "dataset_updated": "2026-12-08",
             "source_ref": "sts_inpr_m"
         },
         {
@@ -3563,7 +3563,7 @@
             "unit": "EUR per month",
             "title": "Average gross monthly earnings",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-12-02",
+            "dataset_updated": "2026-12-08",
             "source_ref": "S3R0050_M3060322"
         },
         {
@@ -3792,5 +3792,5 @@
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-12-08T06:51:04.663"
+    "generated": "2026-12-08T10:43:34.338"
 }
