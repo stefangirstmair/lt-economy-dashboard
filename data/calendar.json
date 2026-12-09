@@ -6,16 +6,6 @@
             "source": "Statistics Lithuania",
             "period": "Nov 2026",
             "section": "inflation",
-            "title": "Consumer prices (CPI), Lithuania",
-            "date": "2026-12-08",
-            "url": "https://osp.stat.gov.lt/en/informacijos-skelbimo-kalendoriai"
-        },
-        {
-            "flash": false,
-            "time": "09:00",
-            "source": "Statistics Lithuania",
-            "period": "Nov 2026",
-            "section": "inflation",
             "title": "HICP, Lithuania",
             "date": "2026-12-09",
             "url": "https://osp.stat.gov.lt/en/informacijos-skelbimo-kalendoriai"
@@ -253,10 +243,10 @@
     ],
     "errors": [
     ],
-    "built": "2026-12-08",
+    "built": "2026-12-09",
     "notes": [
         "Statistics Lithuania: site not reachable from the build server, stored calendar used (2026_OSP_kalendorius.xlsx)"
     ],
-    "to": "2027-02-16",
-    "from": "2026-12-08"
+    "to": "2027-02-17",
+    "from": "2026-12-09"
 }
