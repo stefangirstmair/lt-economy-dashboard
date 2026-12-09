@@ -1062,7 +1062,7 @@
             "unit": "index, 2021 = 100",
             "title": "Industrial production",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-08",
+            "dataset_updated": "2026-12-09",
             "source_ref": "sts_inpr_m"
         },
         {
@@ -1129,7 +1129,7 @@
             "unit": "index, 2021 = 100",
             "title": "Industrial production",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-08",
+            "dataset_updated": "2026-12-09",
             "source_ref": "sts_inpr_m"
         },
         {
@@ -1196,7 +1196,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-05",
+            "dataset_updated": "2026-12-09",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -1263,7 +1263,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-05",
+            "dataset_updated": "2026-12-09",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -3792,5 +3792,5 @@
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-12-09T06:47:22.349"
+    "generated": "2026-12-09T10:32:41.244"
 }
