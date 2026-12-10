@@ -1,5 +1,5 @@
 {
-    "today": "2026-12-09",
+    "today": "2026-12-10",
     "geo_names": {
         "EA21": "Euro area",
         "LT": "Lithuania",
@@ -113,7 +113,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-07",
+            "dataset_updated": "2026-12-09",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -190,7 +190,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-07",
+            "dataset_updated": "2026-12-09",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -267,7 +267,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-07",
+            "dataset_updated": "2026-12-09",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -324,7 +324,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP (Eurostat)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-07",
+            "dataset_updated": "2026-12-09",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -371,7 +371,7 @@
             "unit": "EUR million, current prices",
             "title": "Nominal GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-07",
+            "dataset_updated": "2026-12-09",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -1062,7 +1062,7 @@
             "unit": "index, 2021 = 100",
             "title": "Industrial production",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-09",
+            "dataset_updated": "2026-12-10",
             "source_ref": "sts_inpr_m"
         },
         {
@@ -1129,7 +1129,7 @@
             "unit": "index, 2021 = 100",
             "title": "Industrial production",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-09",
+            "dataset_updated": "2026-12-10",
             "source_ref": "sts_inpr_m"
         },
         {
@@ -2502,7 +2502,7 @@
             "unit": "index, 2020 = 100",
             "title": "GDP deflator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-07",
+            "dataset_updated": "2026-12-09",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -2549,7 +2549,7 @@
             "unit": "index, 2020 = 100",
             "title": "GDP deflator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-07",
+            "dataset_updated": "2026-12-09",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -3792,5 +3792,5 @@
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-12-09T10:32:41.244"
+    "generated": "2026-12-10T10:32:39.152"
 }
