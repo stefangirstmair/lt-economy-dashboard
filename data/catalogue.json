@@ -2836,7 +2836,7 @@
         },
         {
             "geo": "LT",
-            "last_date": "2026-04-01",
+            "last_date": "2026-07-01",
             "first_date": "2009-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_q?geo=LT&s_adj=SA&unit=PC_ACT&lang=en&sex=T&age=Y15-74",
             "geo_name": "Lithuania",
@@ -2844,17 +2844,17 @@
             "notes": "Quarterly Labor Force Survey; paired with the vacancy rate for the Beveridge curve.",
             "latest": {
                 "level": {
-                    "change": -0.7,
-                    "date": "2026-04-01",
-                    "value": 6.4
+                    "change": 0.2,
+                    "date": "2026-07-01",
+                    "value": 6.6
                 }
             },
-            "new_data_since": "2026-11-06",
+            "new_data_since": "2026-12-10",
             "concept": "unemp_rate_q",
             "stale": false,
             "group": "",
             "freq": "Q",
-            "last_period": "2026 Q2",
+            "last_period": "2026 Q3",
             "views": [
                 {
                     "label": "Level",
@@ -2868,12 +2868,12 @@
             "unit": "% of labor force",
             "title": "Unemployment rate (quarterly, LFS)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-06",
+            "dataset_updated": "2026-12-10",
             "source_ref": "une_rt_q"
         },
         {
             "geo": "LT",
-            "last_date": "2026-04-01",
+            "last_date": "2026-07-01",
             "first_date": "2009-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_q?geo=LT&s_adj=SA&unit=THS_PER&lang=en&sex=T&age=Y15-74",
             "geo_name": "Lithuania",
@@ -2881,22 +2881,22 @@
             "notes": "",
             "latest": {
                 "yoy": {
-                    "change": -23.39303,
-                    "date": "2026-04-01",
-                    "value": -14.65517
+                    "change": 10.86018,
+                    "date": "2026-07-01",
+                    "value": -3.669725
                 },
                 "level": {
-                    "change": -13,
-                    "date": "2026-04-01",
-                    "value": 99
+                    "change": 5,
+                    "date": "2026-07-01",
+                    "value": 105
                 }
             },
-            "new_data_since": "2026-11-06",
+            "new_data_since": "2026-12-10",
             "concept": "unemployed_q",
             "stale": false,
             "group": "",
             "freq": "Q",
-            "last_period": "2026 Q2",
+            "last_period": "2026 Q3",
             "views": [
                 {
                     "label": "Level",
@@ -2915,12 +2915,12 @@
             "unit": "thousand persons",
             "title": "Unemployed persons",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-06",
+            "dataset_updated": "2026-12-10",
             "source_ref": "une_rt_q"
         },
         {
             "geo": "LT",
-            "last_date": "2026-04-01",
+            "last_date": "2026-07-01",
             "first_date": "2009-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_emp_q?geo=LT&s_adj=SA&unit=PC_POP&lang=en&sex=T&age=Y20-64&indic_em=EMP_LFS",
             "geo_name": "Lithuania",
@@ -2928,22 +2928,22 @@
             "notes": "",
             "latest": {
                 "yoy_diff": {
-                    "change": 0,
-                    "date": "2026-04-01",
-                    "value": 0.6
+                    "change": -0.4,
+                    "date": "2026-07-01",
+                    "value": 0.2
                 },
                 "level": {
-                    "change": -0.3,
-                    "date": "2026-04-01",
-                    "value": 80.3
+                    "change": 0.1,
+                    "date": "2026-07-01",
+                    "value": 80.4
                 }
             },
-            "new_data_since": "2026-11-06",
+            "new_data_since": "2026-12-10",
             "concept": "emp_rate",
             "stale": false,
             "group": "",
             "freq": "Q",
-            "last_period": "2026 Q2",
+            "last_period": "2026 Q3",
             "views": [
                 {
                     "label": "Level",
@@ -2962,12 +2962,12 @@
             "unit": "% of population 20-64",
             "title": "Employment rate (20-64)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-06",
+            "dataset_updated": "2026-12-10",
             "source_ref": "lfsi_emp_q"
         },
         {
             "geo": "EA21",
-            "last_date": "2026-04-01",
+            "last_date": "2026-07-01",
             "first_date": "2009-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_emp_q?geo=EA21&s_adj=SA&unit=PC_POP&lang=en&sex=T&age=Y20-64&indic_em=EMP_LFS",
             "geo_name": "Euro area",
@@ -2975,22 +2975,22 @@
             "notes": "",
             "latest": {
                 "yoy_diff": {
-                    "change": -0.1,
-                    "date": "2026-04-01",
-                    "value": 0.2
+                    "change": 0.1,
+                    "date": "2026-07-01",
+                    "value": 0.3
                 },
                 "level": {
                     "change": 0,
-                    "date": "2026-04-01",
+                    "date": "2026-07-01",
                     "value": 75.9
                 }
             },
-            "new_data_since": "2026-11-06",
+            "new_data_since": "2026-12-10",
             "concept": "emp_rate",
             "stale": false,
             "group": "",
             "freq": "Q",
-            "last_period": "2026 Q2",
+            "last_period": "2026 Q3",
             "views": [
                 {
                     "label": "Level",
@@ -3009,12 +3009,12 @@
             "unit": "% of population 20-64",
             "title": "Employment rate (20-64)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-06",
+            "dataset_updated": "2026-12-10",
             "source_ref": "lfsi_emp_q"
         },
         {
             "geo": "LV",
-            "last_date": "2026-04-01",
+            "last_date": "2026-07-01",
             "first_date": "2009-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_emp_q?geo=LV&s_adj=SA&unit=PC_POP&lang=en&sex=T&age=Y20-64&indic_em=EMP_LFS",
             "geo_name": "Latvia",
@@ -3022,22 +3022,22 @@
             "notes": "",
             "latest": {
                 "yoy_diff": {
-                    "change": -0.9,
-                    "date": "2026-04-01",
-                    "value": -0.2
+                    "change": 0.6,
+                    "date": "2026-07-01",
+                    "value": 0.4
                 },
                 "level": {
-                    "change": 0.4,
-                    "date": "2026-04-01",
-                    "value": 78.3
+                    "change": 0.3,
+                    "date": "2026-07-01",
+                    "value": 78.7
                 }
             },
-            "new_data_since": "2026-11-06",
+            "new_data_since": "2026-12-10",
             "concept": "emp_rate",
             "stale": false,
             "group": "",
             "freq": "Q",
-            "last_period": "2026 Q2",
+            "last_period": "2026 Q3",
             "views": [
                 {
                     "label": "Level",
@@ -3056,12 +3056,12 @@
             "unit": "% of population 20-64",
             "title": "Employment rate (20-64)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-06",
+            "dataset_updated": "2026-12-10",
             "source_ref": "lfsi_emp_q"
         },
         {
             "geo": "EE",
-            "last_date": "2026-04-01",
+            "last_date": "2026-07-01",
             "first_date": "2009-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_emp_q?geo=EE&s_adj=SA&unit=PC_POP&lang=en&sex=T&age=Y20-64&indic_em=EMP_LFS",
             "geo_name": "Estonia",
@@ -3069,22 +3069,22 @@
             "notes": "",
             "latest": {
                 "yoy_diff": {
-                    "change": -0.5,
-                    "date": "2026-04-01",
-                    "value": 0.3
+                    "change": -1.5,
+                    "date": "2026-07-01",
+                    "value": -1.1
                 },
                 "level": {
-                    "change": 0.2,
-                    "date": "2026-04-01",
-                    "value": 81.9
+                    "change": -0.8,
+                    "date": "2026-07-01",
+                    "value": 81.2
                 }
             },
-            "new_data_since": "2026-11-06",
+            "new_data_since": "2026-12-10",
             "concept": "emp_rate",
             "stale": false,
             "group": "",
             "freq": "Q",
-            "last_period": "2026 Q2",
+            "last_period": "2026 Q3",
             "views": [
                 {
                     "label": "Level",
@@ -3103,12 +3103,12 @@
             "unit": "% of population 20-64",
             "title": "Employment rate (20-64)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-06",
+            "dataset_updated": "2026-12-10",
             "source_ref": "lfsi_emp_q"
         },
         {
             "geo": "LT",
-            "last_date": "2026-04-01",
+            "last_date": "2026-07-01",
             "first_date": "2009-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_emp_q?geo=LT&s_adj=SA&unit=PC_POP&lang=en&sex=T&age=Y20-64&indic_em=ACT",
             "geo_name": "Lithuania",
@@ -3116,22 +3116,22 @@
             "notes": "",
             "latest": {
                 "yoy_diff": {
-                    "change": -1.4,
-                    "date": "2026-04-01",
-                    "value": -0.1
+                    "change": 0.2,
+                    "date": "2026-07-01",
+                    "value": 0.1
                 },
                 "level": {
-                    "change": -1,
-                    "date": "2026-04-01",
-                    "value": 86
+                    "change": 0.2,
+                    "date": "2026-07-01",
+                    "value": 86.2
                 }
             },
-            "new_data_since": "2026-11-06",
+            "new_data_since": "2026-12-10",
             "concept": "act_rate",
             "stale": false,
             "group": "",
             "freq": "Q",
-            "last_period": "2026 Q2",
+            "last_period": "2026 Q3",
             "views": [
                 {
                     "label": "Level",
@@ -3150,7 +3150,7 @@
             "unit": "% of population 20-64",
             "title": "Activity rate (20-64)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-06",
+            "dataset_updated": "2026-12-10",
             "source_ref": "lfsi_emp_q"
         },
         {
@@ -3717,7 +3717,7 @@
             "notes": "Labor-market tightness: job vacancies divided by LFS unemployed persons.",
             "latest": {
                 "level": {
-                    "change": 0.0320186,
+                    "change": 0.0294152,
                     "date": "2025-10-01",
                     "value": 0.3157822
                 }
@@ -3741,7 +3741,7 @@
             "unit": "ratio",
             "title": "Vacancies per unemployed person",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-06",
+            "dataset_updated": "2026-11-19",
             "source_ref": "ratio(vacancies.LT, unemployed_q.LT)"
         },
         {
@@ -3792,5 +3792,5 @@
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-12-10T10:32:39.152"
+    "generated": "2026-12-10T23:27:59.127"
 }
