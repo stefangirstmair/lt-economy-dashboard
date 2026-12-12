@@ -1,5 +1,5 @@
 {
-    "today": "2026-12-11",
+    "today": "2026-12-12",
     "geo_names": {
         "EA21": "Euro area",
         "LT": "Lithuania",
@@ -1196,7 +1196,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-11",
+            "dataset_updated": "2026-12-12",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -1263,7 +1263,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-11",
+            "dataset_updated": "2026-12-12",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -3792,5 +3792,5 @@
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-12-11T10:38:14.548"
+    "generated": "2026-12-12T10:32:26.524"
 }
