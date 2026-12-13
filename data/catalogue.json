@@ -1,5 +1,5 @@
 {
-    "today": "2026-12-12",
+    "today": "2026-12-13",
     "geo_names": {
         "EA21": "Euro area",
         "LT": "Lithuania",
@@ -3792,5 +3792,5 @@
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-12-12T10:32:26.524"
+    "generated": "2026-12-13T10:32:28.916"
 }
