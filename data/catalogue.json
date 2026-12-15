@@ -1062,12 +1062,12 @@
             "unit": "index, 2021 = 100",
             "title": "Industrial production",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-11",
+            "dataset_updated": "2026-12-15",
             "source_ref": "sts_inpr_m"
         },
         {
             "geo": "EA21",
-            "last_date": "2026-09-01",
+            "last_date": "2026-10-01",
             "first_date": "1991-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpr_m?geo=EA21&s_adj=SCA&indic_bt=PRD&unit=I21&lang=en&nace_r2=B-D",
             "geo_name": "Euro area",
@@ -1075,32 +1075,32 @@
             "notes": "Mining, manufacturing and energy (NACE B-D). Monthly data are volatile; the 3-month average of y/y growth is the default view.",
             "latest": {
                 "yoy_ma:3": {
-                    "change": -0.2030457,
-                    "date": "2026-09-01",
-                    "value": -0.8807595
+                    "change": 0.0337375,
+                    "date": "2026-10-01",
+                    "value": -0.7786522
                 },
                 "yoy": {
-                    "change": 0.002066,
-                    "date": "2026-09-01",
-                    "value": -1.015228
+                    "change": 0.5058613,
+                    "date": "2026-10-01",
+                    "value": -0.4069176
                 },
                 "level": {
                     "change": 0.2,
-                    "date": "2026-09-01",
-                    "value": 97.5
+                    "date": "2026-10-01",
+                    "value": 97.9
                 },
                 "index:2019": {
-                    "change": 0.20118,
-                    "date": "2026-09-01",
-                    "value": 98.07209
+                    "change": 0.20116,
+                    "date": "2026-10-01",
+                    "value": 98.46618
                 }
             },
-            "new_data_since": "2026-11-16",
+            "new_data_since": "2026-12-15",
             "concept": "industrial_production",
             "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Sep 2026",
+            "last_period": "Oct 2026",
             "views": [
                 {
                     "label": "% change, y/y",
@@ -1129,7 +1129,7 @@
             "unit": "index, 2021 = 100",
             "title": "Industrial production",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-11",
+            "dataset_updated": "2026-12-15",
             "source_ref": "sts_inpr_m"
         },
         {
@@ -3568,7 +3568,7 @@
         },
         {
             "geo": "LT",
-            "last_date": "2026-09-01",
+            "last_date": "2026-10-01",
             "first_date": "2022-07-01",
             "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S10R026",
             "geo_name": "Lithuania",
@@ -3576,22 +3576,22 @@
             "notes": "Statistics Lithuania experimental monthly statistics (from July 2022), whole economy excluding sole proprietorships.",
             "latest": {
                 "yoy": {
-                    "change": -3.608779,
-                    "date": "2026-09-01",
-                    "value": 6.900791
+                    "change": 0.347873,
+                    "date": "2026-10-01",
+                    "value": 7.248664
                 },
                 "level": {
-                    "change": 4.1,
-                    "date": "2026-09-01",
-                    "value": 2608.7
+                    "change": 41.2,
+                    "date": "2026-10-01",
+                    "value": 2649.9
                 }
             },
-            "new_data_since": "2026-11-13",
+            "new_data_since": "2026-12-15",
             "concept": "wages_m",
             "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Sep 2026",
+            "last_period": "Oct 2026",
             "views": [
                 {
                     "label": "% change, y/y",
@@ -3610,7 +3610,7 @@
             "unit": "EUR per month",
             "title": "Average gross monthly earnings (monthly, experimental)",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-11-13",
+            "dataset_updated": "2026-12-15",
             "source_ref": "S10R026_M3060315_3"
         },
         {
@@ -3792,5 +3792,5 @@
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-12-15T02:35:21.919"
+    "generated": "2026-12-15T10:36:32.962"
 }
