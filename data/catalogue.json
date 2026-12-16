@@ -1062,7 +1062,7 @@
             "unit": "index, 2021 = 100",
             "title": "Industrial production",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-15",
+            "dataset_updated": "2026-12-16",
             "source_ref": "sts_inpr_m"
         },
         {
@@ -1129,7 +1129,7 @@
             "unit": "index, 2021 = 100",
             "title": "Industrial production",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-15",
+            "dataset_updated": "2026-12-16",
             "source_ref": "sts_inpr_m"
         },
         {
@@ -1196,7 +1196,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-12",
+            "dataset_updated": "2026-12-16",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -1263,7 +1263,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-12",
+            "dataset_updated": "2026-12-16",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -3301,7 +3301,7 @@
             "unit": "% of posts",
             "title": "Job vacancy rate",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-19",
+            "dataset_updated": "2026-12-16",
             "source_ref": "jvs_q_r21"
         },
         {
@@ -3338,7 +3338,7 @@
             "unit": "% of posts",
             "title": "Job vacancy rate",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-19",
+            "dataset_updated": "2026-12-16",
             "source_ref": "jvs_q_r21"
         },
         {
@@ -3375,7 +3375,7 @@
             "unit": "% of posts",
             "title": "Job vacancy rate",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-19",
+            "dataset_updated": "2026-12-16",
             "source_ref": "jvs_q_r21"
         },
         {
@@ -3412,7 +3412,7 @@
             "unit": "% of posts",
             "title": "Job vacancy rate",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-19",
+            "dataset_updated": "2026-12-16",
             "source_ref": "jvs_q_r21"
         },
         {
@@ -3459,7 +3459,7 @@
             "unit": "vacancies",
             "title": "Job vacancies",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-19",
+            "dataset_updated": "2026-12-16",
             "source_ref": "jvs_q_r21"
         },
         {
@@ -3741,7 +3741,7 @@
             "unit": "ratio",
             "title": "Vacancies per unemployed person",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-19",
+            "dataset_updated": "2026-12-10",
             "source_ref": "ratio(vacancies.LT, unemployed_q.LT)"
         },
         {
@@ -3792,5 +3792,5 @@
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-12-16T02:41:28.538"
+    "generated": "2026-12-16T17:38:40.545"
 }
