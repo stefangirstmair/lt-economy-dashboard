@@ -4,16 +4,6 @@
             "flash": false,
             "time": "13:00",
             "source": "Eurostat",
-            "period": "Oct 2026",
-            "section": "growth",
-            "title": "Industrial production, EU countries",
-            "date": "2026-12-15",
-            "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar"
-        },
-        {
-            "flash": false,
-            "time": "13:00",
-            "source": "Eurostat",
             "period": "Q3 2026",
             "section": "labour",
             "title": "Job vacancies, EU countries",
@@ -253,10 +243,10 @@
     ],
     "errors": [
     ],
-    "built": "2026-12-15",
+    "built": "2026-12-16",
     "notes": [
         "Statistics Lithuania: site not reachable from the build server, stored calendar used (2026_OSP_kalendorius.xlsx)"
     ],
-    "to": "2027-02-23",
-    "from": "2026-12-15"
+    "to": "2027-02-24",
+    "from": "2026-12-16"
 }
