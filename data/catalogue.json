@@ -1,5 +1,5 @@
 {
-    "today": "2026-12-16",
+    "today": "2026-12-17",
     "geo_names": {
         "EA21": "Euro area",
         "LT": "Lithuania",
@@ -113,7 +113,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-09",
+            "dataset_updated": "2026-12-16",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -190,7 +190,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-09",
+            "dataset_updated": "2026-12-16",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -267,7 +267,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-09",
+            "dataset_updated": "2026-12-16",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -324,7 +324,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP (Eurostat)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-09",
+            "dataset_updated": "2026-12-16",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -371,7 +371,7 @@
             "unit": "EUR million, current prices",
             "title": "Nominal GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-09",
+            "dataset_updated": "2026-12-16",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -1062,7 +1062,7 @@
             "unit": "index, 2021 = 100",
             "title": "Industrial production",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-16",
+            "dataset_updated": "2026-12-17",
             "source_ref": "sts_inpr_m"
         },
         {
@@ -1129,7 +1129,7 @@
             "unit": "index, 2021 = 100",
             "title": "Industrial production",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-16",
+            "dataset_updated": "2026-12-17",
             "source_ref": "sts_inpr_m"
         },
         {
@@ -1911,19 +1911,19 @@
             "notes": "Harmonized index of consumer prices, all items, not seasonally adjusted.",
             "latest": {
                 "pop": {
-                    "change": 0.3005955,
+                    "change": 0.1972412,
                     "date": "2026-11-01",
-                    "value": 0.3852297
+                    "value": 0.2818754
                 },
                 "yoy": {
-                    "change": -0.003644,
+                    "change": -0.112847,
                     "date": "2026-11-01",
-                    "value": 6.06572
+                    "value": 5.956517
                 },
                 "level": {
-                    "change": 0.41,
+                    "change": 0.3,
                     "date": "2026-11-01",
-                    "value": 106.84
+                    "value": 106.73
                 }
             },
             "new_data_since": "2026-12-01",
@@ -1955,7 +1955,7 @@
             "unit": "index, 2025 = 100",
             "title": "HICP inflation",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": "2026-12-17",
             "source_ref": "prc_hicp_minr"
         },
         {
@@ -1968,19 +1968,19 @@
             "notes": "Harmonized index of consumer prices, all items, not seasonally adjusted.",
             "latest": {
                 "pop": {
-                    "change": -1.080352,
+                    "change": -1.108978,
                     "date": "2026-11-01",
-                    "value": -0.620229
+                    "value": -0.648855
                 },
                 "yoy": {
-                    "change": -0.346752,
+                    "change": -0.376618,
                     "date": "2026-11-01",
-                    "value": 3.683425
+                    "value": 3.653559
                 },
                 "level": {
-                    "change": -0.65,
+                    "change": -0.68,
                     "date": "2026-11-01",
-                    "value": 104.15
+                    "value": 104.12
                 }
             },
             "new_data_since": "2026-12-01",
@@ -2012,7 +2012,7 @@
             "unit": "index, 2025 = 100",
             "title": "HICP inflation",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": "2026-12-17",
             "source_ref": "prc_hicp_minr"
         },
         {
@@ -2025,19 +2025,19 @@
             "notes": "Harmonized index of consumer prices, all items, not seasonally adjusted.",
             "latest": {
                 "pop": {
-                    "change": -0.5010843,
+                    "change": -0.1836545,
                     "date": "2026-11-01",
-                    "value": -0.2020008
+                    "value": 0.115429
                 },
                 "yoy": {
-                    "change": 0.139675,
+                    "change": 0.467935,
                     "date": "2026-11-01",
-                    "value": 3.203024
+                    "value": 3.531284
                 },
                 "level": {
-                    "change": -0.21,
+                    "change": 0.12,
                     "date": "2026-11-01",
-                    "value": 103.75
+                    "value": 104.08
                 }
             },
             "new_data_since": "2026-12-01",
@@ -2069,7 +2069,7 @@
             "unit": "index, 2025 = 100",
             "title": "HICP inflation",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": "2026-12-17",
             "source_ref": "prc_hicp_minr"
         },
         {
@@ -2082,19 +2082,19 @@
             "notes": "Harmonized index of consumer prices, all items, not seasonally adjusted.",
             "latest": {
                 "pop": {
-                    "change": -0.3564467,
+                    "change": -0.4232788,
                     "date": "2026-11-01",
-                    "value": 0.2100439
+                    "value": 0.1432118
                 },
                 "yoy": {
-                    "change": 0.723352,
+                    "change": 0.65377,
                     "date": "2026-11-01",
-                    "value": 4.333996
+                    "value": 4.264414
                 },
                 "level": {
-                    "change": 0.22,
+                    "change": 0.15,
                     "date": "2026-11-01",
-                    "value": 104.96
+                    "value": 104.89
                 }
             },
             "new_data_since": "2026-12-01",
@@ -2126,7 +2126,7 @@
             "unit": "index, 2025 = 100",
             "title": "HICP inflation",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": "2026-12-17",
             "source_ref": "prc_hicp_minr"
         },
         {
@@ -2139,14 +2139,14 @@
             "notes": "",
             "latest": {
                 "yoy": {
-                    "change": -0.253723,
+                    "change": -0.263619,
                     "date": "2026-11-01",
-                    "value": 3.503216
+                    "value": 3.49332
                 },
                 "level": {
-                    "change": -0.08,
+                    "change": -0.09,
                     "date": "2026-11-01",
-                    "value": 104.59
+                    "value": 104.58
                 }
             },
             "new_data_since": "2026-12-01",
@@ -2173,7 +2173,7 @@
             "unit": "index, 2025 = 100",
             "title": "Core inflation (excl. energy, food, alcohol, tobacco)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": "2026-12-17",
             "source_ref": "prc_hicp_minr"
         },
         {
@@ -2220,7 +2220,7 @@
             "unit": "index, 2025 = 100",
             "title": "Core inflation (excl. energy, food, alcohol, tobacco)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": "2026-12-17",
             "source_ref": "prc_hicp_minr"
         },
         {
@@ -2233,14 +2233,14 @@
             "notes": "",
             "latest": {
                 "yoy": {
-                    "change": -0.542634,
+                    "change": -0.562414,
                     "date": "2026-11-01",
-                    "value": 6.171496
+                    "value": 6.151716
                 },
                 "level": {
-                    "change": -0.57,
+                    "change": -0.59,
                     "date": "2026-11-01",
-                    "value": 107.35
+                    "value": 107.33
                 }
             },
             "new_data_since": "2026-12-01",
@@ -2267,7 +2267,7 @@
             "unit": "index, 2025 = 100",
             "title": "Services",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": "2026-12-17",
             "source_ref": "prc_hicp_minr"
         },
         {
@@ -2280,14 +2280,14 @@
             "notes": "",
             "latest": {
                 "yoy": {
-                    "change": -0.233099,
+                    "change": -0.213137,
                     "date": "2026-11-01",
-                    "value": 3.074159
+                    "value": 3.094121
                 },
                 "level": {
-                    "change": -1.06,
+                    "change": -1.04,
                     "date": "2026-11-01",
-                    "value": 103.27
+                    "value": 103.29
                 }
             },
             "new_data_since": "2026-12-01",
@@ -2314,7 +2314,7 @@
             "unit": "index, 2025 = 100",
             "title": "Services",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": "2026-12-17",
             "source_ref": "prc_hicp_minr"
         },
         {
@@ -2361,7 +2361,7 @@
             "unit": "index, 2025 = 100",
             "title": "Non-energy industrial goods",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": "2026-12-17",
             "source_ref": "prc_hicp_minr"
         },
         {
@@ -2374,14 +2374,14 @@
             "notes": "",
             "latest": {
                 "yoy": {
-                    "change": 1.593638,
+                    "change": 1.155609,
                     "date": "2026-11-01",
-                    "value": 2.329517
+                    "value": 1.891488
                 },
                 "level": {
-                    "change": 1.49,
+                    "change": 1.05,
                     "date": "2026-11-01",
-                    "value": 102.79
+                    "value": 102.35
                 }
             },
             "new_data_since": "2026-12-01",
@@ -2408,7 +2408,7 @@
             "unit": "index, 2025 = 100",
             "title": "Food, alcohol and tobacco",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": "2026-12-17",
             "source_ref": "prc_hicp_minr"
         },
         {
@@ -2421,14 +2421,14 @@
             "notes": "",
             "latest": {
                 "yoy": {
-                    "change": -3.34594,
+                    "change": -3.17548,
                     "date": "2026-11-01",
-                    "value": 29.26903
+                    "value": 29.43949
                 },
                 "level": {
-                    "change": 0.31,
+                    "change": 0.48,
                     "date": "2026-11-01",
-                    "value": 128.92
+                    "value": 129.09
                 }
             },
             "new_data_since": "2026-12-01",
@@ -2455,7 +2455,7 @@
             "unit": "index, 2025 = 100",
             "title": "Energy",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": "2026-12-17",
             "source_ref": "prc_hicp_minr"
         },
         {
@@ -2502,7 +2502,7 @@
             "unit": "index, 2020 = 100",
             "title": "GDP deflator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-09",
+            "dataset_updated": "2026-12-16",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -2549,7 +2549,7 @@
             "unit": "index, 2020 = 100",
             "title": "GDP deflator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-09",
+            "dataset_updated": "2026-12-16",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -3207,7 +3207,7 @@
             "unit": "thousand persons",
             "title": "Employment (national accounts)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-07",
+            "dataset_updated": "2026-12-16",
             "source_ref": "namq_10_pe"
         },
         {
@@ -3264,7 +3264,7 @@
             "unit": "thousand persons",
             "title": "Employment (national accounts)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-07",
+            "dataset_updated": "2026-12-16",
             "source_ref": "namq_10_pe"
         },
         {
@@ -3615,7 +3615,7 @@
         },
         {
             "geo": "LT",
-            "last_date": "2026-04-01",
+            "last_date": "2026-07-01",
             "first_date": "2000-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_r2_q?geo=LT&s_adj=SCA&lcstruct=D1_D4_MD5&unit=I20&lang=en&nace_r2=B-S",
             "geo_name": "Lithuania",
@@ -3623,22 +3623,22 @@
             "notes": "Hourly labor costs, industry, construction and services (NACE Rev. 2 B-S).",
             "latest": {
                 "yoy": {
-                    "change": 0.747704,
-                    "date": "2026-04-01",
-                    "value": 9.58013
+                    "change": -0.746412,
+                    "date": "2026-07-01",
+                    "value": 8.833718
                 },
                 "level": {
-                    "change": 5.4,
-                    "date": "2026-04-01",
-                    "value": 185.3
+                    "change": 3.2,
+                    "date": "2026-07-01",
+                    "value": 188.5
                 }
             },
-            "new_data_since": "2026-09-16",
+            "new_data_since": "2026-12-17",
             "concept": "lci",
             "stale": false,
             "group": "",
             "freq": "Q",
-            "last_period": "2026 Q2",
+            "last_period": "2026 Q3",
             "views": [
                 {
                     "label": "% change, y/y",
@@ -3657,7 +3657,7 @@
             "unit": "index, 2020 = 100",
             "title": "Labor cost index",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-19",
+            "dataset_updated": "2026-12-17",
             "source_ref": "lc_lci_r2_q"
         },
         {
@@ -3670,14 +3670,14 @@
             "notes": "Hourly labor costs, industry, construction and services (NACE Rev. 2 B-S).",
             "latest": {
                 "yoy": {
-                    "change": 0.227715,
+                    "change": 0.141426,
                     "date": "2026-07-01",
-                    "value": 3.399668
+                    "value": 3.396852
                 },
                 "level": {
                     "change": 1.1,
                     "date": "2026-07-01",
-                    "value": 124.7
+                    "value": 124.8
                 }
             },
             "new_data_since": "2026-11-19",
@@ -3704,7 +3704,7 @@
             "unit": "index, 2020 = 100",
             "title": "Labor cost index",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-11-19",
+            "dataset_updated": "2026-12-17",
             "source_ref": "lc_lci_r2_q"
         },
         {
@@ -3788,9 +3788,9 @@
             "unit": "EUR per month, 2025 prices",
             "title": "Real average gross earnings",
             "source_name": "Statistics Lithuania; Eurostat",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": "2026-12-08",
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-12-16T17:38:40.545"
+    "generated": "2026-12-17T10:32:40.311"
 }

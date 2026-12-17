@@ -4,16 +4,6 @@
             "flash": false,
             "time": "13:00",
             "source": "Eurostat",
-            "period": "Q3 2026",
-            "section": "labour",
-            "title": "Job vacancies, EU countries",
-            "date": "2026-12-16",
-            "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar"
-        },
-        {
-            "flash": false,
-            "time": "13:00",
-            "source": "Eurostat",
             "period": "Nov 2026",
             "section": "inflation",
             "title": "HICP by component, EU countries",
@@ -243,10 +233,10 @@
     ],
     "errors": [
     ],
-    "built": "2026-12-16",
+    "built": "2026-12-17",
     "notes": [
         "Statistics Lithuania: site not reachable from the build server, stored calendar used (2026_OSP_kalendorius.xlsx)"
     ],
-    "to": "2027-02-24",
-    "from": "2026-12-16"
+    "to": "2027-02-25",
+    "from": "2026-12-17"
 }
