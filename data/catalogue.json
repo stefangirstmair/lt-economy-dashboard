@@ -1,5 +1,5 @@
 {
-    "today": "2026-12-17",
+    "today": "2026-12-18",
     "geo_names": {
         "EA21": "Euro area",
         "LT": "Lithuania",
@@ -113,7 +113,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-16",
+            "dataset_updated": "2026-12-18",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -190,7 +190,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-16",
+            "dataset_updated": "2026-12-18",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -267,7 +267,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-16",
+            "dataset_updated": "2026-12-18",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -324,7 +324,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP (Eurostat)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-16",
+            "dataset_updated": "2026-12-18",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -371,7 +371,7 @@
             "unit": "EUR million, current prices",
             "title": "Nominal GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-16",
+            "dataset_updated": "2026-12-18",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -1196,7 +1196,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-16",
+            "dataset_updated": "2026-12-18",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -1263,7 +1263,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-16",
+            "dataset_updated": "2026-12-18",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -2502,7 +2502,7 @@
             "unit": "index, 2020 = 100",
             "title": "GDP deflator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-16",
+            "dataset_updated": "2026-12-18",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -2549,7 +2549,7 @@
             "unit": "index, 2020 = 100",
             "title": "GDP deflator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-16",
+            "dataset_updated": "2026-12-18",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -2596,7 +2596,7 @@
             "unit": "% of labor force",
             "title": "Unemployment rate",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-02",
+            "dataset_updated": "2026-12-17",
             "source_ref": "une_rt_m"
         },
         {
@@ -2643,7 +2643,7 @@
             "unit": "% of labor force",
             "title": "Unemployment rate",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-02",
+            "dataset_updated": "2026-12-17",
             "source_ref": "une_rt_m"
         },
         {
@@ -2690,7 +2690,7 @@
             "unit": "% of labor force",
             "title": "Unemployment rate",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-02",
+            "dataset_updated": "2026-12-17",
             "source_ref": "une_rt_m"
         },
         {
@@ -2737,7 +2737,7 @@
             "unit": "% of labor force",
             "title": "Unemployment rate",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-02",
+            "dataset_updated": "2026-12-17",
             "source_ref": "une_rt_m"
         },
         {
@@ -2784,7 +2784,7 @@
             "unit": "% of labor force under 25",
             "title": "Youth unemployment rate (under 25)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-02",
+            "dataset_updated": "2026-12-17",
             "source_ref": "une_rt_m"
         },
         {
@@ -2831,7 +2831,7 @@
             "unit": "% of labor force under 25",
             "title": "Youth unemployment rate (under 25)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-02",
+            "dataset_updated": "2026-12-17",
             "source_ref": "une_rt_m"
         },
         {
@@ -3207,7 +3207,7 @@
             "unit": "thousand persons",
             "title": "Employment (national accounts)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-16",
+            "dataset_updated": "2026-12-18",
             "source_ref": "namq_10_pe"
         },
         {
@@ -3264,7 +3264,7 @@
             "unit": "thousand persons",
             "title": "Employment (national accounts)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-16",
+            "dataset_updated": "2026-12-18",
             "source_ref": "namq_10_pe"
         },
         {
@@ -3792,5 +3792,5 @@
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-12-17T10:32:40.311"
+    "generated": "2026-12-18T10:43:50.729"
 }
