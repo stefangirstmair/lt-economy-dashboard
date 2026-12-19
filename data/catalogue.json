@@ -1,5 +1,5 @@
 {
-    "today": "2026-12-18",
+    "today": "2026-12-19",
     "geo_names": {
         "EA21": "Euro area",
         "LT": "Lithuania",
@@ -2596,7 +2596,7 @@
             "unit": "% of labor force",
             "title": "Unemployment rate",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-17",
+            "dataset_updated": "2026-12-18",
             "source_ref": "une_rt_m"
         },
         {
@@ -2643,7 +2643,7 @@
             "unit": "% of labor force",
             "title": "Unemployment rate",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-17",
+            "dataset_updated": "2026-12-18",
             "source_ref": "une_rt_m"
         },
         {
@@ -2690,7 +2690,7 @@
             "unit": "% of labor force",
             "title": "Unemployment rate",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-17",
+            "dataset_updated": "2026-12-18",
             "source_ref": "une_rt_m"
         },
         {
@@ -2737,7 +2737,7 @@
             "unit": "% of labor force",
             "title": "Unemployment rate",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-17",
+            "dataset_updated": "2026-12-18",
             "source_ref": "une_rt_m"
         },
         {
@@ -2784,7 +2784,7 @@
             "unit": "% of labor force under 25",
             "title": "Youth unemployment rate (under 25)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-17",
+            "dataset_updated": "2026-12-18",
             "source_ref": "une_rt_m"
         },
         {
@@ -2831,7 +2831,7 @@
             "unit": "% of labor force under 25",
             "title": "Youth unemployment rate (under 25)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-17",
+            "dataset_updated": "2026-12-18",
             "source_ref": "une_rt_m"
         },
         {
@@ -3792,5 +3792,5 @@
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-12-18T10:43:50.729"
+    "generated": "2026-12-19T10:32:31.940"
 }
