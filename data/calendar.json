@@ -209,14 +209,64 @@
             "title": "Economic sentiment and confidence",
             "date": "2027-02-25",
             "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar"
+        },
+        {
+            "flash": true,
+            "time": "13:00",
+            "source": "Eurostat",
+            "period": "Feb 2027",
+            "section": "inflation",
+            "title": "HICP flash, euro area countries",
+            "date": "2027-03-02",
+            "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar"
+        },
+        {
+            "flash": false,
+            "time": "13:00",
+            "source": "Eurostat",
+            "period": "Jan 2027",
+            "section": "labour",
+            "title": "Unemployment, EU countries",
+            "date": "2027-03-04",
+            "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar"
+        },
+        {
+            "flash": false,
+            "time": "13:00",
+            "source": "Eurostat",
+            "period": "Q4 2026",
+            "section": "growth",
+            "title": "GDP and components, EU countries",
+            "date": "2027-03-05",
+            "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar"
+        },
+        {
+            "flash": false,
+            "time": "13:00",
+            "source": "Eurostat",
+            "period": "Jan 2027",
+            "section": "growth",
+            "title": "Retail trade volume, EU countries",
+            "date": "2027-03-05",
+            "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar"
+        },
+        {
+            "flash": false,
+            "time": "13:00",
+            "source": "Eurostat",
+            "period": "Dec 2026",
+            "section": "inflation",
+            "title": "Services turnover, EU countries",
+            "date": "2027-03-08",
+            "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar"
         }
     ],
     "errors": [
     ],
-    "built": "2026-12-20",
+    "built": "2026-12-21",
     "notes": [
         "Statistics Lithuania: site not reachable from the build server, stored calendar used (2026_OSP_kalendorius.xlsx)"
     ],
-    "to": "2027-02-28",
-    "from": "2026-12-20"
+    "to": "2027-03-01",
+    "from": "2026-12-21"
 }

@@ -1,5 +1,5 @@
 {
-    "today": "2026-12-20",
+    "today": "2026-12-21",
     "geo_names": {
         "EA21": "Euro area",
         "LT": "Lithuania",
@@ -3464,7 +3464,7 @@
         },
         {
             "geo": "LT",
-            "last_date": "2026-10-01",
+            "last_date": "2026-11-01",
             "first_date": "2019-12-01",
             "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S10R022",
             "geo_name": "Lithuania",
@@ -3472,27 +3472,27 @@
             "notes": "Statistics Lithuania experimental statistics, all activities (NACE Rev. 2.1), not seasonally adjusted. Monthly and more recent than the quarterly survey, but a different measure: its quarterly averages ran about 2-3% above the survey's unadjusted counts in 2026.",
             "latest": {
                 "ma:3": {
-                    "change": 581,
-                    "date": "2026-10-01",
-                    "value": 32354.33
+                    "change": -539.66,
+                    "date": "2026-11-01",
+                    "value": 31814.67
                 },
                 "yoy": {
-                    "change": 5.357177,
-                    "date": "2026-10-01",
-                    "value": -0.47523
+                    "change": -1.200672,
+                    "date": "2026-11-01",
+                    "value": -1.675902
                 },
                 "level": {
-                    "change": 5522,
-                    "date": "2026-10-01",
-                    "value": 36021
+                    "change": -7097,
+                    "date": "2026-11-01",
+                    "value": 28924
                 }
             },
-            "new_data_since": "2026-11-20",
+            "new_data_since": "2026-12-21",
             "concept": "vacancies_m",
             "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Oct 2026",
+            "last_period": "Nov 2026",
             "views": [
                 {
                     "label": "3-month moving average",
@@ -3516,7 +3516,7 @@
             "unit": "vacancies",
             "title": "Job vacancies, monthly (experimental)",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-11-20",
+            "dataset_updated": "2026-12-21",
             "source_ref": "S10R022_M3060216_2"
         },
         {
@@ -3792,5 +3792,5 @@
             "source_ref": "ratio(wages.LT, hicp.LT)"
         }
     ],
-    "generated": "2026-12-20T10:32:35.256"
+    "generated": "2026-12-21T08:20:37.939"
 }

@@ -104,7 +104,10 @@ a:hover { color: var(--brand-dark); }
 .segmented button:first-child { border-left: 0; }
 .segmented button:hover { background: var(--surface-2); color: var(--text); }
 .segmented button[aria-pressed="true"] { background: var(--brand); color: var(--on-brand); }
-.range-control { display: flex; align-items: center; gap: 8px; padding: 8px 0; font-size: 13px; color: var(--text-2); }
+.range-control { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; padding: 8px 0; font-size: 13px; color: var(--text-2); }
+
+.range-control { column-gap: 20px; }
+.range-control .ctl { display: flex; align-items: center; gap: 8px; }
 
 /* ── Layout ────────────────────────────────────────────────────────────── */
 main { max-width: 1240px; margin: 0 auto; padding: 8px 16px 48px; }

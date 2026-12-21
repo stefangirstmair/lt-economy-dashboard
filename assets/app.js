@@ -9,7 +9,10 @@ const ROOT = new URL("../", import.meta.url).href;
 const PAGE = document.body.dataset.section ?? null;      // null: the home page
 
 const Plot = window.Plot, d3 = window.d3;
-const state = { range: load("range", "10y"), catalogue: null, byId: new Map(), cache: new Map(), charts: [] };
+const state = { range: load("range", "10y"), catalogue: null, byId: new Map(), cache: new Map(), charts: [],
+  hiddenGeos: new Set(load("hiddenGeos", "").split(",").filter(Boolean)) };
+// Comparison countries that can be switched off for all charts at once (Lithuania is always shown)
+const COMPARE = [["EA21", "Euro area"], ["LV", "Latvia"], ["EE", "Estonia"]];
 
 // ── small utilities ───────────────────────────────────────────────────────────
 function load(k, dflt) { try { return localStorage.getItem("ltd." + k) ?? dflt; } catch { return dflt; } }
@@ -102,7 +105,16 @@ function renderChrome() {
       type: "button", "aria-pressed": String(r.id === state.range),
       onclick: () => { state.range = r.id; save("range", r.id); renderChrome(); rerenderAll(); },
     }, r.label)));
-  rc.replaceChildren(el("span", {}, "Period"), group);
+  const geos = el("div", { class: "segmented", role: "group", "aria-label": "Compare Lithuania with" },
+    COMPARE.map(([g, name]) => el("button", {
+      type: "button", "aria-pressed": String(!state.hiddenGeos.has(g)), title: `Show ${name} in the charts`,
+      onclick: () => {
+        state.hiddenGeos.has(g) ? state.hiddenGeos.delete(g) : state.hiddenGeos.add(g);
+        save("hiddenGeos", [...state.hiddenGeos].join(",")); renderChrome(); rerenderAll();
+      },
+    }, name)));
+  rc.replaceChildren(el("div", { class: "ctl" }, el("span", {}, "Compare with"), geos),
+    el("div", { class: "ctl" }, el("span", {}, "Period"), group));
 }
 
 // ── overview ─────────────────────────────────────────────────────────────────
@@ -165,7 +177,9 @@ function calendarCard() {
       nE ? ` · ${nE} failed` : "", nW ? ` · ${nW} note${nW > 1 ? "s" : ""}` : " · all current"),
     statusList());
   const card = el("div", { class: "card", id: "calendar" }, el("h3", {}, "Coming up"),
-    el("p", { class: "subtitle" }, "Scheduled data releases, Vilnius time. From the official calendars of Statistics Lithuania and Eurostat"),
+    el("p", { class: "subtitle" }, "Scheduled data releases, Vilnius time. From the official calendars of ",
+      el("a", { href: "https://osp.stat.gov.lt/en_GB/informacijos-skelbimo-kalendoriai", target: "_blank", rel: "noopener" }, "Statistics Lithuania"), " and ",
+      el("a", { href: "https://ec.europa.eu/eurostat/news/release-calendar", target: "_blank", rel: "noopener" }, "Eurostat")),
     list, status);
   fetch(`${ROOT}data/calendar.json`, { cache: "no-cache" }).then((r) => r.json()).then((d) => {
     const today = new Date().toISOString().slice(0, 10);
@@ -293,7 +307,7 @@ function chartSeries(c) {
   if (c.type === "lines" && c.concept) {
     return state.catalogue.series.filter((s) => s.concept === c.concept)
       .sort((a, b) => (GEO_SLOT[a.geo] ?? 9) - (GEO_SLOT[b.geo] ?? 9))
-      .map((s) => ({ id: s.id, label: s.geo_name, slot: GEO_SLOT[s.geo] ?? "other", primary: s.geo === "LT" }));
+      .map((s) => ({ id: s.id, geo: s.geo, label: s.geo_name, slot: GEO_SLOT[s.geo] ?? "other", primary: s.geo === "LT" }));
   }
   if (c.type === "lines") {
     let k = 0;
@@ -331,17 +345,19 @@ function buildCard(c) {
       sub, legend, chart, foot);
 
     const draw = async () => {
+      // the global "Compare with" choice; Lithuania and charts without a country dimension are unaffected
+      const vis = series.filter((s) => !s.geo || s.geo === "LT" || !state.hiddenGeos.has(s.geo));
       const vm = viewMeta(series[0].id, st.view);
       sub.textContent = c.subtitle ?? (vm.label === "Level" ? meta(series[0].id).unit : `${vm.label}${vm.unit === "%" ? "" : ", " + vm.unit}`);
-      legend.replaceChildren(...(series.length > 1 ? series.map((s) => el("button", {
+      legend.replaceChildren(...(vis.length > 1 ? vis.map((s) => el("button", {
         type: "button", "aria-pressed": String(!st.hidden.has(s.id)),
         onclick: () => { st.hidden.has(s.id) ? st.hidden.delete(s.id) : st.hidden.add(s.id); draw(); },
       }, el("span", { class: "swatch", style: `background:${colorOf(s)}` }), s.label)) : []));
-      const data = await Promise.all(series.map((s) => getSeries(s.id)));
-      const shown = series.map((s, i) => ({ ...s, data: data[i] })).filter((s) => !st.hidden.has(s.id));
+      const data = await Promise.all(vis.map((s) => getSeries(s.id)));
+      const shown = vis.map((s, i) => ({ ...s, data: data[i] })).filter((s) => !st.hidden.has(s.id));
       if (st.table) renderTable(chart, shown, st.view, vm.unit, c);
       else drawLines(chart, shown, st.view, vm.unit);
-      renderFoot(foot, series, st, c, () => draw(), shown, vm.unit);
+      renderFoot(foot, vis, st, c, () => draw(), shown, vm.unit);
     };
     state.charts.push({ node: chart, draw: () => draw() });
     return card;
@@ -410,22 +426,43 @@ function buildCard(c) {
   return null;
 }
 
+// ── sources ──────────────────────────────────────────────────────────────────
+const SOURCE_HOME = { Eurostat: "https://ec.europa.eu/eurostat", "Statistics Lithuania": "https://osp.stat.gov.lt/" };
+const sourceLink = (n) => SOURCE_HOME[n] ? el("a", { href: SOURCE_HOME[n], target: "_blank", rel: "noopener" }, n) : n;
+function datasetUrl(m) {
+  if (m.source === "eurostat") return `https://ec.europa.eu/eurostat/databrowser/view/${m.source_ref}/default/table?lang=en`;
+  if (m.source === "osp") return m.source_url;
+  return null;
+}
+// {n: source name, ref: dataset code or null, url}; a derived series ("op(a.LT, b.LT)") lists its inputs' sources
+function sourceParts(m, depth = 0) {
+  if (m.source !== "derived") return [{ n: m.source_name, ref: m.source_ref, url: datasetUrl(m) }];
+  const ins = (m.source_ref.match(/\((.*)\)/)?.[1] ?? "").split(",").map((x) => meta(x.trim())).filter(Boolean);
+  const out = depth < 5 ? ins.flatMap((x) => sourceParts(x, depth + 1)) : [];
+  return out.length ? out : m.source_name.split("; ").map((n) => ({ n, ref: null, url: null }));
+}
+
 function colorOf(s) { return s.slot === "headline" ? css("--text") : slotColor(s.slot); }
 
 function renderFoot(foot, series, st, c, redraw, shown, unit) {
   const metas = series.map((s) => meta(s.id)).filter(Boolean);
-  // derived series list their sources by name only; drop a name already shown with its dataset code
-  const parts = metas.flatMap((m) => m.source === "derived"
-    ? m.source_name.split("; ").map((n) => ({ n, ref: null })) : [{ n: m.source_name, ref: m.source_ref }]);
+  // derived series are traced back to the published datasets they are calculated from
+  const parts = metas.flatMap(sourceParts);
   const withRef = new Set(parts.filter((p) => p.ref).map((p) => p.n));
-  const sources = [...new Set(parts.filter((p) => p.ref || !withRef.has(p.n)).map((p) => p.ref ? `${p.n} (${p.ref})` : p.n))];
+  const seen = new Set();
+  const sources = parts.filter((p) => (p.ref || !withRef.has(p.n)) && !seen.has(p.n + p.ref) && seen.add(p.n + p.ref));
   // contribution charts: "latest" refers to the bars, not the (often longer) total
   const latestPool = c.type === "contrib" ? metas.filter((m) => c.bars.some((b) => b.id === m.id)) : metas;
   const latest = latestPool.reduce((a, m) => (m.last_date > a.last_date ? m : a), latestPool[0]);
   const warnings = state.catalogue.warnings.filter((w) => metas.some((m) => m.id === w.id));
   const notes = [...new Set(metas.map((m) => m.notes).filter(Boolean))];
   const left = el("div", {},
-    el("div", {}, `Source: ${sources.join("; ")}. Latest: ${latest.last_period}.`),
+    el("div", {}, "Source: ", [...d3.group(sources, (p) => p.n)].flatMap(([n, ps], i) => {
+      const refs = ps.filter((p) => p.ref).flatMap((p, j) => [j ? ", " : null,
+        p.url ? el("a", { href: p.url, target: "_blank", rel: "noopener", title: "Open the dataset at the source" }, p.ref) : p.ref]);
+      return [i ? "; " : null, sourceLink(n), ...(refs.length ? [" (", ...refs, ")"] : [])];
+    }),
+      `. Latest: ${latest.last_period}.`),
     notes.length ? el("div", { class: "notes" }, notes[0]) : null);
   const right = el("div", {},
     warnings.length ? el("span", { class: "badge", title: warnings.map((w) => `${meta(w.id).geo_name}: ${w.message}`).join("\n") }, "Delayed data") : null,
