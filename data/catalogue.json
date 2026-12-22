@@ -1370,7 +1370,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-21",
+            "dataset_updated": "2026-12-22",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -1447,7 +1447,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-21",
+            "dataset_updated": "2026-12-22",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -5277,7 +5277,7 @@
             "unit": "% of labor force",
             "title": "Unemployment rate",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-22",
             "source_ref": "une_rt_m"
         },
         {
@@ -5332,7 +5332,7 @@
             "unit": "% of labor force",
             "title": "Unemployment rate",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-22",
             "source_ref": "une_rt_m"
         },
         {
@@ -5387,7 +5387,7 @@
             "unit": "% of labor force",
             "title": "Unemployment rate",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-22",
             "source_ref": "une_rt_m"
         },
         {
@@ -5442,7 +5442,7 @@
             "unit": "% of labor force",
             "title": "Unemployment rate",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-22",
             "source_ref": "une_rt_m"
         },
         {
@@ -5497,7 +5497,7 @@
             "unit": "% of labor force under 25",
             "title": "Youth unemployment rate (under 25)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-22",
             "source_ref": "une_rt_m"
         },
         {
@@ -5552,7 +5552,7 @@
             "unit": "% of labor force under 25",
             "title": "Youth unemployment rate (under 25)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-22",
             "source_ref": "une_rt_m"
         },
         {
@@ -7357,5 +7357,5 @@
             "source_ref": "diff(gov_yield.EE, gov_yield.DE)"
         }
     ],
-    "generated": "2026-12-22T09:56:42.821"
+    "generated": "2026-12-22T10:08:27.433"
 }
