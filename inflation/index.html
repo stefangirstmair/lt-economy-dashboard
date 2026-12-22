@@ -35,6 +35,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Slab:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="alternate" type="application/rss+xml" title="Lithuanian Economy Dashboard: new data" href="../feed.xml" />
   <link rel="stylesheet" href="../assets/site.css" />
   <!-- defer: no render blocking; deferred and module scripts still run in document order (d3, Plot, app.js) -->
   <script defer src="../vendor/d3-7.9.0.min.js"></script>
@@ -62,6 +63,8 @@
         <li><a href="../growth/">Growth</a></li>
         <li><a href="../labor-market/">Labor market</a></li>
         <li><a href="../inflation/" class="active" aria-current="page">Inflation</a></li>
+        <li><a href="../housing/">Housing</a></li>
+        <li><a href="../public-finances/">Public finances</a></li>
       </ul>
       <div id="range" class="range-control"></div>
     </div>
@@ -70,15 +73,15 @@
   <div class="about-wrap latest-wrap">
     <section class="block" id="latest">
       <h2>Latest figures</h2>
-      <div class="static-table"><table><thead><tr><th>Indicator</th><th>Period</th><th class="num">Lithuania</th><th class="num">Previous period</th><th class="num">Euro area</th></tr></thead><tbody>
-<tr><td>HICP inflation <small>(% change, y/y)</small></td><td>Nov 2026</td><td class="num main">6.0%</td><td class="num">6.1%</td><td class="num">3.7%</td></tr>
-<tr><td>HICP inflation <small>(% change, m/m)</small></td><td>Nov 2026</td><td class="num main">0.3%</td><td class="num">0.1%</td><td class="num">-0.6%</td></tr>
-<tr><td>Core inflation (excl. energy, food, alcohol, tobacco) <small>(% change, y/y)</small></td><td>Nov 2026</td><td class="num main">3.5%</td><td class="num">3.8%</td><td class="num">2.4%</td></tr>
-<tr><td>Services <small>(% change, y/y)</small></td><td>Nov 2026</td><td class="num main">6.2%</td><td class="num">6.7%</td><td class="num">3.1%</td></tr>
-<tr><td>Non-energy industrial goods <small>(% change, y/y)</small></td><td>Nov 2026</td><td class="num main">0.9%</td><td class="num">0.9%</td><td class="num">–</td></tr>
-<tr><td>Food, alcohol and tobacco <small>(% change, y/y)</small></td><td>Nov 2026</td><td class="num main">1.9%</td><td class="num">0.7%</td><td class="num">–</td></tr>
-<tr><td>Energy <small>(% change, y/y)</small></td><td>Nov 2026</td><td class="num main">29.4%</td><td class="num">32.6%</td><td class="num">–</td></tr>
-<tr><td>GDP deflator <small>(% change, y/y)</small></td><td>2026 Q3</td><td class="num main">7.1%</td><td class="num">5.4%</td><td class="num">3.0%</td></tr>
+      <div class="static-table"><table><thead><tr><th>Indicator</th><th>Period</th><th class="num">Lithuania</th><th class="num">Previous period</th><th class="num">Euro area</th><th>In context</th></tr></thead><tbody>
+<tr><td>HICP inflation <small>(% change, y/y)</small></td><td>Nov 2026</td><td class="num main">6.0%</td><td class="num">6.1%</td><td class="num">3.7%</td><td class="ctx">10-year average 5.1%</td></tr>
+<tr><td>HICP inflation <small>(% change, m/m)</small></td><td>Nov 2026</td><td class="num main">0.3%</td><td class="num">0.1%</td><td class="num">-0.6%</td><td class="ctx">10-year average 0.4%</td></tr>
+<tr><td>Core inflation (excl. energy, food, alcohol, tobacco) <small>(% change, y/y)</small></td><td>Nov 2026</td><td class="num main">3.5%</td><td class="num">3.8%</td><td class="num">2.4%</td><td class="ctx">10-year average 4.2%</td></tr>
+<tr><td>Services <small>(% change, y/y)</small></td><td>Nov 2026</td><td class="num main">6.2%</td><td class="num">6.7%</td><td class="num">3.1%</td><td class="ctx">10-year average 6.3%</td></tr>
+<tr><td>Non-energy industrial goods <small>(% change, y/y)</small></td><td>Nov 2026</td><td class="num main">0.9%</td><td class="num">0.9%</td><td class="num">1.1%</td><td class="ctx">10-year average 2.5%</td></tr>
+<tr><td>Food, alcohol and tobacco <small>(% change, y/y)</small></td><td>Nov 2026</td><td class="num main">1.9%</td><td class="num">0.7%</td><td class="num">1.6%</td><td class="ctx">10-year average 6.1%</td></tr>
+<tr><td>Energy <small>(% change, y/y)</small></td><td>Nov 2026</td><td class="num main">29.4%</td><td class="num">32.6%</td><td class="num">17.9%</td><td class="ctx">10-year average 8.0%</td></tr>
+<tr><td>GDP deflator <small>(% change, y/y)</small></td><td>2026 Q3</td><td class="num main">7.1%</td><td class="num">5.4%</td><td class="num">3.0%</td><td class="ctx">Highest since 2023 Q4</td></tr>
 </tbody></table></div>
       <p>Euro area: shown when a figure for the same period is available.</p>
     </section>
@@ -94,7 +97,7 @@
       <h2>How to read these figures</h2>
       <p>Inflation is the rate at which prices rise. This page uses the Harmonized Index of Consumer Prices (HICP), which all EU countries calculate in the same way. Lithuania's figures can therefore be compared directly with those of Latvia, Estonia and the euro area. The HICP is also the index that the European Central Bank uses for its inflation target.</p>
       <p>The usual headline number compares prices with the same month a year earlier (y/y). It can move even if prices do not change this month, because an unusual month a year ago drops out of the comparison. The month-on-month rate (m/m) is more up to date, but it is not adjusted for the season: sales and holiday prices can move it a lot.</p>
-      <p>Core inflation leaves out energy, food, alcohol and tobacco. These prices often swing for reasons outside the country, such as world oil prices or harvests, so core inflation gives a better idea of the underlying trend. The component chart shows which part is moving: services, goods, food or energy. Prices for services often depend more on wages at home, whereas goods and energy depend more on prices abroad.</p>
+      <p>Core inflation leaves out energy, food, alcohol and tobacco. These prices often swing for reasons outside the country, such as world oil prices or harvests, so core inflation gives a better idea of the underlying trend. The contributions chart shows how much of the inflation rate comes from services, goods, food and energy: a part counts for more if its prices rise faster or if households spend more on it. The component chart shows how fast each price rises on its own. Prices for services often depend more on wages at home, whereas goods and energy depend more on prices abroad.</p>
       <p>The GDP deflator is a wider measure. It covers the prices of everything produced in Lithuania, including exports and investment goods, and leaves out imports. It can thus differ from consumer price inflation, especially when import prices change sharply.</p>
     </section>
     <section class="block" id="sources">
@@ -106,6 +109,7 @@
 <tr><td>Non-energy industrial goods</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en" rel="noopener">prc_hicp_minr</a></td></tr>
 <tr><td>Food, alcohol and tobacco</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en" rel="noopener">prc_hicp_minr</a></td></tr>
 <tr><td>Energy</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en" rel="noopener">prc_hicp_minr</a></td></tr>
+<tr><td>Services, contribution</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td>Calculated from the source data</td></tr>
 <tr><td>GDP deflator</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table?lang=en" rel="noopener">namq_10_gdp</a></td></tr>
 </tbody></table></div>
       <p>Each chart can be shown as a table or downloaded as CSV. Official releases:
@@ -117,9 +121,9 @@
 
   <footer class="site-footer">
     <div class="inner">
-      <p>Sources: <a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a> and <a href="https://osp.stat.gov.lt/" rel="noopener">Statistics Lithuania</a> (Oficialiosios statistikos portalas). Growth rates are computed from the published levels and checked against Eurostat's own rates.</p>
-      <p>The compilation, transformations and charts are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a>; please credit &ldquo;Stefan Girstmair, Lithuanian Economy Dashboard&rdquo;. The underlying statistics remain subject to the reuse terms of <a href="https://ec.europa.eu/eurostat/help/copyright-notice" rel="noopener">Eurostat</a> and Statistics Lithuania, which ask that the source be acknowledged. Neither source is responsible for the transformed figures.</p>
-      <p>A personal project by Stefan Girstmair, built in spare time and updated automatically every week. It is not an
+      <p>Sources: <a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a>, <a href="https://osp.stat.gov.lt/" rel="noopener">Statistics Lithuania</a> (Oficialiosios statistikos portalas) and the <a href="https://data.ecb.europa.eu/" rel="noopener">ECB</a>. Growth rates are computed from the published levels and checked against Eurostat's own rates.</p>
+      <p>The compilation, transformations and charts are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a>; please credit &ldquo;Stefan Girstmair, Lithuanian Economy Dashboard&rdquo;. The underlying statistics remain subject to the reuse terms of the ECB, <a href="https://ec.europa.eu/eurostat/help/copyright-notice" rel="noopener">Eurostat</a> and Statistics Lithuania, which ask that the source be acknowledged. None of these sources is responsible for the transformed figures.</p>
+      <p>A personal project by Stefan Girstmair, built in spare time and updated automatically every day. It is not an
         official publication of Lietuvos bankas or any other institution, nor endorsed by them, and the views and any
         errors are my own. For the forecasts and analysis of Lietuvos bankas, see its
         <a href="https://www.lb.lt/en/" rel="noopener">website</a>.</p>

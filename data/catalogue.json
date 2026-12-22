@@ -1,19 +1,23 @@
 {
-    "today": "2026-12-21",
+    "today": "2026-12-22",
     "geo_names": {
         "EA21": "Euro area",
         "LT": "Lithuania",
         "EU27_2020": "EU27",
         "EA20": "Euro area (20)",
+        "EA": "Euro area",
         "LV": "Latvia",
-        "EE": "Estonia"
+        "EE": "Estonia",
+        "DE": "Germany"
     },
     "errors": [
     ],
     "sections": [
         "growth",
         "labour",
-        "inflation"
+        "inflation",
+        "housing",
+        "public"
     ],
     "models": false,
     "warnings": [
@@ -51,27 +55,41 @@
                 "level": {
                     "change": 13150,
                     "date": "2026-07-01",
-                    "value": 3372896
+                    "value": 3372896,
+                    "context": null
                 },
                 "pop": {
                     "change": -0.2649362,
                     "date": "2026-07-01",
-                    "value": 0.3913897
+                    "value": 0.3913897,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.4
+                    }
                 },
                 "yoy": {
                     "change": 0.083585,
                     "date": "2026-07-01",
-                    "value": 1.286082
+                    "value": 1.286082,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 1.5
+                    }
                 },
                 "pop_ann": {
                     "change": -1.076489,
                     "date": "2026-07-01",
-                    "value": 1.574774
+                    "value": 1.574774,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 2
+                    }
                 },
                 "index:2019": {
                     "change": 0.4225,
                     "date": "2026-07-01",
-                    "value": 108.353
+                    "value": 108.353,
+                    "context": null
                 }
             },
             "new_data_since": "2026-11-16",
@@ -128,27 +146,41 @@
                 "level": {
                     "change": 38.9,
                     "date": "2026-07-01",
-                    "value": 8330.8
+                    "value": 8330.8,
+                    "context": null
                 },
                 "pop": {
                     "change": -0.3307605,
                     "date": "2026-07-01",
-                    "value": 0.4691325
+                    "value": 0.4691325,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.5
+                    }
                 },
                 "yoy": {
                     "change": -0.617,
                     "date": "2026-07-01",
-                    "value": 2.618807
+                    "value": 2.618807,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 1.8
+                    }
                 },
                 "pop_ann": {
                     "change": -1.34839,
                     "date": "2026-07-01",
-                    "value": 1.889777
+                    "value": 1.889777,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 2.3
+                    }
                 },
                 "index:2019": {
                     "change": 0.5147,
                     "date": "2026-07-01",
-                    "value": 110.2249
+                    "value": 110.2249,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-04",
@@ -205,27 +237,41 @@
                 "level": {
                     "change": 72.5,
                     "date": "2026-07-01",
-                    "value": 7709.8
+                    "value": 7709.8,
+                    "context": null
                 },
                 "pop": {
                     "change": 0.412199,
                     "date": "2026-07-01",
-                    "value": 0.9492884
+                    "value": 0.9492884,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.5
+                    }
                 },
                 "yoy": {
                     "change": 0.904801,
                     "date": "2026-07-01",
-                    "value": 2.874146
+                    "value": 2.874146,
+                    "context": {
+                        "extreme": "highest since 2022 Q1",
+                        "avg10": 2
+                    }
                 },
                 "pop_ann": {
                     "change": 1.685837,
                     "date": "2026-07-01",
-                    "value": 3.851565
+                    "value": 3.851565,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 2.2
+                    }
                 },
                 "index:2019": {
                     "change": 1.0133,
                     "date": "2026-07-01",
-                    "value": 107.7615
+                    "value": 107.7615,
+                    "context": null
                 }
             },
             "new_data_since": "2026-11-16",
@@ -282,17 +328,26 @@
                 "pop": {
                     "change": -2.269631,
                     "date": "2026-07-01",
-                    "value": -0.8290176
+                    "value": -0.8290176,
+                    "context": {
+                        "extreme": "lowest since 2022 Q4",
+                        "avg10": 0.8
+                    }
                 },
                 "yoy": {
                     "change": -1.524055,
                     "date": "2026-07-01",
-                    "value": 2.415123
+                    "value": 2.415123,
+                    "context": {
+                        "extreme": "lowest since 2024 Q3",
+                        "avg10": 3.4
+                    }
                 },
                 "level": {
                     "change": -127.9,
                     "date": "2026-07-01",
-                    "value": 15300
+                    "value": 15300,
+                    "context": null
                 }
             },
             "new_data_since": "2026-11-30",
@@ -339,12 +394,17 @@
                 "yoy": {
                     "change": 0.094298,
                     "date": "2026-07-01",
-                    "value": 9.647589
+                    "value": 9.647589,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 9.1
+                    }
                 },
                 "level": {
                     "change": 420.2,
                     "date": "2026-07-01",
-                    "value": 23512.5
+                    "value": 23512.5,
+                    "context": null
                 }
             },
             "new_data_since": "2026-11-16",
@@ -386,17 +446,26 @@
                 "pop": {
                     "change": -2.498201,
                     "date": "2026-07-01",
-                    "value": -0.6601332
+                    "value": -0.6601332,
+                    "context": {
+                        "extreme": "lowest since 2024 Q2",
+                        "avg10": 0.7
+                    }
                 },
                 "yoy": {
                     "change": -2.070469,
                     "date": "2026-07-01",
-                    "value": 2.881304
+                    "value": 2.881304,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 2.7
+                    }
                 },
                 "level": {
                     "change": -58.291,
                     "date": "2026-07-01",
-                    "value": 8771.879
+                    "value": 8771.879,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-01",
@@ -443,17 +512,26 @@
                 "pop": {
                     "change": -0.4735238,
                     "date": "2026-07-01",
-                    "value": -0.3881965
+                    "value": -0.3881965,
+                    "context": {
+                        "extreme": "lowest since 2023 Q1",
+                        "avg10": 0.1
+                    }
                 },
                 "yoy": {
                     "change": -0.6274092,
                     "date": "2026-07-01",
-                    "value": -0.05064899
+                    "value": -0.05064899,
+                    "context": {
+                        "extreme": "lowest since 2023 Q4",
+                        "avg10": 0.4
+                    }
                 },
                 "level": {
                     "change": -10.218,
                     "date": "2026-07-01",
-                    "value": 2621.982
+                    "value": 2621.982,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-01",
@@ -500,17 +578,26 @@
                 "pop": {
                     "change": -14.0947,
                     "date": "2026-07-01",
-                    "value": -5.184625
+                    "value": -5.184625,
+                    "context": {
+                        "extreme": "lowest since 2020 Q2",
+                        "avg10": 1.5
+                    }
                 },
                 "yoy": {
                     "change": -7.770329,
                     "date": "2026-07-01",
-                    "value": 1.972058
+                    "value": 1.972058,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 6.1
+                    }
                 },
                 "level": {
                     "change": -207.64,
                     "date": "2026-07-01",
-                    "value": 3797.275
+                    "value": 3797.275,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-01",
@@ -557,17 +644,26 @@
                 "pop": {
                     "change": -6.897873,
                     "date": "2026-07-01",
-                    "value": -3.170429
+                    "value": -3.170429,
+                    "context": {
+                        "extreme": "lowest since 2023 Q3",
+                        "avg10": 1.7
+                    }
                 },
                 "yoy": {
                     "change": -3.81559,
                     "date": "2026-07-01",
-                    "value": 5.318136
+                    "value": 5.318136,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 6.9
+                    }
                 },
                 "level": {
                     "change": -446.59,
                     "date": "2026-07-01",
-                    "value": 13639.6
+                    "value": 13639.6,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-01",
@@ -614,17 +710,26 @@
                 "pop": {
                     "change": -9.919812,
                     "date": "2026-07-01",
-                    "value": -4.147606
+                    "value": -4.147606,
+                    "context": {
+                        "extreme": "lowest since 2023 Q1",
+                        "avg10": 1.6
+                    }
                 },
                 "yoy": {
                     "change": -7.218459,
                     "date": "2026-07-01",
-                    "value": 6.487741
+                    "value": 6.487741,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 6.4
+                    }
                 },
                 "level": {
                     "change": -578.78,
                     "date": "2026-07-01",
-                    "value": 13375.92
+                    "value": 13375.92,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-01",
@@ -671,17 +776,26 @@
                 "pop": {
                     "change": -2.269322,
                     "date": "2026-07-01",
-                    "value": -0.8288803
+                    "value": -0.8288803,
+                    "context": {
+                        "extreme": "lowest since 2022 Q4",
+                        "avg10": 0.8
+                    }
                 },
                 "yoy": {
                     "change": -1.523936,
                     "date": "2026-07-01",
-                    "value": 2.415159
+                    "value": 2.415159,
+                    "context": {
+                        "extreme": "lowest since 2024 Q3",
+                        "avg10": 3.4
+                    }
                 },
                 "level": {
                     "change": -134.17,
                     "date": "2026-07-01",
-                    "value": 16052.92
+                    "value": 16052.92,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-01",
@@ -728,12 +842,17 @@
                 "yoy": {
                     "change": 0.094543,
                     "date": "2026-07-01",
-                    "value": 9.647681
+                    "value": 9.647681,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 9.1
+                    }
                 },
                 "level": {
                     "change": 420.19,
                     "date": "2026-07-01",
-                    "value": 23512.48
+                    "value": 23512.48,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-01",
@@ -775,12 +894,17 @@
                 "yoy": {
                     "change": -1.496313,
                     "date": "2026-07-01",
-                    "value": 8.832647
+                    "value": 8.832647,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 7.8
+                    }
                 },
                 "level": {
                     "change": -4.53,
                     "date": "2026-07-01",
-                    "value": 12515.75
+                    "value": 12515.75,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-01",
@@ -822,12 +946,17 @@
                 "yoy": {
                     "change": 0.40731,
                     "date": "2026-07-01",
-                    "value": 10.92937
+                    "value": 10.92937,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 10.7
+                    }
                 },
                 "level": {
                     "change": 145.44,
                     "date": "2026-07-01",
-                    "value": 4727.025
+                    "value": 4727.025,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-01",
@@ -869,12 +998,17 @@
                 "yoy": {
                     "change": -4.094244,
                     "date": "2026-07-01",
-                    "value": 3.81931
+                    "value": 3.81931,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 10.1
+                    }
                 },
                 "level": {
                     "change": -72.069,
                     "date": "2026-07-01",
-                    "value": 4859.174
+                    "value": 4859.174,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-01",
@@ -916,12 +1050,17 @@
                 "yoy": {
                     "change": -2.14337,
                     "date": "2026-07-01",
-                    "value": 15.1694
+                    "value": 15.1694,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 10.6
+                    }
                 },
                 "level": {
                     "change": -110.26,
                     "date": "2026-07-01",
-                    "value": 17378.81
+                    "value": 17378.81,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-01",
@@ -963,12 +1102,17 @@
                 "yoy": {
                     "change": -7.05069,
                     "date": "2026-07-01",
-                    "value": 14.04913
+                    "value": 14.04913,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 10.9
+                    }
                 },
                 "level": {
                     "change": -766.97,
                     "date": "2026-07-01",
-                    "value": 16467.18
+                    "value": 16467.18,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-01",
@@ -1010,22 +1154,32 @@
                 "yoy_ma:3": {
                     "change": 1.861522,
                     "date": "2026-10-01",
-                    "value": 7.461385
+                    "value": 7.461385,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 4.9
+                    }
                 },
                 "yoy": {
                     "change": 2.060751,
                     "date": "2026-10-01",
-                    "value": 10.63218
+                    "value": 10.63218,
+                    "context": {
+                        "extreme": "highest since Aug 2022",
+                        "avg10": 4.9
+                    }
                 },
                 "level": {
                     "change": 1.5,
                     "date": "2026-10-01",
-                    "value": 115.5
+                    "value": 115.5,
+                    "context": null
                 },
                 "index:2019": {
                     "change": 1.8045,
                     "date": "2026-10-01",
-                    "value": 138.9474
+                    "value": 138.9474,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-03",
@@ -1077,22 +1231,32 @@
                 "yoy_ma:3": {
                     "change": 0.0337375,
                     "date": "2026-10-01",
-                    "value": -0.7786522
+                    "value": -0.7786522,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.4
+                    }
                 },
                 "yoy": {
                     "change": 0.5058613,
                     "date": "2026-10-01",
-                    "value": -0.4069176
+                    "value": -0.4069176,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.4
+                    }
                 },
                 "level": {
                     "change": 0.2,
                     "date": "2026-10-01",
-                    "value": 97.9
+                    "value": 97.9,
+                    "context": null
                 },
                 "index:2019": {
                     "change": 0.20116,
                     "date": "2026-10-01",
-                    "value": 98.46618
+                    "value": 98.46618,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-15",
@@ -1144,22 +1308,32 @@
                 "yoy_ma:3": {
                     "change": -0.375695,
                     "date": "2026-10-01",
-                    "value": 4.801386
+                    "value": 4.801386,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 4.7
+                    }
                 },
                 "yoy": {
                     "change": -1.203021,
                     "date": "2026-10-01",
-                    "value": 4.56621
+                    "value": 4.56621,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 4.6
+                    }
                 },
                 "level": {
                     "change": -1,
                     "date": "2026-10-01",
-                    "value": 114.5
+                    "value": 114.5,
+                    "context": null
                 },
                 "index:2019": {
                     "change": -1.1582,
                     "date": "2026-10-01",
-                    "value": 132.6127
+                    "value": 132.6127,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-02",
@@ -1196,7 +1370,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-21",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -1211,22 +1385,32 @@
                 "yoy_ma:3": {
                     "change": -0.1617443,
                     "date": "2026-10-01",
-                    "value": 0.579932
+                    "value": 0.579932,
+                    "context": {
+                        "extreme": "lowest since Jul 2024",
+                        "avg10": 1.6
+                    }
                 },
                 "yoy": {
                     "change": 0.0955975,
                     "date": "2026-10-01",
-                    "value": 0.2884615
+                    "value": 0.2884615,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 1.6
+                    }
                 },
                 "level": {
                     "change": 0.4,
                     "date": "2026-10-01",
-                    "value": 104.3
+                    "value": 104.3,
+                    "context": null
                 },
                 "index:2019": {
                     "change": 0.4167,
                     "date": "2026-10-01",
-                    "value": 108.6647
+                    "value": 108.6647,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-04",
@@ -1263,7 +1447,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-21",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -1278,12 +1462,20 @@
                 "ma:3": {
                     "change": 0.2333,
                     "date": "2026-11-01",
-                    "value": 103.6
+                    "value": 103.6,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 102.9
+                    }
                 },
                 "level": {
                     "change": 1.2,
                     "date": "2026-11-01",
-                    "value": 103.8
+                    "value": 103.8,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 102.9
+                    }
                 }
             },
             "new_data_since": "2026-11-27",
@@ -1325,12 +1517,20 @@
                 "ma:3": {
                     "change": -0.73333,
                     "date": "2026-11-01",
-                    "value": 96.5
+                    "value": 96.5,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 101.6
+                    }
                 },
                 "level": {
                     "change": -0.7,
                     "date": "2026-11-01",
-                    "value": 95.8
+                    "value": 95.8,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 101.5
+                    }
                 }
             },
             "new_data_since": "2026-11-27",
@@ -1372,12 +1572,20 @@
                 "ma:3": {
                     "change": 0.1666,
                     "date": "2026-11-01",
-                    "value": 100.2333
+                    "value": 100.2333,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 98.8
+                    }
                 },
                 "level": {
                     "change": 0.9,
                     "date": "2026-11-01",
-                    "value": 100.8
+                    "value": 100.8,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 98.8
+                    }
                 }
             },
             "new_data_since": "2026-11-27",
@@ -1419,12 +1627,20 @@
                 "ma:3": {
                     "change": -0.03333,
                     "date": "2026-11-01",
-                    "value": 95.66667
+                    "value": 95.66667,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 95.8
+                    }
                 },
                 "level": {
                     "change": -0.4,
                     "date": "2026-11-01",
-                    "value": 95.5
+                    "value": 95.5,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 95.8
+                    }
                 }
             },
             "new_data_since": "2026-11-27",
@@ -1466,7 +1682,11 @@
                 "level": {
                     "change": 1.6,
                     "date": "2026-11-01",
-                    "value": -1.4
+                    "value": -1.4,
+                    "context": {
+                        "extreme": null,
+                        "avg10": -0.8
+                    }
                 }
             },
             "new_data_since": "2026-11-27",
@@ -1503,7 +1723,11 @@
                 "level": {
                     "change": 1,
                     "date": "2026-11-01",
-                    "value": -16.9
+                    "value": -16.9,
+                    "context": {
+                        "extreme": null,
+                        "avg10": -11
+                    }
                 }
             },
             "new_data_since": "2026-11-27",
@@ -1530,6 +1754,499 @@
         },
         {
             "geo": "LT",
+            "last_date": "2026-04-01",
+            "first_date": "1995-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_gdp6_q?geo=LT&s_adj=NSA&unit=PC_GDP&lang=en&partner=WRL_REST&stk_flow=BAL&freq=Q&bop_item=CA",
+            "geo_name": "Lithuania",
+            "id": "current_account.LT",
+            "notes": "Not seasonally adjusted, so the four-quarter average is the default view.",
+            "latest": {
+                "ma:4": {
+                    "change": -0.675,
+                    "date": "2026-04-01",
+                    "value": -0.825,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.2
+                    }
+                },
+                "level": {
+                    "change": -6.4,
+                    "date": "2026-04-01",
+                    "value": -4.7,
+                    "context": {
+                        "extreme": "lowest since 2022 Q4",
+                        "avg10": 0.2
+                    }
+                }
+            },
+            "new_data_since": "2026-10-29",
+            "concept": "current_account",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q2",
+            "views": [
+                {
+                    "label": "4-quarter moving average",
+                    "id": "ma:4",
+                    "unit": "% of GDP"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% of GDP"
+                }
+            ],
+            "source": "eurostat",
+            "section": "growth",
+            "default_view": "ma:4",
+            "unit": "% of GDP",
+            "title": "Current account balance",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-29",
+            "source_ref": "bop_gdp6_q"
+        },
+        {
+            "geo": "LV",
+            "last_date": "2026-04-01",
+            "first_date": "2000-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_gdp6_q?geo=LV&s_adj=NSA&unit=PC_GDP&lang=en&partner=WRL_REST&stk_flow=BAL&freq=Q&bop_item=CA",
+            "geo_name": "Latvia",
+            "id": "current_account.LV",
+            "notes": "Not seasonally adjusted, so the four-quarter average is the default view.",
+            "latest": {
+                "ma:4": {
+                    "change": -0.275,
+                    "date": "2026-04-01",
+                    "value": -5.025,
+                    "context": {
+                        "extreme": null,
+                        "avg10": -2.5
+                    }
+                },
+                "level": {
+                    "change": -4.3,
+                    "date": "2026-04-01",
+                    "value": -7.5,
+                    "context": {
+                        "extreme": "lowest since 2023 Q1",
+                        "avg10": -2.7
+                    }
+                }
+            },
+            "new_data_since": "2026-10-29",
+            "concept": "current_account",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q2",
+            "views": [
+                {
+                    "label": "4-quarter moving average",
+                    "id": "ma:4",
+                    "unit": "% of GDP"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% of GDP"
+                }
+            ],
+            "source": "eurostat",
+            "section": "growth",
+            "default_view": "ma:4",
+            "unit": "% of GDP",
+            "title": "Current account balance",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-29",
+            "source_ref": "bop_gdp6_q"
+        },
+        {
+            "geo": "EE",
+            "last_date": "2026-04-01",
+            "first_date": "1995-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_gdp6_q?geo=EE&s_adj=NSA&unit=PC_GDP&lang=en&partner=WRL_REST&stk_flow=BAL&freq=Q&bop_item=CA",
+            "geo_name": "Estonia",
+            "id": "current_account.EE",
+            "notes": "Not seasonally adjusted, so the four-quarter average is the default view.",
+            "latest": {
+                "ma:4": {
+                    "change": -0.775,
+                    "date": "2026-04-01",
+                    "value": -0.3,
+                    "context": {
+                        "extreme": null,
+                        "avg10": -0.7
+                    }
+                },
+                "level": {
+                    "change": -1.7,
+                    "date": "2026-04-01",
+                    "value": -2.6,
+                    "context": {
+                        "extreme": null,
+                        "avg10": -0.8
+                    }
+                }
+            },
+            "new_data_since": "2026-10-29",
+            "concept": "current_account",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q2",
+            "views": [
+                {
+                    "label": "4-quarter moving average",
+                    "id": "ma:4",
+                    "unit": "% of GDP"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% of GDP"
+                }
+            ],
+            "source": "eurostat",
+            "section": "growth",
+            "default_view": "ma:4",
+            "unit": "% of GDP",
+            "title": "Current account balance",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-29",
+            "source_ref": "bop_gdp6_q"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2025-01-01",
+            "first_date": "1995-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?geo=LT&unit=PC_EU27_2020_HAB_MPPS_CP&lang=en&na_item=B1GQ",
+            "geo_name": "Lithuania",
+            "id": "gdp_pc_pps.LT",
+            "notes": "GDP per person at purchasing power standards: differences in price levels are taken out. EU27 = 100.",
+            "latest": {
+                "level": {
+                    "change": -0.3,
+                    "date": "2025-01-01",
+                    "value": 87.5,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 84
+                    }
+                }
+            },
+            "new_data_since": "2026-12-18",
+            "concept": "gdp_pc_pps",
+            "stale": false,
+            "group": "",
+            "freq": "A",
+            "last_period": "2025",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% of EU average"
+                }
+            ],
+            "source": "eurostat",
+            "section": "growth",
+            "default_view": "level",
+            "unit": "% of EU average",
+            "title": "GDP per person relative to the EU",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-12-18",
+            "source_ref": "nama_10_pc"
+        },
+        {
+            "geo": "EA21",
+            "last_date": "2025-01-01",
+            "first_date": "1995-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?geo=EA21&unit=PC_EU27_2020_HAB_MPPS_CP&lang=en&na_item=B1GQ",
+            "geo_name": "Euro area",
+            "id": "gdp_pc_pps.EA21",
+            "notes": "GDP per person at purchasing power standards: differences in price levels are taken out. EU27 = 100.",
+            "latest": {
+                "level": {
+                    "change": -0.4,
+                    "date": "2025-01-01",
+                    "value": 103.2,
+                    "context": {
+                        "extreme": "lowest since the series began in 1995",
+                        "avg10": 104.3
+                    }
+                }
+            },
+            "new_data_since": "2026-12-18",
+            "concept": "gdp_pc_pps",
+            "stale": false,
+            "group": "",
+            "freq": "A",
+            "last_period": "2025",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% of EU average"
+                }
+            ],
+            "source": "eurostat",
+            "section": "growth",
+            "default_view": "level",
+            "unit": "% of EU average",
+            "title": "GDP per person relative to the EU",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-12-18",
+            "source_ref": "nama_10_pc"
+        },
+        {
+            "geo": "LV",
+            "last_date": "2025-01-01",
+            "first_date": "1995-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?geo=LV&unit=PC_EU27_2020_HAB_MPPS_CP&lang=en&na_item=B1GQ",
+            "geo_name": "Latvia",
+            "id": "gdp_pc_pps.LV",
+            "notes": "GDP per person at purchasing power standards: differences in price levels are taken out. EU27 = 100.",
+            "latest": {
+                "level": {
+                    "change": 2,
+                    "date": "2025-01-01",
+                    "value": 71.1,
+                    "context": {
+                        "extreme": "highest since the series began in 1995",
+                        "avg10": 67.6
+                    }
+                }
+            },
+            "new_data_since": "2026-12-18",
+            "concept": "gdp_pc_pps",
+            "stale": false,
+            "group": "",
+            "freq": "A",
+            "last_period": "2025",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% of EU average"
+                }
+            ],
+            "source": "eurostat",
+            "section": "growth",
+            "default_view": "level",
+            "unit": "% of EU average",
+            "title": "GDP per person relative to the EU",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-12-18",
+            "source_ref": "nama_10_pc"
+        },
+        {
+            "geo": "EE",
+            "last_date": "2025-01-01",
+            "first_date": "1995-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?geo=EE&unit=PC_EU27_2020_HAB_MPPS_CP&lang=en&na_item=B1GQ",
+            "geo_name": "Estonia",
+            "id": "gdp_pc_pps.EE",
+            "notes": "GDP per person at purchasing power standards: differences in price levels are taken out. EU27 = 100.",
+            "latest": {
+                "level": {
+                    "change": 1.1,
+                    "date": "2025-01-01",
+                    "value": 79.7,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 81.4
+                    }
+                }
+            },
+            "new_data_since": "2026-12-18",
+            "concept": "gdp_pc_pps",
+            "stale": false,
+            "group": "",
+            "freq": "A",
+            "last_period": "2025",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% of EU average"
+                }
+            ],
+            "source": "eurostat",
+            "section": "growth",
+            "default_view": "level",
+            "unit": "% of EU average",
+            "title": "GDP per person relative to the EU",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-12-18",
+            "source_ref": "nama_10_pc"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2025-01-01",
+            "first_date": "1995-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_ppp_ind_1?geo=LT&ppp_cat18=A01&indic_ppp=PLI_EU27_2020&lang=en",
+            "geo_name": "Lithuania",
+            "id": "price_level.LT",
+            "notes": "Prices of the goods and services households consume (actual individual consumption). EU27 = 100.",
+            "latest": {
+                "level": {
+                    "change": 3.2,
+                    "date": "2025-01-01",
+                    "value": 82.4,
+                    "context": {
+                        "extreme": "highest since the series began in 1995",
+                        "avg10": 69.8
+                    }
+                }
+            },
+            "new_data_since": "2026-12-17",
+            "concept": "price_level",
+            "stale": false,
+            "group": "",
+            "freq": "A",
+            "last_period": "2025",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% of EU average"
+                }
+            ],
+            "source": "eurostat",
+            "section": "growth",
+            "default_view": "level",
+            "unit": "% of EU average",
+            "title": "Price level relative to the EU",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-12-17",
+            "source_ref": "prc_ppp_ind_1"
+        },
+        {
+            "geo": "EA21",
+            "last_date": "2025-01-01",
+            "first_date": "1995-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_ppp_ind_1?geo=EA21&ppp_cat18=A01&indic_ppp=PLI_EU27_2020&lang=en",
+            "geo_name": "Euro area",
+            "id": "price_level.EA21",
+            "notes": "Prices of the goods and services households consume (actual individual consumption). EU27 = 100.",
+            "latest": {
+                "level": {
+                    "change": -0.6,
+                    "date": "2025-01-01",
+                    "value": 103.6,
+                    "context": {
+                        "extreme": "lowest since 2008",
+                        "avg10": 104.8
+                    }
+                }
+            },
+            "new_data_since": "2026-12-17",
+            "concept": "price_level",
+            "stale": false,
+            "group": "",
+            "freq": "A",
+            "last_period": "2025",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% of EU average"
+                }
+            ],
+            "source": "eurostat",
+            "section": "growth",
+            "default_view": "level",
+            "unit": "% of EU average",
+            "title": "Price level relative to the EU",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-12-17",
+            "source_ref": "prc_ppp_ind_1"
+        },
+        {
+            "geo": "LV",
+            "last_date": "2025-01-01",
+            "first_date": "1995-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_ppp_ind_1?geo=LV&ppp_cat18=A01&indic_ppp=PLI_EU27_2020&lang=en",
+            "geo_name": "Latvia",
+            "id": "price_level.LV",
+            "notes": "Prices of the goods and services households consume (actual individual consumption). EU27 = 100.",
+            "latest": {
+                "level": {
+                    "change": 0.5,
+                    "date": "2025-01-01",
+                    "value": 80.1,
+                    "context": {
+                        "extreme": "highest since the series began in 1995",
+                        "avg10": 74.6
+                    }
+                }
+            },
+            "new_data_since": "2026-12-17",
+            "concept": "price_level",
+            "stale": false,
+            "group": "",
+            "freq": "A",
+            "last_period": "2025",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% of EU average"
+                }
+            ],
+            "source": "eurostat",
+            "section": "growth",
+            "default_view": "level",
+            "unit": "% of EU average",
+            "title": "Price level relative to the EU",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-12-17",
+            "source_ref": "prc_ppp_ind_1"
+        },
+        {
+            "geo": "EE",
+            "last_date": "2025-01-01",
+            "first_date": "1995-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_ppp_ind_1?geo=EE&ppp_cat18=A01&indic_ppp=PLI_EU27_2020&lang=en",
+            "geo_name": "Estonia",
+            "id": "price_level.EE",
+            "notes": "Prices of the goods and services households consume (actual individual consumption). EU27 = 100.",
+            "latest": {
+                "level": {
+                    "change": -0.3,
+                    "date": "2025-01-01",
+                    "value": 95.4,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 86.5
+                    }
+                }
+            },
+            "new_data_since": "2026-12-17",
+            "concept": "price_level",
+            "stale": false,
+            "group": "",
+            "freq": "A",
+            "last_period": "2025",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% of EU average"
+                }
+            ],
+            "source": "eurostat",
+            "section": "growth",
+            "default_view": "level",
+            "unit": "% of EU average",
+            "title": "Price level relative to the EU",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-12-17",
+            "source_ref": "prc_ppp_ind_1"
+        },
+        {
+            "geo": "LT",
             "last_date": "2026-07-01",
             "first_date": "1995-01-01",
             "source_url": "",
@@ -1540,27 +2257,41 @@
                 "level": {
                     "change": -134.17,
                     "date": "2026-07-01",
-                    "value": 16052.92
+                    "value": 16052.92,
+                    "context": null
                 },
                 "pop": {
                     "change": -2.269322,
                     "date": "2026-07-01",
-                    "value": -0.8288803
+                    "value": -0.8288803,
+                    "context": {
+                        "extreme": "lowest since 2022 Q4",
+                        "avg10": 0.8
+                    }
                 },
                 "yoy": {
                     "change": -1.523936,
                     "date": "2026-07-01",
-                    "value": 2.415159
+                    "value": 2.415159,
+                    "context": {
+                        "extreme": "lowest since 2024 Q3",
+                        "avg10": 3.4
+                    }
                 },
                 "pop_ann": {
                     "change": -9.161987,
                     "date": "2026-07-01",
-                    "value": -3.274526
+                    "value": -3.274526,
+                    "context": {
+                        "extreme": "lowest since 2022 Q4",
+                        "avg10": 3.4
+                    }
                 },
                 "index:2019": {
                     "change": -1.0021,
                     "date": "2026-07-01",
-                    "value": 119.8921
+                    "value": 119.8921,
+                    "context": null
                 }
             },
             "new_data_since": "2026-11-16",
@@ -1617,7 +2348,11 @@
                 "level": {
                     "change": -2.269322,
                     "date": "2026-07-01",
-                    "value": -0.8288803
+                    "value": -0.8288803,
+                    "context": {
+                        "extreme": "lowest since 2022 Q4",
+                        "avg10": 0.8
+                    }
                 }
             },
             "new_data_since": "2026-11-16",
@@ -1654,7 +2389,11 @@
                 "level": {
                     "change": -1.363056,
                     "date": "2026-07-01",
-                    "value": -0.357914
+                    "value": -0.357914,
+                    "context": {
+                        "extreme": "lowest since 2024 Q2",
+                        "avg10": 0.3
+                    }
                 }
             },
             "new_data_since": "2026-12-01",
@@ -1691,7 +2430,11 @@
                 "level": {
                     "change": -0.09409082,
                     "date": "2026-07-01",
-                    "value": -0.07701946
+                    "value": -0.07701946,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0
+                    }
                 }
             },
             "new_data_since": "2026-12-01",
@@ -1728,7 +2471,11 @@
                 "level": {
                     "change": -3.00805,
                     "date": "2026-07-01",
-                    "value": -1.107151
+                    "value": -1.107151,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.3
+                    }
                 }
             },
             "new_data_since": "2026-12-01",
@@ -1765,7 +2512,11 @@
                 "level": {
                     "change": -5.133634,
                     "date": "2026-07-01",
-                    "value": -2.401142
+                    "value": -2.401142,
+                    "context": {
+                        "extreme": "lowest since 2023 Q3",
+                        "avg10": 1.2
+                    }
                 }
             },
             "new_data_since": "2026-12-01",
@@ -1802,7 +2553,11 @@
                 "level": {
                     "change": -7.118593,
                     "date": "2026-07-01",
-                    "value": -3.095426
+                    "value": -3.095426,
+                    "context": {
+                        "extreme": "lowest since 2023 Q1",
+                        "avg10": 1
+                    }
                 }
             },
             "new_data_since": "2026-12-01",
@@ -1839,7 +2594,11 @@
                 "level": {
                     "change": 1.984959,
                     "date": "2026-07-01",
-                    "value": 0.6942841
+                    "value": 0.6942841,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.2
+                    }
                 }
             },
             "new_data_since": "2026-12-01",
@@ -1876,7 +2635,11 @@
                 "level": {
                     "change": 0.2109151,
                     "date": "2026-07-01",
-                    "value": 0.01892009
+                    "value": 0.01892009,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0
+                    }
                 }
             },
             "new_data_since": "2026-12-01",
@@ -1903,6 +2666,943 @@
         },
         {
             "geo": "LT",
+            "last_date": "2026-04-01",
+            "first_date": "2006-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hpi_q?geo=LT&unit=I25_Q&lang=en&purchase=TOTAL",
+            "geo_name": "Lithuania",
+            "id": "house_prices.LT",
+            "notes": "House price index: new and existing houses and apartments bought by households. Not adjusted for inflation or for the season.",
+            "latest": {
+                "pop": {
+                    "change": 1.671447,
+                    "date": "2026-04-01",
+                    "value": 5.000931,
+                    "context": {
+                        "extreme": "highest since 2022 Q2",
+                        "avg10": 2.6
+                    }
+                },
+                "yoy": {
+                    "change": 2.43853,
+                    "date": "2026-04-01",
+                    "value": 14.33932,
+                    "context": {
+                        "extreme": "highest since 2022 Q4",
+                        "avg10": 10.5
+                    }
+                },
+                "level": {
+                    "change": 5.37,
+                    "date": "2026-04-01",
+                    "value": 112.75,
+                    "context": null
+                },
+                "index:2019": {
+                    "change": 10.5309,
+                    "date": "2026-04-01",
+                    "value": 221.1109,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-10-01",
+            "concept": "house_prices",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q2",
+            "views": [
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                },
+                {
+                    "label": "% change, q/q",
+                    "id": "pop",
+                    "unit": "%"
+                },
+                {
+                    "label": "Index, 2019 = 100",
+                    "id": "index:2019",
+                    "unit": "index"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "index, 2025 = 100"
+                }
+            ],
+            "source": "eurostat",
+            "section": "housing",
+            "default_view": "yoy",
+            "unit": "index, 2025 = 100",
+            "title": "House prices",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-01",
+            "source_ref": "prc_hpi_q"
+        },
+        {
+            "geo": "EA21",
+            "last_date": "2026-04-01",
+            "first_date": "2005-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hpi_q?geo=EA21&unit=I25_Q&lang=en&purchase=TOTAL",
+            "geo_name": "Euro area",
+            "id": "house_prices.EA21",
+            "notes": "House price index: new and existing houses and apartments bought by households. Not adjusted for inflation or for the season.",
+            "latest": {
+                "pop": {
+                    "change": 0.2074143,
+                    "date": "2026-04-01",
+                    "value": 1.074324,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 1.1
+                    }
+                },
+                "yoy": {
+                    "change": -0.596931,
+                    "date": "2026-04-01",
+                    "value": 3.9787,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 4.5
+                    }
+                },
+                "level": {
+                    "change": 1.1,
+                    "date": "2026-04-01",
+                    "value": 103.49,
+                    "context": null
+                },
+                "index:2019": {
+                    "change": 1.4285,
+                    "date": "2026-04-01",
+                    "value": 134.3939,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-10-01",
+            "concept": "house_prices",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q2",
+            "views": [
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                },
+                {
+                    "label": "% change, q/q",
+                    "id": "pop",
+                    "unit": "%"
+                },
+                {
+                    "label": "Index, 2019 = 100",
+                    "id": "index:2019",
+                    "unit": "index"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "index, 2025 = 100"
+                }
+            ],
+            "source": "eurostat",
+            "section": "housing",
+            "default_view": "yoy",
+            "unit": "index, 2025 = 100",
+            "title": "House prices",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-01",
+            "source_ref": "prc_hpi_q"
+        },
+        {
+            "geo": "LV",
+            "last_date": "2026-04-01",
+            "first_date": "2006-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hpi_q?geo=LV&unit=I25_Q&lang=en&purchase=TOTAL",
+            "geo_name": "Latvia",
+            "id": "house_prices.LV",
+            "notes": "House price index: new and existing houses and apartments bought by households. Not adjusted for inflation or for the season.",
+            "latest": {
+                "pop": {
+                    "change": 3.244427,
+                    "date": "2026-04-01",
+                    "value": 3.935207,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 1.9
+                    }
+                },
+                "yoy": {
+                    "change": 1.05182,
+                    "date": "2026-04-01",
+                    "value": 11.36294,
+                    "context": {
+                        "extreme": "highest since 2022 Q3",
+                        "avg10": 8.1
+                    }
+                },
+                "level": {
+                    "change": 4.13,
+                    "date": "2026-04-01",
+                    "value": 109.08,
+                    "context": null
+                },
+                "index:2019": {
+                    "change": 6.2754,
+                    "date": "2026-04-01",
+                    "value": 165.7436,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-10-01",
+            "concept": "house_prices",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q2",
+            "views": [
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                },
+                {
+                    "label": "% change, q/q",
+                    "id": "pop",
+                    "unit": "%"
+                },
+                {
+                    "label": "Index, 2019 = 100",
+                    "id": "index:2019",
+                    "unit": "index"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "index, 2025 = 100"
+                }
+            ],
+            "source": "eurostat",
+            "section": "housing",
+            "default_view": "yoy",
+            "unit": "index, 2025 = 100",
+            "title": "House prices",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-01",
+            "source_ref": "prc_hpi_q"
+        },
+        {
+            "geo": "EE",
+            "last_date": "2026-04-01",
+            "first_date": "2005-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hpi_q?geo=EE&unit=I25_Q&lang=en&purchase=TOTAL",
+            "geo_name": "Estonia",
+            "id": "house_prices.EE",
+            "notes": "House price index: new and existing houses and apartments bought by households. Not adjusted for inflation or for the season.",
+            "latest": {
+                "pop": {
+                    "change": 0.141589,
+                    "date": "2026-04-01",
+                    "value": 3.503185,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 2.1
+                    }
+                },
+                "yoy": {
+                    "change": -0.128725,
+                    "date": "2026-04-01",
+                    "value": 5.800533,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 8.6
+                    }
+                },
+                "level": {
+                    "change": 3.63,
+                    "date": "2026-04-01",
+                    "value": 107.25,
+                    "context": null
+                },
+                "index:2019": {
+                    "change": 6.3959,
+                    "date": "2026-04-01",
+                    "value": 188.9701,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-10-01",
+            "concept": "house_prices",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q2",
+            "views": [
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                },
+                {
+                    "label": "% change, q/q",
+                    "id": "pop",
+                    "unit": "%"
+                },
+                {
+                    "label": "Index, 2019 = 100",
+                    "id": "index:2019",
+                    "unit": "index"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "index, 2025 = 100"
+                }
+            ],
+            "source": "eurostat",
+            "section": "housing",
+            "default_view": "yoy",
+            "unit": "index, 2025 = 100",
+            "title": "House prices",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-01",
+            "source_ref": "prc_hpi_q"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-10-01",
+            "first_date": "2004-10-01",
+            "source_url": "https://data.ecb.europa.eu/data/datasets/MIR/MIR.M.LT.B.A2C.A.R.A.2250.EUR.N",
+            "geo_name": "Lithuania",
+            "id": "mortgage_rate.LT",
+            "notes": "Average agreed rate on new loans to households for house purchase, all fixation periods.",
+            "latest": {
+                "level": {
+                    "change": 0.04,
+                    "date": "2026-10-01",
+                    "value": 4.37,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 3.2
+                    }
+                }
+            },
+            "new_data_since": "",
+            "concept": "mortgage_rate",
+            "stale": false,
+            "group": "",
+            "freq": "M",
+            "last_period": "Oct 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% per year"
+                }
+            ],
+            "source": "ecb",
+            "section": "housing",
+            "default_view": "level",
+            "unit": "% per year",
+            "title": "Interest rate on new housing loans",
+            "source_name": "ECB",
+            "dataset_updated": null,
+            "source_ref": "MIR"
+        },
+        {
+            "geo": "EA21",
+            "last_date": "2026-10-01",
+            "first_date": "2000-01-01",
+            "source_url": "https://data.ecb.europa.eu/data/datasets/MIR/MIR.M.U2.B.A2C.A.R.A.2250.EUR.N",
+            "geo_name": "Euro area",
+            "id": "mortgage_rate.EA21",
+            "notes": "Average agreed rate on new loans to households for house purchase, all fixation periods.",
+            "latest": {
+                "level": {
+                    "change": 0.07,
+                    "date": "2026-10-01",
+                    "value": 3.69,
+                    "context": {
+                        "extreme": "highest since Aug 2024",
+                        "avg10": 2.4
+                    }
+                }
+            },
+            "new_data_since": "",
+            "concept": "mortgage_rate",
+            "stale": false,
+            "group": "",
+            "freq": "M",
+            "last_period": "Oct 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% per year"
+                }
+            ],
+            "source": "ecb",
+            "section": "housing",
+            "default_view": "level",
+            "unit": "% per year",
+            "title": "Interest rate on new housing loans",
+            "source_name": "ECB",
+            "dataset_updated": null,
+            "source_ref": "MIR"
+        },
+        {
+            "geo": "LV",
+            "last_date": "2026-10-01",
+            "first_date": "2004-08-01",
+            "source_url": "https://data.ecb.europa.eu/data/datasets/MIR/MIR.M.LV.B.A2C.A.R.A.2250.EUR.N",
+            "geo_name": "Latvia",
+            "id": "mortgage_rate.LV",
+            "notes": "Average agreed rate on new loans to households for house purchase, all fixation periods.",
+            "latest": {
+                "level": {
+                    "change": 0.04,
+                    "date": "2026-10-01",
+                    "value": 4.6,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 3.5
+                    }
+                }
+            },
+            "new_data_since": "",
+            "concept": "mortgage_rate",
+            "stale": false,
+            "group": "",
+            "freq": "M",
+            "last_period": "Oct 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% per year"
+                }
+            ],
+            "source": "ecb",
+            "section": "housing",
+            "default_view": "level",
+            "unit": "% per year",
+            "title": "Interest rate on new housing loans",
+            "source_name": "ECB",
+            "dataset_updated": null,
+            "source_ref": "MIR"
+        },
+        {
+            "geo": "EE",
+            "last_date": "2026-10-01",
+            "first_date": "2000-01-01",
+            "source_url": "https://data.ecb.europa.eu/data/datasets/MIR/MIR.M.EE.B.A2C.A.R.A.2250.EUR.N",
+            "geo_name": "Estonia",
+            "id": "mortgage_rate.EE",
+            "notes": "Average agreed rate on new loans to households for house purchase, all fixation periods.",
+            "latest": {
+                "level": {
+                    "change": 0.06,
+                    "date": "2026-10-01",
+                    "value": 4.51,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 3.4
+                    }
+                }
+            },
+            "new_data_since": "",
+            "concept": "mortgage_rate",
+            "stale": false,
+            "group": "",
+            "freq": "M",
+            "last_period": "Oct 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% per year"
+                }
+            ],
+            "source": "ecb",
+            "section": "housing",
+            "default_view": "level",
+            "unit": "% per year",
+            "title": "Interest rate on new housing loans",
+            "source_name": "ECB",
+            "dataset_updated": null,
+            "source_ref": "MIR"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-10-01",
+            "first_date": "2005-06-01",
+            "source_url": "https://data.ecb.europa.eu/data/datasets/BSI/BSI.M.LT.N.A.A22.A.I.U2.2250.Z01.A",
+            "geo_name": "Lithuania",
+            "id": "housing_loans.LT",
+            "notes": "Annual growth of bank loans to households for house purchase, adjusted for reclassifications and loan sales.",
+            "latest": {
+                "level": {
+                    "change": -0.11293,
+                    "date": "2026-10-01",
+                    "value": 14.3221,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 9.8
+                    }
+                }
+            },
+            "new_data_since": "",
+            "concept": "housing_loans",
+            "stale": false,
+            "group": "",
+            "freq": "M",
+            "last_period": "Oct 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% change, y/y"
+                }
+            ],
+            "source": "ecb",
+            "section": "housing",
+            "default_view": "level",
+            "unit": "% change, y/y",
+            "title": "Housing loans",
+            "source_name": "ECB",
+            "dataset_updated": null,
+            "source_ref": "BSI"
+        },
+        {
+            "geo": "LV",
+            "last_date": "2026-10-01",
+            "first_date": "2011-09-01",
+            "source_url": "https://data.ecb.europa.eu/data/datasets/BSI/BSI.M.LV.N.A.A22.A.I.U2.2250.Z01.A",
+            "geo_name": "Latvia",
+            "id": "housing_loans.LV",
+            "notes": "Annual growth of bank loans to households for house purchase, adjusted for reclassifications and loan sales.",
+            "latest": {
+                "level": {
+                    "change": 0.320543,
+                    "date": "2026-10-01",
+                    "value": 9.584923,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 3.8
+                    }
+                }
+            },
+            "new_data_since": "",
+            "concept": "housing_loans",
+            "stale": false,
+            "group": "",
+            "freq": "M",
+            "last_period": "Oct 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% change, y/y"
+                }
+            ],
+            "source": "ecb",
+            "section": "housing",
+            "default_view": "level",
+            "unit": "% change, y/y",
+            "title": "Housing loans",
+            "source_name": "ECB",
+            "dataset_updated": null,
+            "source_ref": "BSI"
+        },
+        {
+            "geo": "EE",
+            "last_date": "2026-10-01",
+            "first_date": "2009-01-01",
+            "source_url": "https://data.ecb.europa.eu/data/datasets/BSI/BSI.M.EE.N.A.A22.A.I.U2.2250.Z01.A",
+            "geo_name": "Estonia",
+            "id": "housing_loans.EE",
+            "notes": "Annual growth of bank loans to households for house purchase, adjusted for reclassifications and loan sales.",
+            "latest": {
+                "level": {
+                    "change": 0.09827,
+                    "date": "2026-10-01",
+                    "value": 10.50618,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 8
+                    }
+                }
+            },
+            "new_data_since": "",
+            "concept": "housing_loans",
+            "stale": false,
+            "group": "",
+            "freq": "M",
+            "last_period": "Oct 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% change, y/y"
+                }
+            ],
+            "source": "ecb",
+            "section": "housing",
+            "default_view": "level",
+            "unit": "% change, y/y",
+            "title": "Housing loans",
+            "source_name": "ECB",
+            "dataset_updated": null,
+            "source_ref": "BSI"
+        },
+        {
+            "geo": "EA",
+            "last_date": "2026-11-01",
+            "first_date": "1990-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/irt_st_m?geo=EA&int_rt=IRT_M3&lang=en",
+            "geo_name": "Euro area",
+            "id": "euribor_3m.EA",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": 0.1528,
+                    "date": "2026-11-01",
+                    "value": 2.78748,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 1
+                    }
+                }
+            },
+            "new_data_since": "2026-12-17",
+            "concept": "euribor_3m",
+            "stale": false,
+            "group": "",
+            "freq": "M",
+            "last_period": "Nov 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% per year"
+                }
+            ],
+            "source": "eurostat",
+            "section": "housing",
+            "default_view": "level",
+            "unit": "% per year",
+            "title": "Euribor, 3 months",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-12-17",
+            "source_ref": "irt_st_m"
+        },
+        {
+            "geo": "EA",
+            "last_date": "2026-11-01",
+            "first_date": "1994-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/irt_st_m?geo=EA&int_rt=IRT_M12&lang=en",
+            "geo_name": "Euro area",
+            "id": "euribor_12m.EA",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": 0.07531,
+                    "date": "2026-11-01",
+                    "value": 3.3139,
+                    "context": {
+                        "extreme": "highest since Jul 2024",
+                        "avg10": 1.2
+                    }
+                }
+            },
+            "new_data_since": "2026-12-17",
+            "concept": "euribor_12m",
+            "stale": false,
+            "group": "",
+            "freq": "M",
+            "last_period": "Nov 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% per year"
+                }
+            ],
+            "source": "eurostat",
+            "section": "housing",
+            "default_view": "level",
+            "unit": "% per year",
+            "title": "Euribor, 12 months",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-12-17",
+            "source_ref": "irt_st_m"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-04-01",
+            "first_date": "2006-01-01",
+            "source_url": "",
+            "geo_name": "Lithuania",
+            "id": "house_prices_real.LT",
+            "notes": "House price index divided by consumer prices (HICP).",
+            "latest": {
+                "yoy": {
+                    "change": 0.647301,
+                    "date": "2026-04-01",
+                    "value": 8.771432,
+                    "context": {
+                        "extreme": "highest since 2024 Q2",
+                        "avg10": 5.5
+                    }
+                },
+                "index:2019": {
+                    "change": 4.0816,
+                    "date": "2026-04-01",
+                    "value": 147.6766,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-10-01",
+            "concept": "house_prices_real",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q2",
+            "views": [
+                {
+                    "label": "Index, 2019 = 100",
+                    "id": "index:2019",
+                    "unit": "index"
+                },
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                }
+            ],
+            "source": "derived",
+            "section": "housing",
+            "default_view": "index:2019",
+            "unit": "index, 2025 = 100",
+            "title": "Real house prices",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-01",
+            "source_ref": "ratio(house_prices.LT, hicp.LT)"
+        },
+        {
+            "geo": "EA21",
+            "last_date": "2026-04-01",
+            "first_date": "2005-01-01",
+            "source_url": "",
+            "geo_name": "Euro area",
+            "id": "house_prices_real.EA21",
+            "notes": "House price index divided by consumer prices (HICP).",
+            "latest": {
+                "yoy": {
+                    "change": -1.533899,
+                    "date": "2026-04-01",
+                    "value": 0.952153,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 1.8
+                    }
+                },
+                "index:2019": {
+                    "change": -1.0974,
+                    "date": "2026-04-01",
+                    "value": 106.0473,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-10-01",
+            "concept": "house_prices_real",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q2",
+            "views": [
+                {
+                    "label": "Index, 2019 = 100",
+                    "id": "index:2019",
+                    "unit": "index"
+                },
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                }
+            ],
+            "source": "derived",
+            "section": "housing",
+            "default_view": "index:2019",
+            "unit": "index, 2025 = 100",
+            "title": "Real house prices",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-01",
+            "source_ref": "ratio(house_prices.EA21, hicp.EA21)"
+        },
+        {
+            "geo": "LV",
+            "last_date": "2026-04-01",
+            "first_date": "2006-01-01",
+            "source_url": "",
+            "geo_name": "Latvia",
+            "id": "house_prices_real.LV",
+            "notes": "House price index divided by consumer prices (HICP).",
+            "latest": {
+                "yoy": {
+                    "change": 0.67613,
+                    "date": "2026-04-01",
+                    "value": 7.871097,
+                    "context": {
+                        "extreme": "highest since 2021 Q4",
+                        "avg10": 3.6
+                    }
+                },
+                "index:2019": {
+                    "change": 1.7249,
+                    "date": "2026-04-01",
+                    "value": 115.0601,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-10-01",
+            "concept": "house_prices_real",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q2",
+            "views": [
+                {
+                    "label": "Index, 2019 = 100",
+                    "id": "index:2019",
+                    "unit": "index"
+                },
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                }
+            ],
+            "source": "derived",
+            "section": "housing",
+            "default_view": "index:2019",
+            "unit": "index, 2025 = 100",
+            "title": "Real house prices",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-01",
+            "source_ref": "ratio(house_prices.LV, hicp.LV)"
+        },
+        {
+            "geo": "EE",
+            "last_date": "2026-04-01",
+            "first_date": "2005-01-01",
+            "source_url": "",
+            "geo_name": "Estonia",
+            "id": "house_prices_real.EE",
+            "notes": "House price index divided by consumer prices (HICP).",
+            "latest": {
+                "yoy": {
+                    "change": 0.463223,
+                    "date": "2026-04-01",
+                    "value": 2.801776,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 3.2
+                    }
+                },
+                "index:2019": {
+                    "change": 2.6789,
+                    "date": "2026-04-01",
+                    "value": 124.9616,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-10-01",
+            "concept": "house_prices_real",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q2",
+            "views": [
+                {
+                    "label": "Index, 2019 = 100",
+                    "id": "index:2019",
+                    "unit": "index"
+                },
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                }
+            ],
+            "source": "derived",
+            "section": "housing",
+            "default_view": "index:2019",
+            "unit": "index, 2025 = 100",
+            "title": "Real house prices",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-01",
+            "source_ref": "ratio(house_prices.EE, hicp.EE)"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-04-01",
+            "first_date": "2019-01-01",
+            "source_url": "",
+            "geo_name": "Lithuania",
+            "id": "house_prices_wages.LT",
+            "notes": "House price index divided by average gross monthly earnings, 2019 = 100. Below 100: wages have grown faster than house prices since 2019. Gross wages were redefined in January 2019 (employer contributions moved into gross pay), so the series starts then.",
+            "latest": {
+                "yoy": {
+                    "change": 1.432469,
+                    "date": "2026-04-01",
+                    "value": 3.805763,
+                    "context": {
+                        "extreme": "highest since 2022 Q3",
+                        "avg10": 1.1
+                    }
+                },
+                "index:2019": {
+                    "change": 2.2126,
+                    "date": "2026-04-01",
+                    "value": 109.475,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-10-01",
+            "concept": "house_prices_wages",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q2",
+            "views": [
+                {
+                    "label": "Index, 2019 = 100",
+                    "id": "index:2019",
+                    "unit": "index"
+                },
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                }
+            ],
+            "source": "derived",
+            "section": "housing",
+            "default_view": "index:2019",
+            "unit": "ratio",
+            "title": "House prices relative to wages",
+            "source_name": "Eurostat; Statistics Lithuania",
+            "dataset_updated": "2026-10-01",
+            "source_ref": "ratio(house_prices.LT, wages.LT)"
+        },
+        {
+            "geo": "LT",
             "last_date": "2026-11-01",
             "first_date": "1996-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=LT&coicop18=TOTAL&unit=I25&lang=en",
@@ -1913,17 +3613,26 @@
                 "pop": {
                     "change": 0.1972412,
                     "date": "2026-11-01",
-                    "value": 0.2818754
+                    "value": 0.2818754,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.4
+                    }
                 },
                 "yoy": {
                     "change": -0.112847,
                     "date": "2026-11-01",
-                    "value": 5.956517
+                    "value": 5.956517,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 5.1
+                    }
                 },
                 "level": {
                     "change": 0.3,
                     "date": "2026-11-01",
-                    "value": 106.73
+                    "value": 106.73,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-01",
@@ -1970,17 +3679,26 @@
                 "pop": {
                     "change": -1.108978,
                     "date": "2026-11-01",
-                    "value": -0.648855
+                    "value": -0.648855,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.2
+                    }
                 },
                 "yoy": {
                     "change": -0.376618,
                     "date": "2026-11-01",
-                    "value": 3.653559
+                    "value": 3.653559,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 2.9
+                    }
                 },
                 "level": {
                     "change": -0.68,
                     "date": "2026-11-01",
-                    "value": 104.12
+                    "value": 104.12,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-01",
@@ -2027,17 +3745,26 @@
                 "pop": {
                     "change": -0.1836545,
                     "date": "2026-11-01",
-                    "value": 0.115429
+                    "value": 0.115429,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.4
+                    }
                 },
                 "yoy": {
                     "change": 0.467935,
                     "date": "2026-11-01",
-                    "value": 3.531284
+                    "value": 3.531284,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 4.6
+                    }
                 },
                 "level": {
                     "change": 0.12,
                     "date": "2026-11-01",
-                    "value": 104.08
+                    "value": 104.08,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-01",
@@ -2084,17 +3811,26 @@
                 "pop": {
                     "change": -0.4232788,
                     "date": "2026-11-01",
-                    "value": 0.1432118
+                    "value": 0.1432118,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.4
+                    }
                 },
                 "yoy": {
                     "change": 0.65377,
                     "date": "2026-11-01",
-                    "value": 4.264414
+                    "value": 4.264414,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 5.4
+                    }
                 },
                 "level": {
                     "change": 0.15,
                     "date": "2026-11-01",
-                    "value": 104.89
+                    "value": 104.89,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-01",
@@ -2141,12 +3877,17 @@
                 "yoy": {
                     "change": -0.263619,
                     "date": "2026-11-01",
-                    "value": 3.49332
+                    "value": 3.49332,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 4.2
+                    }
                 },
                 "level": {
                     "change": -0.09,
                     "date": "2026-11-01",
-                    "value": 104.58
+                    "value": 104.58,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-01",
@@ -2188,15 +3929,124 @@
                 "yoy": {
                     "change": -0.185144,
                     "date": "2026-11-01",
-                    "value": 2.387585
+                    "value": 2.387585,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 2.2
+                    }
                 },
                 "level": {
                     "change": -0.74,
                     "date": "2026-11-01",
-                    "value": 102.92
+                    "value": 102.92,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-01",
+            "concept": "hicp_core",
+            "stale": false,
+            "group": "hicp_components",
+            "freq": "M",
+            "last_period": "Nov 2026",
+            "views": [
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "index, 2025 = 100"
+                }
+            ],
+            "source": "eurostat",
+            "section": "inflation",
+            "default_view": "yoy",
+            "unit": "index, 2025 = 100",
+            "title": "Core inflation (excl. energy, food, alcohol, tobacco)",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-12-17",
+            "source_ref": "prc_hicp_minr"
+        },
+        {
+            "geo": "LV",
+            "last_date": "2026-11-01",
+            "first_date": "1997-12-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=LV&coicop18=TOT_X_NRG_FOOD&unit=I25&lang=en",
+            "geo_name": "Latvia",
+            "id": "hicp_core.LV",
+            "notes": "",
+            "latest": {
+                "yoy": {
+                    "change": -0.027123,
+                    "date": "2026-11-01",
+                    "value": 3.228691,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 3.5
+                    }
+                },
+                "level": {
+                    "change": -0.43,
+                    "date": "2026-11-01",
+                    "value": 103.91,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-12-17",
+            "concept": "hicp_core",
+            "stale": false,
+            "group": "hicp_components",
+            "freq": "M",
+            "last_period": "Nov 2026",
+            "views": [
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "index, 2025 = 100"
+                }
+            ],
+            "source": "eurostat",
+            "section": "inflation",
+            "default_view": "yoy",
+            "unit": "index, 2025 = 100",
+            "title": "Core inflation (excl. energy, food, alcohol, tobacco)",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-12-17",
+            "source_ref": "prc_hicp_minr"
+        },
+        {
+            "geo": "EE",
+            "last_date": "2026-11-01",
+            "first_date": "2000-12-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=EE&coicop18=TOT_X_NRG_FOOD&unit=I25&lang=en",
+            "geo_name": "Estonia",
+            "id": "hicp_core.EE",
+            "notes": "",
+            "latest": {
+                "yoy": {
+                    "change": 1.161799,
+                    "date": "2026-11-01",
+                    "value": 2.606091,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 4.1
+                    }
+                },
+                "level": {
+                    "change": -0.49,
+                    "date": "2026-11-01",
+                    "value": 102.76,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-12-17",
             "concept": "hicp_core",
             "stale": false,
             "group": "hicp_components",
@@ -2235,12 +4085,17 @@
                 "yoy": {
                     "change": -0.562414,
                     "date": "2026-11-01",
-                    "value": 6.151716
+                    "value": 6.151716,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 6.3
+                    }
                 },
                 "level": {
                     "change": -0.59,
                     "date": "2026-11-01",
-                    "value": 107.33
+                    "value": 107.33,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-01",
@@ -2282,12 +4137,17 @@
                 "yoy": {
                     "change": -0.213137,
                     "date": "2026-11-01",
-                    "value": 3.094121
+                    "value": 3.094121,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 2.6
+                    }
                 },
                 "level": {
                     "change": -1.04,
                     "date": "2026-11-01",
-                    "value": 103.29
+                    "value": 103.29,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-01",
@@ -2329,15 +4189,72 @@
                 "yoy": {
                     "change": 0.0664037,
                     "date": "2026-11-01",
-                    "value": 0.9307852
+                    "value": 0.9307852,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 2.5
+                    }
                 },
                 "level": {
                     "change": 0.41,
                     "date": "2026-11-01",
-                    "value": 101.93
+                    "value": 101.93,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-01",
+            "concept": "hicp_goods",
+            "stale": false,
+            "group": "hicp_components",
+            "freq": "M",
+            "last_period": "Nov 2026",
+            "views": [
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "index, 2025 = 100"
+                }
+            ],
+            "source": "eurostat",
+            "section": "inflation",
+            "default_view": "yoy",
+            "unit": "index, 2025 = 100",
+            "title": "Non-energy industrial goods",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-12-17",
+            "source_ref": "prc_hicp_minr"
+        },
+        {
+            "geo": "EA21",
+            "last_date": "2026-11-01",
+            "first_date": "1999-12-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=EA21&coicop18=IGD_NNRG&unit=I25&lang=en",
+            "geo_name": "Euro area",
+            "id": "hicp_goods.EA21",
+            "notes": "",
+            "latest": {
+                "yoy": {
+                    "change": -0.078067,
+                    "date": "2026-11-01",
+                    "value": 1.107704,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 1.4
+                    }
+                },
+                "level": {
+                    "change": -0.17,
+                    "date": "2026-11-01",
+                    "value": 102.23,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-12-17",
             "concept": "hicp_goods",
             "stale": false,
             "group": "hicp_components",
@@ -2376,15 +4293,72 @@
                 "yoy": {
                     "change": 1.155609,
                     "date": "2026-11-01",
-                    "value": 1.891488
+                    "value": 1.891488,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 6.1
+                    }
                 },
                 "level": {
                     "change": 1.05,
                     "date": "2026-11-01",
-                    "value": 102.35
+                    "value": 102.35,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-01",
+            "concept": "hicp_food",
+            "stale": false,
+            "group": "hicp_components",
+            "freq": "M",
+            "last_period": "Nov 2026",
+            "views": [
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "index, 2025 = 100"
+                }
+            ],
+            "source": "eurostat",
+            "section": "inflation",
+            "default_view": "yoy",
+            "unit": "index, 2025 = 100",
+            "title": "Food, alcohol and tobacco",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-12-17",
+            "source_ref": "prc_hicp_minr"
+        },
+        {
+            "geo": "EA21",
+            "last_date": "2026-11-01",
+            "first_date": "1999-12-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=EA21&coicop18=FOOD&unit=I25&lang=en",
+            "geo_name": "Euro area",
+            "id": "hicp_food.EA21",
+            "notes": "",
+            "latest": {
+                "yoy": {
+                    "change": 0.058422,
+                    "date": "2026-11-01",
+                    "value": 1.600557,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 3.7
+                    }
+                },
+                "level": {
+                    "change": 0.14,
+                    "date": "2026-11-01",
+                    "value": 102.2,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-12-17",
             "concept": "hicp_food",
             "stale": false,
             "group": "hicp_components",
@@ -2423,15 +4397,72 @@
                 "yoy": {
                     "change": -3.17548,
                     "date": "2026-11-01",
-                    "value": 29.43949
+                    "value": 29.43949,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 8
+                    }
                 },
                 "level": {
                     "change": 0.48,
                     "date": "2026-11-01",
-                    "value": 129.09
+                    "value": 129.09,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-01",
+            "concept": "hicp_energy",
+            "stale": false,
+            "group": "hicp_components",
+            "freq": "M",
+            "last_period": "Nov 2026",
+            "views": [
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "index, 2025 = 100"
+                }
+            ],
+            "source": "eurostat",
+            "section": "inflation",
+            "default_view": "yoy",
+            "unit": "index, 2025 = 100",
+            "title": "Energy",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-12-17",
+            "source_ref": "prc_hicp_minr"
+        },
+        {
+            "geo": "EA21",
+            "last_date": "2026-11-01",
+            "first_date": "1999-12-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=EA21&coicop18=NRG&unit=I25&lang=en",
+            "geo_name": "Euro area",
+            "id": "hicp_energy.EA21",
+            "notes": "",
+            "latest": {
+                "yoy": {
+                    "change": -3.02615,
+                    "date": "2026-11-01",
+                    "value": 17.93636,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 6
+                    }
+                },
+                "level": {
+                    "change": -1.89,
+                    "date": "2026-11-01",
+                    "value": 117.5,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-12-17",
             "concept": "hicp_energy",
             "stale": false,
             "group": "hicp_components",
@@ -2470,12 +4501,17 @@
                 "yoy": {
                     "change": 1.661077,
                     "date": "2026-07-01",
-                    "value": 7.062143
+                    "value": 7.062143,
+                    "context": {
+                        "extreme": "highest since 2023 Q4",
+                        "avg10": 5.5
+                    }
                 },
                 "level": {
                     "change": 3.998,
                     "date": "2026-07-01",
-                    "value": 153.677
+                    "value": 153.677,
+                    "context": null
                 }
             },
             "new_data_since": "2026-11-16",
@@ -2517,12 +4553,17 @@
                 "yoy": {
                     "change": 0.487813,
                     "date": "2026-07-01",
-                    "value": 3.019385
+                    "value": 3.019385,
+                    "context": {
+                        "extreme": "highest since 2024 Q2",
+                        "avg10": 2.7
+                    }
                 },
                 "level": {
                     "change": 1.171,
                     "date": "2026-07-01",
-                    "value": 124.092
+                    "value": 124.092,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-07",
@@ -2554,6 +4595,638 @@
         },
         {
             "geo": "LT",
+            "last_date": "2026-01-01",
+            "first_date": "1996-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_iw?geo=LT&coicop18=SERV&lang=en",
+            "geo_name": "Lithuania",
+            "id": "hicp_weight_services.LT",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": 17.73,
+                    "date": "2026-01-01",
+                    "value": 301.9,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-10-16",
+            "concept": "hicp_weight_services",
+            "stale": false,
+            "group": "hicp_weights",
+            "freq": "A",
+            "last_period": "2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "per 1000"
+                }
+            ],
+            "source": "eurostat",
+            "section": "inflation",
+            "default_view": "level",
+            "unit": "per 1000",
+            "title": "Services, weight in the HICP",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-16",
+            "source_ref": "prc_hicp_iw"
+        },
+        {
+            "geo": "EA21",
+            "last_date": "2026-01-01",
+            "first_date": "2001-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_iw?geo=EA21&coicop18=SERV&lang=en",
+            "geo_name": "Euro area",
+            "id": "hicp_weight_services.EA21",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": 10.85,
+                    "date": "2026-01-01",
+                    "value": 468.23,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-10-16",
+            "concept": "hicp_weight_services",
+            "stale": false,
+            "group": "hicp_weights",
+            "freq": "A",
+            "last_period": "2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "per 1000"
+                }
+            ],
+            "source": "eurostat",
+            "section": "inflation",
+            "default_view": "level",
+            "unit": "per 1000",
+            "title": "Services, weight in the HICP",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-16",
+            "source_ref": "prc_hicp_iw"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-01-01",
+            "first_date": "1996-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_iw?geo=LT&coicop18=IGD_NNRG&lang=en",
+            "geo_name": "Lithuania",
+            "id": "hicp_weight_goods.LT",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": -12.23,
+                    "date": "2026-01-01",
+                    "value": 305.76,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-10-16",
+            "concept": "hicp_weight_goods",
+            "stale": false,
+            "group": "hicp_weights",
+            "freq": "A",
+            "last_period": "2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "per 1000"
+                }
+            ],
+            "source": "eurostat",
+            "section": "inflation",
+            "default_view": "level",
+            "unit": "per 1000",
+            "title": "Non-energy industrial goods, weight in the HICP",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-16",
+            "source_ref": "prc_hicp_iw"
+        },
+        {
+            "geo": "EA21",
+            "last_date": "2026-01-01",
+            "first_date": "2001-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_iw?geo=EA21&coicop18=IGD_NNRG&lang=en",
+            "geo_name": "Euro area",
+            "id": "hicp_weight_goods.EA21",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": -2.45,
+                    "date": "2026-01-01",
+                    "value": 252.16,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-10-16",
+            "concept": "hicp_weight_goods",
+            "stale": false,
+            "group": "hicp_weights",
+            "freq": "A",
+            "last_period": "2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "per 1000"
+                }
+            ],
+            "source": "eurostat",
+            "section": "inflation",
+            "default_view": "level",
+            "unit": "per 1000",
+            "title": "Non-energy industrial goods, weight in the HICP",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-16",
+            "source_ref": "prc_hicp_iw"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-01-01",
+            "first_date": "1996-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_iw?geo=LT&coicop18=FOOD&lang=en",
+            "geo_name": "Lithuania",
+            "id": "hicp_weight_food.LT",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": 0.14,
+                    "date": "2026-01-01",
+                    "value": 279.95,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-10-16",
+            "concept": "hicp_weight_food",
+            "stale": false,
+            "group": "hicp_weights",
+            "freq": "A",
+            "last_period": "2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "per 1000"
+                }
+            ],
+            "source": "eurostat",
+            "section": "inflation",
+            "default_view": "level",
+            "unit": "per 1000",
+            "title": "Food, alcohol and tobacco, weight in the HICP",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-16",
+            "source_ref": "prc_hicp_iw"
+        },
+        {
+            "geo": "EA21",
+            "last_date": "2026-01-01",
+            "first_date": "2000-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_iw?geo=EA21&coicop18=FOOD&lang=en",
+            "geo_name": "Euro area",
+            "id": "hicp_weight_food.EA21",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": -4.56,
+                    "date": "2026-01-01",
+                    "value": 189.35,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-10-16",
+            "concept": "hicp_weight_food",
+            "stale": false,
+            "group": "hicp_weights",
+            "freq": "A",
+            "last_period": "2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "per 1000"
+                }
+            ],
+            "source": "eurostat",
+            "section": "inflation",
+            "default_view": "level",
+            "unit": "per 1000",
+            "title": "Food, alcohol and tobacco, weight in the HICP",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-16",
+            "source_ref": "prc_hicp_iw"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-01-01",
+            "first_date": "1996-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_iw?geo=LT&coicop18=NRG&lang=en",
+            "geo_name": "Lithuania",
+            "id": "hicp_weight_energy.LT",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": -5.64,
+                    "date": "2026-01-01",
+                    "value": 112.39,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-10-16",
+            "concept": "hicp_weight_energy",
+            "stale": false,
+            "group": "hicp_weights",
+            "freq": "A",
+            "last_period": "2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "per 1000"
+                }
+            ],
+            "source": "eurostat",
+            "section": "inflation",
+            "default_view": "level",
+            "unit": "per 1000",
+            "title": "Energy, weight in the HICP",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-16",
+            "source_ref": "prc_hicp_iw"
+        },
+        {
+            "geo": "EA21",
+            "last_date": "2026-01-01",
+            "first_date": "2000-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_iw?geo=EA21&coicop18=NRG&lang=en",
+            "geo_name": "Euro area",
+            "id": "hicp_weight_energy.EA21",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": -3.84,
+                    "date": "2026-01-01",
+                    "value": 90.26,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-10-16",
+            "concept": "hicp_weight_energy",
+            "stale": false,
+            "group": "hicp_weights",
+            "freq": "A",
+            "last_period": "2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "per 1000"
+                }
+            ],
+            "source": "eurostat",
+            "section": "inflation",
+            "default_view": "level",
+            "unit": "per 1000",
+            "title": "Energy, weight in the HICP",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-16",
+            "source_ref": "prc_hicp_iw"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-11-01",
+            "first_date": "1997-01-01",
+            "source_url": "",
+            "geo_name": "Lithuania",
+            "id": "hicp_contrib_services.LT",
+            "notes": "Own calculation from Eurostat indices and item weights; the bars add up to HICP inflation, apart from rounding.",
+            "latest": {
+                "level": {
+                    "change": -0.176919,
+                    "date": "2026-11-01",
+                    "value": 1.836787,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 1.7
+                    }
+                }
+            },
+            "new_data_since": "2026-10-16",
+            "concept": "hicp_contrib_services",
+            "stale": false,
+            "group": "hicp_contrib",
+            "freq": "M",
+            "last_period": "Nov 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "pp of HICP inflation, y/y"
+                }
+            ],
+            "source": "derived",
+            "section": "inflation",
+            "default_view": "level",
+            "unit": "pp of HICP inflation, y/y",
+            "title": "Services, contribution",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-16",
+            "source_ref": "hicp_contrib(hicp_services.LT, hicp_weight_services.LT, hicp.LT)"
+        },
+        {
+            "geo": "EA21",
+            "last_date": "2026-11-01",
+            "first_date": "2001-12-01",
+            "source_url": "",
+            "geo_name": "Euro area",
+            "id": "hicp_contrib_services.EA21",
+            "notes": "Own calculation from Eurostat indices and item weights; the bars add up to HICP inflation, apart from rounding.",
+            "latest": {
+                "level": {
+                    "change": -0.110563,
+                    "date": "2026-11-01",
+                    "value": 1.438072,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 1.1
+                    }
+                }
+            },
+            "new_data_since": "2026-10-16",
+            "concept": "hicp_contrib_services",
+            "stale": false,
+            "group": "hicp_contrib",
+            "freq": "M",
+            "last_period": "Nov 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "pp of HICP inflation, y/y"
+                }
+            ],
+            "source": "derived",
+            "section": "inflation",
+            "default_view": "level",
+            "unit": "pp of HICP inflation, y/y",
+            "title": "Services, contribution",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-16",
+            "source_ref": "hicp_contrib(hicp_services.EA21, hicp_weight_services.EA21, hicp.EA21)"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-11-01",
+            "first_date": "1997-01-01",
+            "source_url": "",
+            "geo_name": "Lithuania",
+            "id": "hicp_contrib_goods.LT",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": 0.018483,
+                    "date": "2026-11-01",
+                    "value": 0.2826546,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.8
+                    }
+                }
+            },
+            "new_data_since": "2026-10-16",
+            "concept": "hicp_contrib_goods",
+            "stale": false,
+            "group": "hicp_contrib",
+            "freq": "M",
+            "last_period": "Nov 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "pp of HICP inflation, y/y"
+                }
+            ],
+            "source": "derived",
+            "section": "inflation",
+            "default_view": "level",
+            "unit": "pp of HICP inflation, y/y",
+            "title": "Non-energy industrial goods, contribution",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-16",
+            "source_ref": "hicp_contrib(hicp_goods.LT, hicp_weight_goods.LT, hicp.LT)"
+        },
+        {
+            "geo": "EA21",
+            "last_date": "2026-11-01",
+            "first_date": "2001-12-01",
+            "source_url": "",
+            "geo_name": "Euro area",
+            "id": "hicp_contrib_goods.EA21",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": -0.0193179,
+                    "date": "2026-11-01",
+                    "value": 0.2810015,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.4
+                    }
+                }
+            },
+            "new_data_since": "2026-10-16",
+            "concept": "hicp_contrib_goods",
+            "stale": false,
+            "group": "hicp_contrib",
+            "freq": "M",
+            "last_period": "Nov 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "pp of HICP inflation, y/y"
+                }
+            ],
+            "source": "derived",
+            "section": "inflation",
+            "default_view": "level",
+            "unit": "pp of HICP inflation, y/y",
+            "title": "Non-energy industrial goods, contribution",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-16",
+            "source_ref": "hicp_contrib(hicp_goods.EA21, hicp_weight_goods.EA21, hicp.EA21)"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-11-01",
+            "first_date": "1997-01-01",
+            "source_url": "",
+            "geo_name": "Lithuania",
+            "id": "hicp_contrib_food.LT",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": 0.3240264,
+                    "date": "2026-11-01",
+                    "value": 0.5286222,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 1.7
+                    }
+                }
+            },
+            "new_data_since": "2026-10-16",
+            "concept": "hicp_contrib_food",
+            "stale": false,
+            "group": "hicp_contrib",
+            "freq": "M",
+            "last_period": "Nov 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "pp of HICP inflation, y/y"
+                }
+            ],
+            "source": "derived",
+            "section": "inflation",
+            "default_view": "level",
+            "unit": "pp of HICP inflation, y/y",
+            "title": "Food, alcohol and tobacco, contribution",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-16",
+            "source_ref": "hicp_contrib(hicp_food.LT, hicp_weight_food.LT, hicp.LT)"
+        },
+        {
+            "geo": "EA21",
+            "last_date": "2026-11-01",
+            "first_date": "2000-12-01",
+            "source_url": "",
+            "geo_name": "Euro area",
+            "id": "hicp_contrib_food.EA21",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": 0.0117066,
+                    "date": "2026-11-01",
+                    "value": 0.3035822,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.8
+                    }
+                }
+            },
+            "new_data_since": "2026-10-16",
+            "concept": "hicp_contrib_food",
+            "stale": false,
+            "group": "hicp_contrib",
+            "freq": "M",
+            "last_period": "Nov 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "pp of HICP inflation, y/y"
+                }
+            ],
+            "source": "derived",
+            "section": "inflation",
+            "default_view": "level",
+            "unit": "pp of HICP inflation, y/y",
+            "title": "Food, alcohol and tobacco, contribution",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-16",
+            "source_ref": "hicp_contrib(hicp_food.EA21, hicp_weight_food.EA21, hicp.EA21)"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-11-01",
+            "first_date": "1997-01-01",
+            "source_url": "",
+            "geo_name": "Lithuania",
+            "id": "hicp_contrib_energy.LT",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": -0.272027,
+                    "date": "2026-11-01",
+                    "value": 3.311219,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.9
+                    }
+                }
+            },
+            "new_data_since": "2026-10-16",
+            "concept": "hicp_contrib_energy",
+            "stale": false,
+            "group": "hicp_contrib",
+            "freq": "M",
+            "last_period": "Nov 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "pp of HICP inflation, y/y"
+                }
+            ],
+            "source": "derived",
+            "section": "inflation",
+            "default_view": "level",
+            "unit": "pp of HICP inflation, y/y",
+            "title": "Energy, contribution",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-16",
+            "source_ref": "hicp_contrib(hicp_energy.LT, hicp_weight_energy.LT, hicp.LT)"
+        },
+        {
+            "geo": "EA21",
+            "last_date": "2026-11-01",
+            "first_date": "2000-12-01",
+            "source_url": "",
+            "geo_name": "Euro area",
+            "id": "hicp_contrib_energy.EA21",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": -0.252886,
+                    "date": "2026-11-01",
+                    "value": 1.635238,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.6
+                    }
+                }
+            },
+            "new_data_since": "2026-10-16",
+            "concept": "hicp_contrib_energy",
+            "stale": false,
+            "group": "hicp_contrib",
+            "freq": "M",
+            "last_period": "Nov 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "pp of HICP inflation, y/y"
+                }
+            ],
+            "source": "derived",
+            "section": "inflation",
+            "default_view": "level",
+            "unit": "pp of HICP inflation, y/y",
+            "title": "Energy, contribution",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-16",
+            "source_ref": "hicp_contrib(hicp_energy.EA21, hicp_weight_energy.EA21, hicp.EA21)"
+        },
+        {
+            "geo": "LT",
             "last_date": "2026-10-01",
             "first_date": "1998-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?geo=LT&s_adj=SA&unit=PC_ACT&lang=en&sex=T&age=TOTAL",
@@ -2564,12 +5237,20 @@
                 "yoy_diff": {
                     "change": -0.2,
                     "date": "2026-10-01",
-                    "value": -0.1
+                    "value": -0.1,
+                    "context": {
+                        "extreme": null,
+                        "avg10": -0.1
+                    }
                 },
                 "level": {
                     "change": -0.1,
                     "date": "2026-10-01",
-                    "value": 6.6
+                    "value": 6.6,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 6.9
+                    }
                 }
             },
             "new_data_since": "2026-12-02",
@@ -2611,12 +5292,20 @@
                 "yoy_diff": {
                     "change": 0.1,
                     "date": "2026-10-01",
-                    "value": 0.3
+                    "value": 0.3,
+                    "context": {
+                        "extreme": "highest since May 2021",
+                        "avg10": -0.4
+                    }
                 },
                 "level": {
                     "change": 0.1,
                     "date": "2026-10-01",
-                    "value": 6.6
+                    "value": 6.6,
+                    "context": {
+                        "extreme": "highest since Oct 2023",
+                        "avg10": 7.3
+                    }
                 }
             },
             "new_data_since": "2026-12-02",
@@ -2658,12 +5347,20 @@
                 "yoy_diff": {
                     "change": 0.3,
                     "date": "2026-10-01",
-                    "value": -0.1
+                    "value": -0.1,
+                    "context": {
+                        "extreme": null,
+                        "avg10": -0.3
+                    }
                 },
                 "level": {
                     "change": 0.1,
                     "date": "2026-10-01",
-                    "value": 6.8
+                    "value": 6.8,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 7.3
+                    }
                 }
             },
             "new_data_since": "2026-12-02",
@@ -2705,12 +5402,20 @@
                 "yoy_diff": {
                     "change": 0.4,
                     "date": "2026-10-01",
-                    "value": 1.4
+                    "value": 1.4,
+                    "context": {
+                        "extreme": "highest since Sep 2024",
+                        "avg10": 0
+                    }
                 },
                 "level": {
                     "change": 0.1,
                     "date": "2026-10-01",
-                    "value": 8.2
+                    "value": 8.2,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 6.3
+                    }
                 }
             },
             "new_data_since": "2026-12-02",
@@ -2752,12 +5457,20 @@
                 "ma:3": {
                     "change": 0.23333,
                     "date": "2026-10-01",
-                    "value": 16.03333
+                    "value": 16.03333,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 14
+                    }
                 },
                 "level": {
                     "change": -0.6,
                     "date": "2026-10-01",
-                    "value": 15.9
+                    "value": 15.9,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 14
+                    }
                 }
             },
             "new_data_since": "2026-12-02",
@@ -2799,12 +5512,20 @@
                 "ma:3": {
                     "change": 0.1,
                     "date": "2026-10-01",
-                    "value": 15.56667
+                    "value": 15.56667,
+                    "context": {
+                        "extreme": "highest since Oct 2021",
+                        "avg10": 16.4
+                    }
                 },
                 "level": {
                     "change": 0.1,
                     "date": "2026-10-01",
-                    "value": 15.7
+                    "value": 15.7,
+                    "context": {
+                        "extreme": "highest since Aug 2021",
+                        "avg10": 16.3
+                    }
                 }
             },
             "new_data_since": "2026-12-02",
@@ -2846,7 +5567,11 @@
                 "level": {
                     "change": 0.2,
                     "date": "2026-07-01",
-                    "value": 6.6
+                    "value": 6.6,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 6.9
+                    }
                 }
             },
             "new_data_since": "2026-12-10",
@@ -2883,12 +5608,17 @@
                 "yoy": {
                     "change": 10.86018,
                     "date": "2026-07-01",
-                    "value": -3.669725
+                    "value": -3.669725,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0
+                    }
                 },
                 "level": {
                     "change": 5,
                     "date": "2026-07-01",
-                    "value": 105
+                    "value": 105,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-10",
@@ -2930,12 +5660,20 @@
                 "yoy_diff": {
                     "change": -0.4,
                     "date": "2026-07-01",
-                    "value": 0.2
+                    "value": 0.2,
+                    "context": {
+                        "extreme": "lowest since 2024 Q3",
+                        "avg10": 0.6
+                    }
                 },
                 "level": {
                     "change": 0.1,
                     "date": "2026-07-01",
-                    "value": 80.4
+                    "value": 80.4,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 78.2
+                    }
                 }
             },
             "new_data_since": "2026-12-10",
@@ -2977,12 +5715,20 @@
                 "yoy_diff": {
                     "change": 0.1,
                     "date": "2026-07-01",
-                    "value": 0.3
+                    "value": 0.3,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.7
+                    }
                 },
                 "level": {
                     "change": 0,
                     "date": "2026-07-01",
-                    "value": 75.9
+                    "value": 75.9,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 73.2
+                    }
                 }
             },
             "new_data_since": "2026-12-10",
@@ -3024,12 +5770,20 @@
                 "yoy_diff": {
                     "change": 0.6,
                     "date": "2026-07-01",
-                    "value": 0.4
+                    "value": 0.4,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.5
+                    }
                 },
                 "level": {
                     "change": 0.3,
                     "date": "2026-07-01",
-                    "value": 78.7
+                    "value": 78.7,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 76.8
+                    }
                 }
             },
             "new_data_since": "2026-12-10",
@@ -3071,12 +5825,20 @@
                 "yoy_diff": {
                     "change": -1.5,
                     "date": "2026-07-01",
-                    "value": -1.1
+                    "value": -1.1,
+                    "context": {
+                        "extreme": "lowest since 2021 Q1",
+                        "avg10": 0.5
+                    }
                 },
                 "level": {
                     "change": -0.8,
                     "date": "2026-07-01",
-                    "value": 81.2
+                    "value": 81.2,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 80.6
+                    }
                 }
             },
             "new_data_since": "2026-12-10",
@@ -3118,12 +5880,20 @@
                 "yoy_diff": {
                     "change": 0.2,
                     "date": "2026-07-01",
-                    "value": 0.1
+                    "value": 0.1,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.5
+                    }
                 },
                 "level": {
                     "change": 0.2,
                     "date": "2026-07-01",
-                    "value": 86.2
+                    "value": 86.2,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 84.1
+                    }
                 }
             },
             "new_data_since": "2026-12-10",
@@ -3165,17 +5935,26 @@
                 "pop": {
                     "change": 0.1828664,
                     "date": "2026-07-01",
-                    "value": 0.3779031
+                    "value": 0.3779031,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.2
+                    }
                 },
                 "yoy": {
                     "change": -0.3145519,
                     "date": "2026-07-01",
-                    "value": 0.01003157
+                    "value": 0.01003157,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.9
+                    }
                 },
                 "level": {
                     "change": 5.63,
                     "date": "2026-07-01",
-                    "value": 1495.43
+                    "value": 1495.43,
+                    "context": null
                 }
             },
             "new_data_since": "2026-11-16",
@@ -3222,17 +6001,26 @@
                 "pop": {
                     "change": -0.0839244,
                     "date": "2026-07-01",
-                    "value": 0.0499018
+                    "value": 0.0499018,
+                    "context": {
+                        "extreme": "lowest since 2021 Q1",
+                        "avg10": 0.3
+                    }
                 },
                 "yoy": {
                     "change": -0.1407748,
                     "date": "2026-07-01",
-                    "value": 0.3810888
+                    "value": 0.3810888,
+                    "context": {
+                        "extreme": "lowest since 2021 Q1",
+                        "avg10": 1.1
+                    }
                 },
                 "level": {
                     "change": 88.1,
                     "date": "2026-07-01",
-                    "value": 176634.8
+                    "value": 176634.8,
+                    "context": null
                 }
             },
             "new_data_since": "2026-11-16",
@@ -3279,7 +6067,11 @@
                 "level": {
                     "change": 0.1,
                     "date": "2025-10-01",
-                    "value": 2.3
+                    "value": 2.3,
+                    "context": {
+                        "extreme": "highest since the series began in 2010",
+                        "avg10": 1.7
+                    }
                 }
             },
             "new_data_since": "2026-09-15",
@@ -3316,7 +6108,11 @@
                 "level": {
                     "change": 0,
                     "date": "2026-07-01",
-                    "value": 2.1
+                    "value": 2.1,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 2.4
+                    }
                 }
             },
             "new_data_since": "2026-11-19",
@@ -3353,7 +6149,11 @@
                 "level": {
                     "change": 0,
                     "date": "2025-10-01",
-                    "value": 2.2
+                    "value": 2.2,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 2.4
+                    }
                 }
             },
             "new_data_since": "2026-09-15",
@@ -3390,7 +6190,11 @@
                 "level": {
                     "change": 0.1,
                     "date": "2025-10-01",
-                    "value": 1.6
+                    "value": 1.6,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 1.8
+                    }
                 }
             },
             "new_data_since": "2026-09-15",
@@ -3427,12 +6231,17 @@
                 "yoy": {
                     "change": 3.56525,
                     "date": "2025-10-01",
-                    "value": 15.50357
+                    "value": 15.50357,
+                    "context": {
+                        "extreme": "highest since 2022 Q1",
+                        "avg10": 10.4
+                    }
                 },
                 "level": {
                     "change": 680,
                     "date": "2025-10-01",
-                    "value": 31894
+                    "value": 31894,
+                    "context": null
                 }
             },
             "new_data_since": "2026-09-15",
@@ -3474,17 +6283,23 @@
                 "ma:3": {
                     "change": -539.66,
                     "date": "2026-11-01",
-                    "value": 31814.67
+                    "value": 31814.67,
+                    "context": null
                 },
                 "yoy": {
                     "change": -1.200672,
                     "date": "2026-11-01",
-                    "value": -1.675902
+                    "value": -1.675902,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 12
+                    }
                 },
                 "level": {
                     "change": -7097,
                     "date": "2026-11-01",
-                    "value": 28924
+                    "value": 28924,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-21",
@@ -3526,17 +6341,22 @@
             "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S3R0050",
             "geo_name": "Lithuania",
             "id": "wages.LT",
-            "notes": "Statistics Lithuania, whole economy including sole proprietorships, both sexes, gross. Break in 2019 Q1: the tax reform moved employer social contributions to employees and raised gross wages by a factor of 1.289, so y/y growth during 2019 is not comparable.",
+            "notes": "Statistics Lithuania, whole economy including sole proprietorships, both sexes, gross. Break in 2019 Q1: the tax reform moved employer social contributions to employees and raised gross wages by a factor of 1.289, so y/y growth during 2019 compares two definitions and is not shown.",
             "latest": {
                 "yoy": {
                     "change": -0.572506,
                     "date": "2026-07-01",
-                    "value": 9.574864
+                    "value": 9.574864,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 10.4
+                    }
                 },
                 "level": {
                     "change": 31,
                     "date": "2026-07-01",
-                    "value": 2647
+                    "value": 2647,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-02",
@@ -3578,12 +6398,14 @@
                 "yoy": {
                     "change": 0.347873,
                     "date": "2026-10-01",
-                    "value": 7.248664
+                    "value": 7.248664,
+                    "context": null
                 },
                 "level": {
                     "change": 41.2,
                     "date": "2026-10-01",
-                    "value": 2649.9
+                    "value": 2649.9,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-15",
@@ -3625,12 +6447,17 @@
                 "yoy": {
                     "change": -0.746412,
                     "date": "2026-07-01",
-                    "value": 8.833718
+                    "value": 8.833718,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 9.9
+                    }
                 },
                 "level": {
                     "change": 3.2,
                     "date": "2026-07-01",
-                    "value": 188.5
+                    "value": 188.5,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-17",
@@ -3672,12 +6499,17 @@
                 "yoy": {
                     "change": 0.141426,
                     "date": "2026-07-01",
-                    "value": 3.396852
+                    "value": 3.396852,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 3.2
+                    }
                 },
                 "level": {
                     "change": 1.1,
                     "date": "2026-07-01",
-                    "value": 124.8
+                    "value": 124.8,
+                    "context": null
                 }
             },
             "new_data_since": "2026-11-19",
@@ -3719,7 +6551,8 @@
                 "level": {
                     "change": 0.0294152,
                     "date": "2025-10-01",
-                    "value": 0.3157822
+                    "value": 0.3157822,
+                    "context": null
                 }
             },
             "new_data_since": "2026-09-15",
@@ -3751,17 +6584,22 @@
             "source_url": "",
             "geo_name": "Lithuania",
             "id": "real_wages.LT",
-            "notes": "Gross earnings deflated by the HICP (quarterly average, 2025 = 100). Inherits the 2019 Q1 break in gross wages (tax reform, wages ×1.289).",
+            "notes": "Gross earnings deflated by the HICP (quarterly average, 2025 = 100). Inherits the 2019 Q1 break in gross wages (tax reform, wages ×1.289); y/y growth for 2019 is not shown.",
             "latest": {
                 "yoy": {
                     "change": -1.107635,
                     "date": "2026-07-01",
-                    "value": 3.675981
+                    "value": 3.675981,
+                    "context": {
+                        "extreme": "lowest since 2023 Q2",
+                        "avg10": 5.1
+                    }
                 },
                 "level": {
                     "change": 13.225,
                     "date": "2026-07-01",
-                    "value": 2502.915
+                    "value": 2502.915,
+                    "context": null
                 }
             },
             "new_data_since": "2026-12-02",
@@ -3790,7 +6628,734 @@
             "source_name": "Statistics Lithuania; Eurostat",
             "dataset_updated": "2026-12-08",
             "source_ref": "ratio(wages.LT, hicp.LT)"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-04-01",
+            "first_date": "2000-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10q_ggdebt?geo=LT&sector=S13&unit=PC_GDP&lang=en&na_item=GD",
+            "geo_name": "Lithuania",
+            "id": "gov_debt.LT",
+            "notes": "Consolidated gross debt of general government at the end of the quarter, as a share of GDP over the past four quarters.",
+            "latest": {
+                "yoy_diff": {
+                    "change": 3,
+                    "date": "2026-04-01",
+                    "value": 4.9,
+                    "context": {
+                        "extreme": "highest since 2021 Q1",
+                        "avg10": 0.1
+                    }
+                },
+                "level": {
+                    "change": 1.7,
+                    "date": "2026-04-01",
+                    "value": 43.8,
+                    "context": {
+                        "extreme": "highest since 2021 Q3",
+                        "avg10": 38.9
+                    }
+                }
+            },
+            "new_data_since": "2026-11-12",
+            "concept": "gov_debt",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q2",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% of GDP"
+                },
+                {
+                    "label": "Change on a year earlier",
+                    "id": "yoy_diff",
+                    "unit": "pp"
+                }
+            ],
+            "source": "eurostat",
+            "section": "public",
+            "default_view": "level",
+            "unit": "% of GDP",
+            "title": "Government debt",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-11-12",
+            "source_ref": "gov_10q_ggdebt"
+        },
+        {
+            "geo": "EA21",
+            "last_date": "2026-04-01",
+            "first_date": "2000-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10q_ggdebt?geo=EA21&sector=S13&unit=PC_GDP&lang=en&na_item=GD",
+            "geo_name": "Euro area",
+            "id": "gov_debt.EA21",
+            "notes": "Consolidated gross debt of general government at the end of the quarter, as a share of GDP over the past four quarters.",
+            "latest": {
+                "yoy_diff": {
+                    "change": -0.1,
+                    "date": "2026-04-01",
+                    "value": 1.5,
+                    "context": {
+                        "extreme": null,
+                        "avg10": -0.3
+                    }
+                },
+                "level": {
+                    "change": 0.4,
+                    "date": "2026-04-01",
+                    "value": 88.8,
+                    "context": {
+                        "extreme": "highest since 2022 Q4",
+                        "avg10": 89
+                    }
+                }
+            },
+            "new_data_since": "2026-11-12",
+            "concept": "gov_debt",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q2",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% of GDP"
+                },
+                {
+                    "label": "Change on a year earlier",
+                    "id": "yoy_diff",
+                    "unit": "pp"
+                }
+            ],
+            "source": "eurostat",
+            "section": "public",
+            "default_view": "level",
+            "unit": "% of GDP",
+            "title": "Government debt",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-11-12",
+            "source_ref": "gov_10q_ggdebt"
+        },
+        {
+            "geo": "LV",
+            "last_date": "2026-04-01",
+            "first_date": "2000-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10q_ggdebt?geo=LV&sector=S13&unit=PC_GDP&lang=en&na_item=GD",
+            "geo_name": "Latvia",
+            "id": "gov_debt.LV",
+            "notes": "Consolidated gross debt of general government at the end of the quarter, as a share of GDP over the past four quarters.",
+            "latest": {
+                "yoy_diff": {
+                    "change": -0.6,
+                    "date": "2026-04-01",
+                    "value": 0.9,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.7
+                    }
+                },
+                "level": {
+                    "change": 1.8,
+                    "date": "2026-04-01",
+                    "value": 48,
+                    "context": {
+                        "extreme": "highest since 2012 Q1",
+                        "avg10": 42.9
+                    }
+                }
+            },
+            "new_data_since": "2026-11-12",
+            "concept": "gov_debt",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q2",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% of GDP"
+                },
+                {
+                    "label": "Change on a year earlier",
+                    "id": "yoy_diff",
+                    "unit": "pp"
+                }
+            ],
+            "source": "eurostat",
+            "section": "public",
+            "default_view": "level",
+            "unit": "% of GDP",
+            "title": "Government debt",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-11-12",
+            "source_ref": "gov_10q_ggdebt"
+        },
+        {
+            "geo": "EE",
+            "last_date": "2026-04-01",
+            "first_date": "2000-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10q_ggdebt?geo=EE&sector=S13&unit=PC_GDP&lang=en&na_item=GD",
+            "geo_name": "Estonia",
+            "id": "gov_debt.EE",
+            "notes": "Consolidated gross debt of general government at the end of the quarter, as a share of GDP over the past four quarters.",
+            "latest": {
+                "yoy_diff": {
+                    "change": 1.9,
+                    "date": "2026-04-01",
+                    "value": 3,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 1.4
+                    }
+                },
+                "level": {
+                    "change": 1.1,
+                    "date": "2026-04-01",
+                    "value": 26.1,
+                    "context": {
+                        "extreme": "highest since the series began in 2000",
+                        "avg10": 16.6
+                    }
+                }
+            },
+            "new_data_since": "2026-11-12",
+            "concept": "gov_debt",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q2",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% of GDP"
+                },
+                {
+                    "label": "Change on a year earlier",
+                    "id": "yoy_diff",
+                    "unit": "pp"
+                }
+            ],
+            "source": "eurostat",
+            "section": "public",
+            "default_view": "level",
+            "unit": "% of GDP",
+            "title": "Government debt",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-11-12",
+            "source_ref": "gov_10q_ggdebt"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-04-01",
+            "first_date": "1999-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10q_ggnfa?geo=LT&s_adj=SCA&sector=S13&unit=PC_GDP&lang=en&na_item=B9",
+            "geo_name": "Lithuania",
+            "id": "gov_balance.LT",
+            "notes": "Net lending (+) or borrowing (−) of general government, seasonally and calendar adjusted. Single quarters are volatile; the four-quarter average is the default view and can differ slightly from the official annual figure.",
+            "latest": {
+                "ma:4": {
+                    "change": -0.125,
+                    "date": "2026-04-01",
+                    "value": -1.775,
+                    "context": {
+                        "extreme": null,
+                        "avg10": -1
+                    }
+                },
+                "level": {
+                    "change": -2.4,
+                    "date": "2026-04-01",
+                    "value": -3.2,
+                    "context": {
+                        "extreme": "lowest since 2022 Q4",
+                        "avg10": -1.1
+                    }
+                }
+            },
+            "new_data_since": "2026-10-21",
+            "concept": "gov_balance",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q2",
+            "views": [
+                {
+                    "label": "4-quarter moving average",
+                    "id": "ma:4",
+                    "unit": "% of GDP"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% of GDP"
+                }
+            ],
+            "source": "eurostat",
+            "section": "public",
+            "default_view": "ma:4",
+            "unit": "% of GDP",
+            "title": "Government balance",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-21",
+            "source_ref": "gov_10q_ggnfa"
+        },
+        {
+            "geo": "EA21",
+            "last_date": "2026-04-01",
+            "first_date": "2002-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10q_ggnfa?geo=EA21&s_adj=SCA&sector=S13&unit=PC_GDP&lang=en&na_item=B9",
+            "geo_name": "Euro area",
+            "id": "gov_balance.EA21",
+            "notes": "Net lending (+) or borrowing (−) of general government, seasonally and calendar adjusted. Single quarters are volatile; the four-quarter average is the default view and can differ slightly from the official annual figure.",
+            "latest": {
+                "ma:4": {
+                    "change": -0.125,
+                    "date": "2026-04-01",
+                    "value": -3.225,
+                    "context": {
+                        "extreme": null,
+                        "avg10": -2.9
+                    }
+                },
+                "level": {
+                    "change": -0.1,
+                    "date": "2026-04-01",
+                    "value": -3.3,
+                    "context": {
+                        "extreme": "lowest since 2023 Q4",
+                        "avg10": -2.9
+                    }
+                }
+            },
+            "new_data_since": "2026-10-21",
+            "concept": "gov_balance",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q2",
+            "views": [
+                {
+                    "label": "4-quarter moving average",
+                    "id": "ma:4",
+                    "unit": "% of GDP"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% of GDP"
+                }
+            ],
+            "source": "eurostat",
+            "section": "public",
+            "default_view": "ma:4",
+            "unit": "% of GDP",
+            "title": "Government balance",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-21",
+            "source_ref": "gov_10q_ggnfa"
+        },
+        {
+            "geo": "LV",
+            "last_date": "2026-04-01",
+            "first_date": "1999-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10q_ggnfa?geo=LV&s_adj=SCA&sector=S13&unit=PC_GDP&lang=en&na_item=B9",
+            "geo_name": "Latvia",
+            "id": "gov_balance.LV",
+            "notes": "Net lending (+) or borrowing (−) of general government, seasonally and calendar adjusted. Single quarters are volatile; the four-quarter average is the default view and can differ slightly from the official annual figure.",
+            "latest": {
+                "ma:4": {
+                    "change": -0.25,
+                    "date": "2026-04-01",
+                    "value": -2.4,
+                    "context": {
+                        "extreme": null,
+                        "avg10": -2.5
+                    }
+                },
+                "level": {
+                    "change": -1.3,
+                    "date": "2026-04-01",
+                    "value": -2.8,
+                    "context": {
+                        "extreme": null,
+                        "avg10": -2.6
+                    }
+                }
+            },
+            "new_data_since": "2026-10-21",
+            "concept": "gov_balance",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q2",
+            "views": [
+                {
+                    "label": "4-quarter moving average",
+                    "id": "ma:4",
+                    "unit": "% of GDP"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% of GDP"
+                }
+            ],
+            "source": "eurostat",
+            "section": "public",
+            "default_view": "ma:4",
+            "unit": "% of GDP",
+            "title": "Government balance",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-21",
+            "source_ref": "gov_10q_ggnfa"
+        },
+        {
+            "geo": "EE",
+            "last_date": "2026-04-01",
+            "first_date": "2002-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10q_ggnfa?geo=EE&s_adj=SCA&sector=S13&unit=PC_GDP&lang=en&na_item=B9",
+            "geo_name": "Estonia",
+            "id": "gov_balance.EE",
+            "notes": "Net lending (+) or borrowing (−) of general government, seasonally and calendar adjusted. Single quarters are volatile; the four-quarter average is the default view and can differ slightly from the official annual figure.",
+            "latest": {
+                "ma:4": {
+                    "change": -0.125,
+                    "date": "2026-04-01",
+                    "value": -2.1,
+                    "context": {
+                        "extreme": null,
+                        "avg10": -1.7
+                    }
+                },
+                "level": {
+                    "change": -1.6,
+                    "date": "2026-04-01",
+                    "value": -3.2,
+                    "context": {
+                        "extreme": "lowest since 2023 Q4",
+                        "avg10": -1.9
+                    }
+                }
+            },
+            "new_data_since": "2026-10-21",
+            "concept": "gov_balance",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q2",
+            "views": [
+                {
+                    "label": "4-quarter moving average",
+                    "id": "ma:4",
+                    "unit": "% of GDP"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% of GDP"
+                }
+            ],
+            "source": "eurostat",
+            "section": "public",
+            "default_view": "ma:4",
+            "unit": "% of GDP",
+            "title": "Government balance",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-10-21",
+            "source_ref": "gov_10q_ggnfa"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-11-01",
+            "first_date": "2001-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/irt_lt_mcby_m?geo=LT&int_rt=MCBY&lang=en",
+            "geo_name": "Lithuania",
+            "id": "gov_yield.LT",
+            "notes": "Long-term interest rates used for the EU convergence criterion, monthly averages. Estonia: from 2020.",
+            "latest": {
+                "level": {
+                    "change": -0.21,
+                    "date": "2026-11-01",
+                    "value": 4.36,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 1.4
+                    }
+                }
+            },
+            "new_data_since": "2026-12-11",
+            "concept": "gov_yield",
+            "stale": false,
+            "group": "",
+            "freq": "M",
+            "last_period": "Nov 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% per year"
+                }
+            ],
+            "source": "eurostat",
+            "section": "public",
+            "default_view": "level",
+            "unit": "% per year",
+            "title": "10-year government bond yield",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-12-11",
+            "source_ref": "irt_lt_mcby_m"
+        },
+        {
+            "geo": "LV",
+            "last_date": "2026-11-01",
+            "first_date": "2001-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/irt_lt_mcby_m?geo=LV&int_rt=MCBY&lang=en",
+            "geo_name": "Latvia",
+            "id": "gov_yield.LV",
+            "notes": "Long-term interest rates used for the EU convergence criterion, monthly averages. Estonia: from 2020.",
+            "latest": {
+                "level": {
+                    "change": -0.14,
+                    "date": "2026-11-01",
+                    "value": 4.14,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 1.8
+                    }
+                }
+            },
+            "new_data_since": "2026-12-11",
+            "concept": "gov_yield",
+            "stale": false,
+            "group": "",
+            "freq": "M",
+            "last_period": "Nov 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% per year"
+                }
+            ],
+            "source": "eurostat",
+            "section": "public",
+            "default_view": "level",
+            "unit": "% per year",
+            "title": "10-year government bond yield",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-12-11",
+            "source_ref": "irt_lt_mcby_m"
+        },
+        {
+            "geo": "EE",
+            "last_date": "2026-11-01",
+            "first_date": "2020-06-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/irt_lt_mcby_m?geo=EE&int_rt=MCBY&lang=en",
+            "geo_name": "Estonia",
+            "id": "gov_yield.EE",
+            "notes": "Long-term interest rates used for the EU convergence criterion, monthly averages. Estonia: from 2020.",
+            "latest": {
+                "level": {
+                    "change": -0.13,
+                    "date": "2026-11-01",
+                    "value": 4.14,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 2.5
+                    }
+                }
+            },
+            "new_data_since": "2026-12-11",
+            "concept": "gov_yield",
+            "stale": false,
+            "group": "",
+            "freq": "M",
+            "last_period": "Nov 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% per year"
+                }
+            ],
+            "source": "eurostat",
+            "section": "public",
+            "default_view": "level",
+            "unit": "% per year",
+            "title": "10-year government bond yield",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-12-11",
+            "source_ref": "irt_lt_mcby_m"
+        },
+        {
+            "geo": "DE",
+            "last_date": "2026-11-01",
+            "first_date": "1980-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/irt_lt_mcby_m?geo=DE&int_rt=MCBY&lang=en",
+            "geo_name": "Germany",
+            "id": "gov_yield.DE",
+            "notes": "Long-term interest rates used for the EU convergence criterion, monthly averages. Estonia: from 2020.",
+            "latest": {
+                "level": {
+                    "change": -0.123,
+                    "date": "2026-11-01",
+                    "value": 3.293,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 1.1
+                    }
+                }
+            },
+            "new_data_since": "2026-12-11",
+            "concept": "gov_yield",
+            "stale": false,
+            "group": "",
+            "freq": "M",
+            "last_period": "Nov 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% per year"
+                }
+            ],
+            "source": "eurostat",
+            "section": "public",
+            "default_view": "level",
+            "unit": "% per year",
+            "title": "10-year government bond yield",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-12-11",
+            "source_ref": "irt_lt_mcby_m"
+        },
+        {
+            "geo": "LT",
+            "last_date": "2026-11-01",
+            "first_date": "2001-01-01",
+            "source_url": "",
+            "geo_name": "Lithuania",
+            "id": "yield_spread.LT",
+            "notes": "Difference between the country's 10-year yield and Germany's.",
+            "latest": {
+                "level": {
+                    "change": -0.087,
+                    "date": "2026-11-01",
+                    "value": 1.067,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.3
+                    }
+                }
+            },
+            "new_data_since": "2026-12-11",
+            "concept": "yield_spread",
+            "stale": false,
+            "group": "",
+            "freq": "M",
+            "last_period": "Nov 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "pp"
+                }
+            ],
+            "source": "derived",
+            "section": "public",
+            "default_view": "level",
+            "unit": "pp",
+            "title": "Yield spread over Germany",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-12-11",
+            "source_ref": "diff(gov_yield.LT, gov_yield.DE)"
+        },
+        {
+            "geo": "LV",
+            "last_date": "2026-11-01",
+            "first_date": "2001-01-01",
+            "source_url": "",
+            "geo_name": "Latvia",
+            "id": "yield_spread.LV",
+            "notes": "Difference between the country's 10-year yield and Germany's.",
+            "latest": {
+                "level": {
+                    "change": -0.017,
+                    "date": "2026-11-01",
+                    "value": 0.847,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.7
+                    }
+                }
+            },
+            "new_data_since": "2026-12-11",
+            "concept": "yield_spread",
+            "stale": false,
+            "group": "",
+            "freq": "M",
+            "last_period": "Nov 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "pp"
+                }
+            ],
+            "source": "derived",
+            "section": "public",
+            "default_view": "level",
+            "unit": "pp",
+            "title": "Yield spread over Germany",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-12-11",
+            "source_ref": "diff(gov_yield.LV, gov_yield.DE)"
+        },
+        {
+            "geo": "EE",
+            "last_date": "2026-11-01",
+            "first_date": "2020-06-01",
+            "source_url": "",
+            "geo_name": "Estonia",
+            "id": "yield_spread.EE",
+            "notes": "Difference between the country's 10-year yield and Germany's.",
+            "latest": {
+                "level": {
+                    "change": -0.007,
+                    "date": "2026-11-01",
+                    "value": 0.847,
+                    "context": {
+                        "extreme": null,
+                        "avg10": 0.9
+                    }
+                }
+            },
+            "new_data_since": "2026-12-11",
+            "concept": "yield_spread",
+            "stale": false,
+            "group": "",
+            "freq": "M",
+            "last_period": "Nov 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "pp"
+                }
+            ],
+            "source": "derived",
+            "section": "public",
+            "default_view": "level",
+            "unit": "pp",
+            "title": "Yield spread over Germany",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-12-11",
+            "source_ref": "diff(gov_yield.EE, gov_yield.DE)"
         }
     ],
-    "generated": "2026-12-21T08:20:37.939"
+    "generated": "2026-12-22T08:52:04.941"
 }

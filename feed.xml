@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Lithuanian Economy Dashboard: new data</title>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/</link>
+  <atom:link href="https://stefangirstmair.github.io/lt-economy-dashboard/feed.xml" rel="self" type="application/rss+xml" />
+  <description>A short summary of each new figure for Lithuania: growth, labor market, prices, housing and public finances.</description>
+  <language>en</language>
+  <item>
+  <title>GDP per person, % of EU average: 87.5% in 2025</title>
+  <description>Down from 87.8% in 2024. 10-year average: 84.0%. Euro area: 103.2%.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/growth/</link>
+  <guid isPermaLink="false">gdp_pc_pps.LT/2025</guid>
+  <pubDate>Fri, 18 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Labor cost index, y/y: 8.8% in 2026 Q3</title>
+  <description>Down from 9.6% in 2026 Q2. 10-year average: 9.9%. Euro area: 3.4%.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/labor-market/</link>
+  <guid isPermaLink="false">lci.LT/2026 Q3</guid>
+  <pubDate>Thu, 17 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>10-year government bond yield: 4.4% in Nov 2026</title>
+  <description>Down from 4.6% in Oct 2026. 10-year average: 1.4%.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/public-finances/</link>
+  <guid isPermaLink="false">gov_yield.LT/Nov 2026</guid>
+  <pubDate>Fri, 11 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Industrial production, y/y: 10.6% in Oct 2026</title>
+  <description>Up from 8.6% in Sep 2026. Highest since Aug 2022. 10-year average: 4.9%. Euro area: −0.4%.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/growth/</link>
+  <guid isPermaLink="false">industrial_production.LT/Oct 2026</guid>
+  <pubDate>Thu, 03 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Unemployment rate: 6.6% in Oct 2026</title>
+  <description>Down from 6.7% in Sep 2026. 10-year average: 6.9%. Euro area: 6.6%.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/labor-market/</link>
+  <guid isPermaLink="false">unemp_rate.LT/Oct 2026</guid>
+  <pubDate>Wed, 02 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Average gross wages, y/y: 9.6% in 2026 Q3</title>
+  <description>Down from 10.1% in 2026 Q2. 10-year average: 10.4%.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/labor-market/</link>
+  <guid isPermaLink="false">wages.LT/2026 Q3</guid>
+  <pubDate>Wed, 02 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Retail trade volume, y/y: 4.6% in Oct 2026</title>
+  <description>Down from 5.8% in Sep 2026. 10-year average: 4.6%. Euro area: 0.3%.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/growth/</link>
+  <guid isPermaLink="false">retail_trade.LT/Oct 2026</guid>
+  <pubDate>Wed, 02 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>HICP inflation: 6.0% in Nov 2026</title>
+  <description>Down from 6.1% in Oct 2026. 10-year average: 5.1%. Euro area: 3.7%. Largest contributions: energy +3.3 pp, services +1.8 pp.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/inflation/</link>
+  <guid isPermaLink="false">hicp.LT/Nov 2026</guid>
+  <pubDate>Tue, 01 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Core inflation: 3.5% in Nov 2026</title>
+  <description>Down from 3.8% in Oct 2026. 10-year average: 4.2%. Euro area: 2.4%.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/inflation/</link>
+  <guid isPermaLink="false">hicp_core.LT/Nov 2026</guid>
+  <pubDate>Tue, 01 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Economic sentiment (average = 100): 103.8 in Nov 2026</title>
+  <description>Up from 102.6 in Oct 2026. 10-year average: 102.9. Euro area: 95.8.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/growth/</link>
+  <guid isPermaLink="false">esi.LT/Nov 2026</guid>
+  <pubDate>Fri, 27 Nov 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Real GDP growth, y/y: 2.4% in 2026 Q3</title>
+  <description>Down from 3.9% in 2026 Q2. Lowest since 2024 Q3. 10-year average: 3.4%. Euro area: 1.3%. On the previous quarter: −0.8%. Largest contributions, q/q: investment −1.1 pp, net exports +0.7 pp.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/growth/</link>
+  <guid isPermaLink="false">gdp_real.LT/2026 Q3</guid>
+  <pubDate>Mon, 16 Nov 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Employment, y/y: 0.0% in 2026 Q3</title>
+  <description>Down from 0.3% in 2026 Q2. 10-year average: 0.9%. Euro area: 0.4%.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/labor-market/</link>
+  <guid isPermaLink="false">employment.LT/2026 Q3</guid>
+  <pubDate>Mon, 16 Nov 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Government debt, % of GDP: 43.8% in 2026 Q2</title>
+  <description>Up from 42.1% in 2026 Q1. Highest since 2021 Q3. 10-year average: 38.9%. Euro area: 88.8%.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/public-finances/</link>
+  <guid isPermaLink="false">gov_debt.LT/2026 Q2</guid>
+  <pubDate>Thu, 12 Nov 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Current account, % of GDP, 4-quarter average: −0.8% in 2026 Q2</title>
+  <description>Down from −0.2% in 2026 Q1. 10-year average: 0.2%.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/growth/</link>
+  <guid isPermaLink="false">current_account.LT/2026 Q2</guid>
+  <pubDate>Thu, 29 Oct 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Government balance, % of GDP, 4-quarter average: −1.8% in 2026 Q2</title>
+  <description>Down from −1.6% in 2026 Q1. 10-year average: −1.0%. Euro area: −3.2%.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/public-finances/</link>
+  <guid isPermaLink="false">gov_balance.LT/2026 Q2</guid>
+  <pubDate>Wed, 21 Oct 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>House prices, y/y: 14.3% in 2026 Q2</title>
+  <description>Up from 11.9% in 2026 Q1. Highest since 2022 Q4. 10-year average: 10.5%. Euro area: 4.0%.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/housing/</link>
+  <guid isPermaLink="false">house_prices.LT/2026 Q2</guid>
+  <pubDate>Thu, 01 Oct 2026 10:30:00 +0000</pubDate>
+</item>
+</channel>
+</rss>

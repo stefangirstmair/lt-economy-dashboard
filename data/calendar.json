@@ -84,6 +84,16 @@
             "flash": false,
             "time": "13:00",
             "source": "Eurostat",
+            "period": "Q3 2026",
+            "section": "housing",
+            "title": "House prices, EU countries",
+            "date": "2027-01-11",
+            "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar"
+        },
+        {
+            "flash": false,
+            "time": "13:00",
+            "source": "Eurostat",
             "period": "Nov 2026",
             "section": "growth",
             "title": "Industrial production, EU countries",
@@ -108,6 +118,26 @@
             "section": "growth",
             "title": "GDP and components, EU countries",
             "date": "2027-01-19",
+            "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar"
+        },
+        {
+            "flash": false,
+            "time": "13:00",
+            "source": "Eurostat",
+            "period": "Q3 2026",
+            "section": "public",
+            "title": "Government debt, EU countries",
+            "date": "2027-01-22",
+            "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar"
+        },
+        {
+            "flash": false,
+            "time": "13:00",
+            "source": "Eurostat",
+            "period": "Q3 2026",
+            "section": "public",
+            "title": "Government balance, EU countries",
+            "date": "2027-01-22",
             "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar"
         },
         {
@@ -263,10 +293,10 @@
     ],
     "errors": [
     ],
-    "built": "2026-12-21",
+    "built": "2026-12-22",
     "notes": [
         "Statistics Lithuania: site not reachable from the build server, stored calendar used (2026_OSP_kalendorius.xlsx)"
     ],
-    "to": "2027-03-01",
-    "from": "2026-12-21"
+    "to": "2027-03-02",
+    "from": "2026-12-22"
 }

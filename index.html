@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lithuanian Economy Dashboard: GDP, Inflation, Labor Market</title>
-  <meta name="description" content="Lithuania's GDP, HICP inflation, wages, unemployment and vacancies, compared with Latvia, Estonia and the euro area. Eurostat and Statistics Lithuania data, updated weekly." />
+  <meta name="description" content="Lithuania's GDP, inflation, wages, unemployment, house prices, mortgage rates and public debt, compared with Latvia, Estonia and the euro area. Official data, updated daily." />
   <meta name="theme-color" content="#3b4a1e" />
   <meta name="author" content="Stefan Girstmair" />
   <link rel="canonical" href="https://stefangirstmair.github.io/lt-economy-dashboard/" />
@@ -12,7 +12,7 @@
   <!-- Sharing previews (Open Graph, X). og-image.png is a fixed picture with no data in it, so it never goes stale. -->
   <meta property="og:site_name" content="Lithuanian Economy Dashboard" />
   <meta property="og:title" content="Lithuanian Economy Dashboard" />
-  <meta property="og:description" content="Growth, labor market and inflation in Lithuania, compared with Latvia, Estonia and the euro area. A personal project by Stefan Girstmair, updated weekly." />
+  <meta property="og:description" content="Growth, labor market, inflation, housing and public finances in Lithuania, compared with Latvia, Estonia and the euro area. A personal project by Stefan Girstmair, updated daily." />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:url" content="https://stefangirstmair.github.io/lt-economy-dashboard/" />
@@ -36,12 +36,12 @@
       {
         "@type": "Dataset",
         "name": "Lithuanian macroeconomic indicators: growth, labor market and inflation",
-        "description": "Monthly and quarterly indicators for Lithuania, compared with Latvia, Estonia and the euro area: real GDP and its expenditure components, industrial production, retail trade, economic sentiment, unemployment, employment, job vacancies, wages and HICP inflation, including core inflation and its main components. Compiled from Eurostat and Statistics Lithuania and updated every week. A personal project, not an official publication of Lietuvos bankas.",
+        "description": "Monthly and quarterly indicators for Lithuania, compared with Latvia, Estonia and the euro area: real GDP and its expenditure components, industrial production, retail trade, economic sentiment, unemployment, employment, job vacancies, wages and HICP inflation, including core inflation and its main components. Also house prices, mortgage rates, housing loans, government debt and balance, and bond yields. Compiled from Eurostat, Statistics Lithuania and the ECB and updated every weekday. A personal project, not an official publication of Lietuvos bankas.",
         "url": "https://stefangirstmair.github.io/lt-economy-dashboard/",
         "creator": { "@type": "Person", "name": "Stefan Girstmair", "url": "https://stefangirstmair.github.io/" },
-        "isBasedOn": ["https://ec.europa.eu/eurostat", "https://osp.stat.gov.lt/"],
+        "isBasedOn": ["https://ec.europa.eu/eurostat", "https://osp.stat.gov.lt/", "https://data.ecb.europa.eu/"],
         "license": "https://creativecommons.org/licenses/by/4.0/",
-        "creditText": "Stefan Girstmair, Lithuanian Economy Dashboard; source data: Eurostat and Statistics Lithuania",
+        "creditText": "Stefan Girstmair, Lithuanian Economy Dashboard; source data: Eurostat, Statistics Lithuania and the ECB",
         "isAccessibleForFree": true,
         "spatialCoverage": ["Lithuania", "Latvia", "Estonia", "Euro area"],
         "keywords": ["Lithuania", "GDP", "HICP inflation", "core inflation", "unemployment", "wages", "job vacancies", "Baltic states", "euro area"]
@@ -60,6 +60,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Slab:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="alternate" type="application/rss+xml" title="Lithuanian Economy Dashboard: new data" href="feed.xml" />
   <link rel="stylesheet" href="assets/site.css" />
   <!-- defer: no render blocking; deferred and module scripts still run in document order (d3, Plot, app.js) -->
   <script defer src="vendor/d3-7.9.0.min.js"></script>
@@ -87,6 +88,8 @@
         <li><a href="growth/">Growth</a></li>
         <li><a href="labor-market/">Labor market</a></li>
         <li><a href="inflation/">Inflation</a></li>
+        <li><a href="housing/">Housing</a></li>
+        <li><a href="public-finances/">Public finances</a></li>
       </ul>
       <div id="range" class="range-control"></div>
     </div>
@@ -104,11 +107,11 @@
       <p>This dashboard tracks the Lithuanian economy through the indicators that economists, analysts and journalists
         follow most closely: real GDP and the expenditure components behind its growth, industrial production, retail
         trade and sentiment, unemployment, employment, job vacancies and wages, and consumer price inflation (HICP),
-        including core inflation and its main components. Where the data allow it, Lithuania is shown next to Latvia,
+        including core inflation and its main components, house prices and mortgage rates, and public finances. Where the data allow it, Lithuania is shown next to Latvia,
         Estonia and the euro area, so that each reading can be judged against its neighbors rather than in
         isolation.</p>
       <p>The data come from <a href="https://ec.europa.eu/eurostat">Eurostat</a> and
-        <a href="https://osp.stat.gov.lt/">Statistics Lithuania</a> and are downloaded again every Monday; growth rates
+        <a href="https://osp.stat.gov.lt/">Statistics Lithuania</a> (bank interest rates and loans: the <a href="https://data.ecb.europa.eu/">ECB</a>) and are downloaded again every day; growth rates
         are computed from the published levels and checked against Eurostat's own. Every chart can be switched to a
         table or downloaded as CSV, and the release calendar lists the next scheduled publications. The dashboard
         contains no forecasts.</p>
@@ -117,9 +120,9 @@
 
   <footer class="site-footer">
     <div class="inner">
-      <p>Sources: <a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a> and <a href="https://osp.stat.gov.lt/" rel="noopener">Statistics Lithuania</a> (Oficialiosios statistikos portalas). Growth rates are computed from the published levels and checked against Eurostat's own rates.</p>
-      <p>The compilation, transformations and charts are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a>; please credit &ldquo;Stefan Girstmair, Lithuanian Economy Dashboard&rdquo;. The underlying statistics remain subject to the reuse terms of <a href="https://ec.europa.eu/eurostat/help/copyright-notice" rel="noopener">Eurostat</a> and Statistics Lithuania, which ask that the source be acknowledged. Neither source is responsible for the transformed figures.</p>
-      <p>A personal project by Stefan Girstmair, built in spare time and updated automatically every week. It is not an
+      <p>Sources: <a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a>, <a href="https://osp.stat.gov.lt/" rel="noopener">Statistics Lithuania</a> (Oficialiosios statistikos portalas) and the <a href="https://data.ecb.europa.eu/" rel="noopener">ECB</a>. Growth rates are computed from the published levels and checked against Eurostat's own rates.</p>
+      <p>The compilation, transformations and charts are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a>; please credit &ldquo;Stefan Girstmair, Lithuanian Economy Dashboard&rdquo;. The underlying statistics remain subject to the reuse terms of the ECB, <a href="https://ec.europa.eu/eurostat/help/copyright-notice" rel="noopener">Eurostat</a> and Statistics Lithuania, which ask that the source be acknowledged. None of these sources is responsible for the transformed figures.</p>
+      <p>A personal project by Stefan Girstmair, built in spare time and updated automatically every day. It is not an
         official publication of Lietuvos bankas or any other institution, nor endorsed by them, and the views and any
         errors are my own. For the forecasts and analysis of Lietuvos bankas, see its
         <a href="https://www.lb.lt/en/" rel="noopener">website</a>.</p>

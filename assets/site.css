@@ -27,6 +27,8 @@
   --header-text:  #ffffff;
   --on-brand:     #ffffff;   /* text on --brand fills */
   --focus:        #2f6db5;
+  /* At-a-glance table: blue to orange with a gray middle; the figure is printed in every cell */
+  --heat-0: #8fbbe8; --heat-1: #d3e4f6; --heat-2: #f0f0ee; --heat-3: #fbdcbf; --heat-4: #f2a366;
   --radius:       4px;
   --font-body:    "Roboto", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-head:    "Roboto Slab", Georgia, serif;
@@ -41,6 +43,7 @@
     --series-1: #5c7524; --series-2: #4f95e0; --series-3: #bb8c2a; --series-4: #b866b8;
     --series-other: #82857a; --scatter-old: #44493a;
     --header-bg: #262d16; --header-text: #ececec; --focus: #4f95e0; --on-brand: #1c1d19;
+    --heat-0: #1f5a96; --heat-1: #26405a; --heat-2: #2d2f28; --heat-3: #5a3f28; --heat-4: #96501c;
   }
 }
 :root[data-theme="dark"] {
@@ -51,6 +54,7 @@
   --series-1: #5c7524; --series-2: #4f95e0; --series-3: #bb8c2a; --series-4: #b866b8;
   --series-other: #82857a; --scatter-old: #44493a;
   --header-bg: #262d16; --header-text: #ececec; --focus: #4f95e0; --on-brand: #1c1d19;
+    --heat-0: #1f5a96; --heat-1: #26405a; --heat-2: #2d2f28; --heat-3: #5a3f28; --heat-4: #96501c;
 }
 
 * { box-sizing: border-box; }
@@ -314,3 +318,41 @@ table.data th.ind { text-align: left; }
 @media (prefers-reduced-motion: reduce) { .more-link, .more-link .more-arrow { transition: none; } }
 /* Space kept for charts before their data arrive, so links to a chart land in the right place */
 .grid .card > .chart { min-height: 280px; }
+
+/* ── Overview: tile context, What's new, at a glance, calculator ────────── */
+.tile .tile-ctx { font-size: 12px; color: var(--text-2); min-height: 1.3em; }
+ul.news { list-style: none; margin: 0; padding: 0; }
+ul.news li { padding: 8px 0; border-bottom: 1px solid var(--grid); }
+.news-head { display: flex; flex-wrap: wrap; gap: 2px 8px; align-items: baseline; font-size: 14px; }
+.news-head a { color: var(--text); text-decoration: none; font-weight: 500; }
+.news-head a:hover { color: var(--brand); text-decoration: underline; }
+ul.news p { margin: 2px 0; font-size: 13px; line-height: 1.45; color: var(--text-2); }
+ul.news .when { font-size: 12px; color: var(--text-3); }
+.card .subtitle a { color: var(--brand); }
+.glance { margin-top: 16px; scroll-margin-top: 64px; }
+.glance-wrap { overflow-x: auto; }
+.glance table { border-collapse: separate; border-spacing: 2px; width: 100%; font-size: 12px; font-variant-numeric: tabular-nums; }
+.glance thead th { font-weight: 500; color: var(--text-2); text-align: center; vertical-align: top; }
+.glance thead th small { display: block; font-size: 11px; color: var(--text-3); }
+.glance thead th:first-child, .glance tbody th { text-align: left; font-weight: 400; white-space: nowrap; padding-right: 8px; }
+.glance tbody th a { color: var(--text); text-decoration: none; font-size: 13px; }
+.glance tbody th a:hover { color: var(--brand); text-decoration: underline; }
+.glance tbody th small { color: var(--text-3); }
+.glance tr.grp th { font-weight: 600; color: var(--heading); padding-top: 8px; }
+.glance td { text-align: center; padding: 4px 2px; border-radius: 2px; color: var(--text); min-width: 32px; }
+.glance td.part { font-style: italic; }
+.glance td.none { background: none; }
+.h0 { background: var(--heat-0); } .h1 { background: var(--heat-1); } .h2 { background: var(--heat-2); }
+.h3 { background: var(--heat-3); } .h4 { background: var(--heat-4); }
+.glance-key { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; margin-top: 8px; font-size: 12px; color: var(--text-2); }
+.glance-key i { display: inline-block; width: 18px; height: 12px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; }
+.glance-key .key-note { color: var(--text-3); margin-left: 8px; }
+@media (max-width: 600px) { .glance tbody th { white-space: normal; } .glance tbody th small { display: block; } .glance-key .key-note { margin-left: 0; } }
+.calc-in { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 10px 0; font-size: 14px; }
+.calc-in input, .calc-in select { font: 500 16px var(--font-body); color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 6px 8px; }
+.calc-in input { width: 120px; }
+.calc-out p { margin: 6px 0; font-size: 14px; color: var(--text-2); }
+.calc-out .calc-main { font-size: 17px; color: var(--text); }
+.calc-out .calc-main strong { font-size: 24px; color: var(--heading); }
+.static-table td.ctx { color: var(--text-2); font-size: 13px; }
+.static-table { max-width: 980px; }

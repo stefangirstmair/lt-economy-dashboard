@@ -23,7 +23,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:creator" content="@GirstmairStefan" />
   <!-- Structured data. No licence is declared until DECISIONS O4 is resolved. -->
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"inLanguage":"en","name":"Lithuania GDP Growth and Economic Activity","isPartOf":{"name":"Lithuanian Economy Dashboard","@type":"WebSite","url":"https://stefangirstmair.github.io/lt-economy-dashboard/"},"author":{"name":"Stefan Girstmair","@type":"Person","url":"https://stefangirstmair.github.io/"},"dateModified":"2026-12-03","@type":"WebPage","description":"Real GDP growth in Lithuania, what drove it (households, investment, net exports), industrial production, retail trade and sentiment, compared with the Baltics and the euro area.","url":"https://stefangirstmair.github.io/lt-economy-dashboard/growth/"},{"itemListElement":[{"name":"Lithuanian Economy Dashboard","item":"https://stefangirstmair.github.io/lt-economy-dashboard/","position":1,"@type":"ListItem"},{"name":"Growth","item":"https://stefangirstmair.github.io/lt-economy-dashboard/growth/","position":2,"@type":"ListItem"}],"@type":"BreadcrumbList"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"inLanguage":"en","name":"Lithuania GDP Growth and Economic Activity","isPartOf":{"name":"Lithuanian Economy Dashboard","@type":"WebSite","url":"https://stefangirstmair.github.io/lt-economy-dashboard/"},"author":{"name":"Stefan Girstmair","@type":"Person","url":"https://stefangirstmair.github.io/"},"dateModified":"2026-12-18","@type":"WebPage","description":"Real GDP growth in Lithuania, what drove it (households, investment, net exports), industrial production, retail trade and sentiment, compared with the Baltics and the euro area.","url":"https://stefangirstmair.github.io/lt-economy-dashboard/growth/"},{"itemListElement":[{"name":"Lithuanian Economy Dashboard","item":"https://stefangirstmair.github.io/lt-economy-dashboard/","position":1,"@type":"ListItem"},{"name":"Growth","item":"https://stefangirstmair.github.io/lt-economy-dashboard/growth/","position":2,"@type":"ListItem"}],"@type":"BreadcrumbList"}]}</script>
   <!-- Google Analytics (same property as the distribution plotter) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-D0HC79KE8B"></script>
   <script>
@@ -35,6 +35,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Slab:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="alternate" type="application/rss+xml" title="Lithuanian Economy Dashboard: new data" href="../feed.xml" />
   <link rel="stylesheet" href="../assets/site.css" />
   <!-- defer: no render blocking; deferred and module scripts still run in document order (d3, Plot, app.js) -->
   <script defer src="../vendor/d3-7.9.0.min.js"></script>
@@ -62,6 +63,8 @@
         <li><a href="../growth/" class="active" aria-current="page">Growth</a></li>
         <li><a href="../labor-market/">Labor market</a></li>
         <li><a href="../inflation/">Inflation</a></li>
+        <li><a href="../housing/">Housing</a></li>
+        <li><a href="../public-finances/">Public finances</a></li>
       </ul>
       <div id="range" class="range-control"></div>
     </div>
@@ -70,15 +73,18 @@
   <div class="about-wrap latest-wrap">
     <section class="block" id="latest">
       <h2>Latest figures</h2>
-      <div class="static-table"><table><thead><tr><th>Indicator</th><th>Period</th><th class="num">Lithuania</th><th class="num">Previous period</th><th class="num">Euro area</th></tr></thead><tbody>
-<tr><td>Real GDP <small>(% change, y/y)</small></td><td>2026 Q3</td><td class="num main">2.4%</td><td class="num">3.9%</td><td class="num">1.3%</td></tr>
-<tr><td>Real GDP <small>(% change, q/q)</small></td><td>2026 Q3</td><td class="num main">-0.8%</td><td class="num">1.4%</td><td class="num">0.4%</td></tr>
-<tr><td>Household consumption, real <small>(% change, y/y)</small></td><td>2026 Q3</td><td class="num main">2.9%</td><td class="num">5.0%</td><td class="num">–</td></tr>
-<tr><td>Gross fixed capital formation, real <small>(% change, y/y)</small></td><td>2026 Q3</td><td class="num main">2.0%</td><td class="num">9.7%</td><td class="num">–</td></tr>
-<tr><td>Exports of goods and services, real <small>(% change, y/y)</small></td><td>2026 Q3</td><td class="num main">5.3%</td><td class="num">9.1%</td><td class="num">–</td></tr>
-<tr><td>Industrial production <small>(% change, y/y, 3-month average)</small></td><td>Oct 2026</td><td class="num main">7.5%</td><td class="num">5.6%</td><td class="num">-0.8%</td></tr>
-<tr><td>Retail trade volume <small>(% change, y/y, 3-month average)</small></td><td>Oct 2026</td><td class="num main">4.8%</td><td class="num">5.2%</td><td class="num">0.6%</td></tr>
-<tr><td>Economic sentiment indicator <small>(index, long-term average = 100)</small></td><td>Nov 2026</td><td class="num main">103.8</td><td class="num">102.6</td><td class="num">95.8</td></tr>
+      <div class="static-table"><table><thead><tr><th>Indicator</th><th>Period</th><th class="num">Lithuania</th><th class="num">Previous period</th><th class="num">Euro area</th><th>In context</th></tr></thead><tbody>
+<tr><td>Real GDP <small>(% change, y/y)</small></td><td>2026 Q3</td><td class="num main">2.4%</td><td class="num">3.9%</td><td class="num">1.3%</td><td class="ctx">Lowest since 2024 Q3</td></tr>
+<tr><td>Real GDP <small>(% change, q/q)</small></td><td>2026 Q3</td><td class="num main">-0.8%</td><td class="num">1.4%</td><td class="num">0.4%</td><td class="ctx">Lowest since 2022 Q4</td></tr>
+<tr><td>Household consumption, real <small>(% change, y/y)</small></td><td>2026 Q3</td><td class="num main">2.9%</td><td class="num">5.0%</td><td class="num">–</td><td class="ctx">10-year average 2.7%</td></tr>
+<tr><td>Gross fixed capital formation, real <small>(% change, y/y)</small></td><td>2026 Q3</td><td class="num main">2.0%</td><td class="num">9.7%</td><td class="num">–</td><td class="ctx">10-year average 6.1%</td></tr>
+<tr><td>Exports of goods and services, real <small>(% change, y/y)</small></td><td>2026 Q3</td><td class="num main">5.3%</td><td class="num">9.1%</td><td class="num">–</td><td class="ctx">10-year average 6.9%</td></tr>
+<tr><td>Industrial production <small>(% change, y/y, 3-month average)</small></td><td>Oct 2026</td><td class="num main">7.5%</td><td class="num">5.6%</td><td class="num">-0.8%</td><td class="ctx">10-year average 4.9%</td></tr>
+<tr><td>Retail trade volume <small>(% change, y/y, 3-month average)</small></td><td>Oct 2026</td><td class="num main">4.8%</td><td class="num">5.2%</td><td class="num">0.6%</td><td class="ctx">10-year average 4.7%</td></tr>
+<tr><td>Economic sentiment indicator <small>(index, long-term average = 100)</small></td><td>Nov 2026</td><td class="num main">103.8</td><td class="num">102.6</td><td class="num">95.8</td><td class="ctx">10-year average 102.9</td></tr>
+<tr><td>Current account balance <small>(4-quarter moving average)</small></td><td>2026 Q2</td><td class="num main">-0.8%</td><td class="num">-0.1%</td><td class="num">–</td><td class="ctx">10-year average 0.2%</td></tr>
+<tr><td>GDP per person relative to the EU <small>(% of EU average)</small></td><td>2025</td><td class="num main">87.5%</td><td class="num">87.8%</td><td class="num">103.2%</td><td class="ctx">10-year average 84.0%</td></tr>
+<tr><td>Price level relative to the EU <small>(% of EU average)</small></td><td>2025</td><td class="num main">82.4%</td><td class="num">79.2%</td><td class="num">103.6%</td><td class="ctx">Highest since the series began in 1995</td></tr>
 </tbody></table></div>
       <p>Euro area: shown when a figure for the same period is available.</p>
     </section>
@@ -96,6 +102,7 @@
       <p>The second chart splits growth into what households, the government and investors spend, plus net exports (exports minus imports) and inventories (goods made or bought but not yet sold). Inventories are calculated as whatever the other parts leave unexplained, so they also contain statistical differences. They should therefore be read with care.</p>
       <p>Because GDP arrives only every three months, the page also shows monthly indicators. Industrial production and retail trade measure actual activity. Economic sentiment and consumer confidence come from surveys: they are available sooner, but they measure how firms and households feel rather than what they do.</p>
       <p>The first GDP figure is often a flash estimate: an early calculation based on incomplete data, which can be revised later. Lithuania is compared with Latvia, Estonia and the euro area where the data allow it.</p>
+      <p>The last charts take a longer view. The current account shows whether the country earns more abroad than it spends there. GDP per person and the price level, both relative to the EU average, show how far Lithuania has caught up: incomes and prices usually rise together as a country gets richer.</p>
     </section>
     <section class="block" id="sources">
       <h2>Sources</h2>
@@ -110,6 +117,9 @@
 <tr><td>Retail trade volume</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/sts_trtu_m/default/table?lang=en" rel="noopener">sts_trtu_m</a></td></tr>
 <tr><td>Economic sentiment indicator</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/ei_bssi_m_r2/default/table?lang=en" rel="noopener">ei_bssi_m_r2</a></td></tr>
 <tr><td>Consumer confidence</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/ei_bssi_m_r2/default/table?lang=en" rel="noopener">ei_bssi_m_r2</a></td></tr>
+<tr><td>Current account balance</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/bop_gdp6_q/default/table?lang=en" rel="noopener">bop_gdp6_q</a></td></tr>
+<tr><td>GDP per person relative to the EU</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/nama_10_pc/default/table?lang=en" rel="noopener">nama_10_pc</a></td></tr>
+<tr><td>Price level relative to the EU</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind_1/default/table?lang=en" rel="noopener">prc_ppp_ind_1</a></td></tr>
 </tbody></table></div>
       <p>Each chart can be shown as a table or downloaded as CSV. Official releases:
         <a href="https://ec.europa.eu/eurostat">Eurostat</a> and
@@ -120,9 +130,9 @@
 
   <footer class="site-footer">
     <div class="inner">
-      <p>Sources: <a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a> and <a href="https://osp.stat.gov.lt/" rel="noopener">Statistics Lithuania</a> (Oficialiosios statistikos portalas). Growth rates are computed from the published levels and checked against Eurostat's own rates.</p>
-      <p>The compilation, transformations and charts are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a>; please credit &ldquo;Stefan Girstmair, Lithuanian Economy Dashboard&rdquo;. The underlying statistics remain subject to the reuse terms of <a href="https://ec.europa.eu/eurostat/help/copyright-notice" rel="noopener">Eurostat</a> and Statistics Lithuania, which ask that the source be acknowledged. Neither source is responsible for the transformed figures.</p>
-      <p>A personal project by Stefan Girstmair, built in spare time and updated automatically every week. It is not an
+      <p>Sources: <a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a>, <a href="https://osp.stat.gov.lt/" rel="noopener">Statistics Lithuania</a> (Oficialiosios statistikos portalas) and the <a href="https://data.ecb.europa.eu/" rel="noopener">ECB</a>. Growth rates are computed from the published levels and checked against Eurostat's own rates.</p>
+      <p>The compilation, transformations and charts are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a>; please credit &ldquo;Stefan Girstmair, Lithuanian Economy Dashboard&rdquo;. The underlying statistics remain subject to the reuse terms of the ECB, <a href="https://ec.europa.eu/eurostat/help/copyright-notice" rel="noopener">Eurostat</a> and Statistics Lithuania, which ask that the source be acknowledged. None of these sources is responsible for the transformed figures.</p>
+      <p>A personal project by Stefan Girstmair, built in spare time and updated automatically every day. It is not an
         official publication of Lietuvos bankas or any other institution, nor endorsed by them, and the views and any
         errors are my own. For the forecasts and analysis of Lietuvos bankas, see its
         <a href="https://www.lb.lt/en/" rel="noopener">website</a>.</p>
