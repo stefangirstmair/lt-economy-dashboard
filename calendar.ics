@@ -112,15 +112,6 @@ DESCRIPTION:Source: Eurostat
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:eurostat-government-debt-and-balance-eu-countries-q3-2026@lt-economy-dashboard
-DTSTAMP:20270122T110000Z
-DTSTART:20270122T110000Z
-DTEND:20270122T111500Z
-SUMMARY:Government debt and balance\, EU countries (Q3 2026)
-DESCRIPTION:Source: Eurostat
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:eurostat-economic-sentiment-and-confidence-jan-2027@lt-economy-dashboard
 DTSTAMP:20270128T110000Z
 DTSTART:20270128T110000Z

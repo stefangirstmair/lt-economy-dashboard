@@ -158,19 +158,6 @@
         },
         {
             "key": true,
-            "utc": "2027-01-22T11:00:00",
-            "flash": false,
-            "time": "13:00",
-            "concept": "gov_debt",
-            "date": "2027-01-22",
-            "source": "Eurostat",
-            "period": "Q3 2026",
-            "section": "public",
-            "status": "",
-            "title": "Government debt and balance, EU countries"
-        },
-        {
-            "key": true,
             "utc": "2027-01-28T11:00:00",
             "flash": false,
             "time": "13:00",
