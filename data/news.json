@@ -1,5 +1,6 @@
 [
     {
+        "key": false,
         "name": "GDP per person, % of EU average",
         "period": "2025",
         "section": "growth",
@@ -9,6 +10,7 @@
         "text": "Down from 87.8% in 2024. 10-year average: 84.0%. Euro area: 103.2%."
     },
     {
+        "key": false,
         "name": "Labor cost index, y/y",
         "period": "2026 Q3",
         "section": "labour",
@@ -18,6 +20,7 @@
         "text": "Down from 9.6% in 2026 Q2. 10-year average: 9.9%. Euro area: 3.4%."
     },
     {
+        "key": false,
         "name": "10-year government bond yield",
         "period": "Nov 2026",
         "section": "public",
@@ -27,6 +30,7 @@
         "text": "Down from 4.6% in Oct 2026. 10-year average: 1.4%."
     },
     {
+        "key": true,
         "name": "Industrial production, y/y",
         "period": "Oct 2026",
         "section": "growth",
@@ -36,6 +40,7 @@
         "text": "Up from 8.6% in Sep 2026. Highest since Aug 2022. 10-year average: 4.9%. Euro area: −0.4%."
     },
     {
+        "key": true,
         "name": "Unemployment rate",
         "period": "Oct 2026",
         "section": "labour",
@@ -45,6 +50,7 @@
         "text": "Down from 6.7% in Sep 2026. 10-year average: 6.9%. Euro area: 6.6%."
     },
     {
+        "key": true,
         "name": "Average gross wages, y/y",
         "period": "2026 Q3",
         "section": "labour",
@@ -54,6 +60,7 @@
         "text": "Down from 10.1% in 2026 Q2. 10-year average: 10.4%."
     },
     {
+        "key": true,
         "name": "Retail trade volume, y/y",
         "period": "Oct 2026",
         "section": "growth",
@@ -63,6 +70,7 @@
         "text": "Down from 5.8% in Sep 2026. 10-year average: 4.6%. Euro area: 0.3%."
     },
     {
+        "key": true,
         "name": "HICP inflation",
         "period": "Nov 2026",
         "section": "inflation",
@@ -72,6 +80,7 @@
         "text": "Down from 6.1% in Oct 2026. 10-year average: 5.1%. Euro area: 3.7%. Largest contributions: energy +3.3 pp, services +1.8 pp."
     },
     {
+        "key": true,
         "name": "Core inflation",
         "period": "Nov 2026",
         "section": "inflation",
@@ -81,6 +90,7 @@
         "text": "Down from 3.8% in Oct 2026. 10-year average: 4.2%. Euro area: 2.4%."
     },
     {
+        "key": false,
         "name": "Economic sentiment (average = 100)",
         "period": "Nov 2026",
         "section": "growth",
@@ -90,6 +100,7 @@
         "text": "Up from 102.6 in Oct 2026. 10-year average: 102.9. Euro area: 95.8."
     },
     {
+        "key": true,
         "name": "Real GDP growth, y/y",
         "period": "2026 Q3",
         "section": "growth",
@@ -99,6 +110,7 @@
         "text": "Down from 3.9% in 2026 Q2. Lowest since 2024 Q3. 10-year average: 3.4%. Euro area: 1.3%. On the previous quarter: −0.8%. Largest contributions, q/q: investment −1.1 pp, net exports +0.7 pp."
     },
     {
+        "key": false,
         "name": "Employment, y/y",
         "period": "2026 Q3",
         "section": "labour",
@@ -108,6 +120,7 @@
         "text": "Down from 0.3% in 2026 Q2. 10-year average: 0.9%. Euro area: 0.4%."
     },
     {
+        "key": true,
         "name": "Government debt, % of GDP",
         "period": "2026 Q2",
         "section": "public",
@@ -117,6 +130,7 @@
         "text": "Up from 42.1% in 2026 Q1. Highest since 2021 Q3. 10-year average: 38.9%. Euro area: 88.8%."
     },
     {
+        "key": false,
         "name": "Current account, % of GDP, 4-quarter average",
         "period": "2026 Q2",
         "section": "growth",
@@ -126,6 +140,7 @@
         "text": "Down from −0.2% in 2026 Q1. 10-year average: 0.2%."
     },
     {
+        "key": false,
         "name": "Government balance, % of GDP, 4-quarter average",
         "period": "2026 Q2",
         "section": "public",
@@ -135,6 +150,7 @@
         "text": "Down from −1.6% in 2026 Q1. 10-year average: −1.0%. Euro area: −3.2%."
     },
     {
+        "key": true,
         "name": "House prices, y/y",
         "period": "2026 Q2",
         "section": "housing",

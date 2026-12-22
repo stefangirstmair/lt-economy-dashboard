@@ -1,0 +1,240 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lithuanian Economy Dashboard//Release calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Lithuanian economy: data releases
+BEGIN:VEVENT
+UID:statistics-lithuania-hicp-flash-lithuania-dec-2026@lt-economy-dashboard
+DTSTAMP:20261229T070000Z
+DTSTART:20261229T070000Z
+DTEND:20261229T071500Z
+SUMMARY:HICP flash\, Lithuania (Dec 2026)
+DESCRIPTION:Source: Statistics Lithuania
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-lithuania-industrial-production-lithuania-nov-2026@lt-economy-dashboard
+DTSTAMP:20261229T070000Z
+DTSTART:20261229T070000Z
+DTEND:20261229T071500Z
+SUMMARY:Industrial production\, Lithuania (Nov 2026)
+DESCRIPTION:Source: Statistics Lithuania
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-lithuania-retail-trade-lithuania-nov-2026@lt-economy-dashboard
+DTSTAMP:20261229T070000Z
+DTSTART:20261229T070000Z
+DTEND:20261229T071500Z
+SUMMARY:Retail trade\, Lithuania (Nov 2026)
+DESCRIPTION:Source: Statistics Lithuania
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-lithuania-unemployment-rate-lithuania-nov-2026@lt-economy-dashboard
+DTSTAMP:20261231T070000Z
+DTSTART:20261231T070000Z
+DTEND:20261231T071500Z
+SUMMARY:Unemployment rate\, Lithuania (Nov 2026)
+DESCRIPTION:Source: Statistics Lithuania
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-hicp-flash-euro-area-countries-dec-2026@lt-economy-dashboard
+DTSTAMP:20270106T110000Z
+DTSTART:20270106T110000Z
+DTEND:20270106T111500Z
+SUMMARY:HICP flash\, euro area countries (Dec 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-unemployment-eu-countries-nov-2026@lt-economy-dashboard
+DTSTAMP:20270107T110000Z
+DTSTART:20270107T110000Z
+DTEND:20270107T111500Z
+SUMMARY:Unemployment\, EU countries (Nov 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-economic-sentiment-and-confidence-dec-2026@lt-economy-dashboard
+DTSTAMP:20270108T110000Z
+DTSTART:20270108T110000Z
+DTEND:20270108T111500Z
+SUMMARY:Economic sentiment and confidence (Dec 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-retail-trade-volume-eu-countries-nov-2026@lt-economy-dashboard
+DTSTAMP:20270108T110000Z
+DTSTART:20270108T110000Z
+DTEND:20270108T111500Z
+SUMMARY:Retail trade volume\, EU countries (Nov 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-house-prices-eu-countries-q3-2026@lt-economy-dashboard
+DTSTAMP:20270111T110000Z
+DTSTART:20270111T110000Z
+DTEND:20270111T111500Z
+SUMMARY:House prices\, EU countries (Q3 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-industrial-production-eu-countries-nov-2026@lt-economy-dashboard
+DTSTAMP:20270114T110000Z
+DTSTART:20270114T110000Z
+DTEND:20270114T111500Z
+SUMMARY:Industrial production\, EU countries (Nov 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-gdp-and-employment-eu-countries-q3-2026@lt-economy-dashboard
+DTSTAMP:20270119T110000Z
+DTSTART:20270119T110000Z
+DTEND:20270119T111500Z
+SUMMARY:GDP and employment\, EU countries (Q3 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-hicp-by-component-eu-countries-dec-2026@lt-economy-dashboard
+DTSTAMP:20270119T110000Z
+DTSTART:20270119T110000Z
+DTEND:20270119T111500Z
+SUMMARY:HICP by component\, EU countries (Dec 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-government-debt-and-balance-eu-countries-q3-2026@lt-economy-dashboard
+DTSTAMP:20270122T110000Z
+DTSTART:20270122T110000Z
+DTEND:20270122T111500Z
+SUMMARY:Government debt and balance\, EU countries (Q3 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-economic-sentiment-and-confidence-jan-2027@lt-economy-dashboard
+DTSTAMP:20270128T110000Z
+DTSTART:20270128T110000Z
+DTEND:20270128T111500Z
+SUMMARY:Economic sentiment and confidence (Jan 2027)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-gdp-preliminary-flash-euro-area-q4-2026@lt-economy-dashboard
+DTSTAMP:20270129T110000Z
+DTSTART:20270129T110000Z
+DTEND:20270129T111500Z
+SUMMARY:GDP preliminary flash\, euro area (Q4 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-unemployment-eu-countries-dec-2026@lt-economy-dashboard
+DTSTAMP:20270201T110000Z
+DTSTART:20270201T110000Z
+DTEND:20270201T111500Z
+SUMMARY:Unemployment\, EU countries (Dec 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-hicp-flash-euro-area-countries-jan-2027@lt-economy-dashboard
+DTSTAMP:20270202T110000Z
+DTSTART:20270202T110000Z
+DTEND:20270202T111500Z
+SUMMARY:HICP flash\, euro area countries (Jan 2027)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-retail-trade-volume-eu-countries-dec-2026@lt-economy-dashboard
+DTSTAMP:20270205T110000Z
+DTSTART:20270205T110000Z
+DTEND:20270205T111500Z
+SUMMARY:Retail trade volume\, EU countries (Dec 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-industrial-production-eu-countries-dec-2026@lt-economy-dashboard
+DTSTAMP:20270212T110000Z
+DTSTART:20270212T110000Z
+DTEND:20270212T111500Z
+SUMMARY:Industrial production\, EU countries (Dec 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-gdp-and-employment-flash-euro-area-q4-2026@lt-economy-dashboard
+DTSTAMP:20270215T110000Z
+DTSTART:20270215T110000Z
+DTEND:20270215T111500Z
+SUMMARY:GDP and employment flash\, euro area (Q4 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-hicp-by-component-eu-countries-jan-2027@lt-economy-dashboard
+DTSTAMP:20270224T110000Z
+DTSTART:20270224T110000Z
+DTEND:20270224T111500Z
+SUMMARY:HICP by component\, EU countries (Jan 2027)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-economic-sentiment-and-confidence-feb-2027@lt-economy-dashboard
+DTSTAMP:20270225T110000Z
+DTSTART:20270225T110000Z
+DTEND:20270225T111500Z
+SUMMARY:Economic sentiment and confidence (Feb 2027)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-hicp-flash-euro-area-countries-feb-2027@lt-economy-dashboard
+DTSTAMP:20270302T110000Z
+DTSTART:20270302T110000Z
+DTEND:20270302T111500Z
+SUMMARY:HICP flash\, euro area countries (Feb 2027)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-unemployment-eu-countries-jan-2027@lt-economy-dashboard
+DTSTAMP:20270304T110000Z
+DTSTART:20270304T110000Z
+DTEND:20270304T111500Z
+SUMMARY:Unemployment\, EU countries (Jan 2027)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-gdp-and-employment-eu-countries-q4-2026@lt-economy-dashboard
+DTSTAMP:20270305T110000Z
+DTSTART:20270305T110000Z
+DTEND:20270305T111500Z
+SUMMARY:GDP and employment\, EU countries (Q4 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-retail-trade-volume-eu-countries-jan-2027@lt-economy-dashboard
+DTSTAMP:20270305T110000Z
+DTSTART:20270305T110000Z
+DTEND:20270305T111500Z
+SUMMARY:Retail trade volume\, EU countries (Jan 2027)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

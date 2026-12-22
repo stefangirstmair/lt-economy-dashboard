@@ -165,9 +165,10 @@ function newsCard() {
   const list = el("ul", { class: "news" }, el("li", { class: "loading" }, "Loading…"));
   const more = el("div", {});
   fetch(`${ROOT}data/news.json`, { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((news) => {
-    let shown = 5;
+    let all = false;
+    const first = news.filter((n) => n.key).slice(0, 6);
     const draw = () => {
-      list.replaceChildren(...news.slice(0, shown).map((n) => {
+      list.replaceChildren(...(all ? news : first).map((n) => {
         const target = CARD_OF.get(n.id);
         return el("li", {},
           el("div", { class: "news-head" },
@@ -176,12 +177,12 @@ function newsCard() {
           el("p", {}, n.text),
           el("span", { class: "when" }, dayLabel(n.date)));
       }));
-      more.replaceChildren(...(news.length > shown ? [el("button", { type: "button", class: "link-btn", onclick: () => { shown = news.length; draw(); } }, `Show all ${news.length} indicators`)] : []));
+      more.replaceChildren(...(!all && news.length > first.length ? [el("button", { type: "button", class: "link-btn", onclick: () => { all = true; draw(); } }, `Show all ${news.length} indicators`)] : []));
     };
     draw();
   }).catch(() => list.replaceChildren(el("li", {}, "The summaries could not be loaded.")));
   return el("div", { class: "card" }, el("h3", {}, "What's new"),
-    el("p", { class: "subtitle" }, "Latest figures for Lithuania, newest first. Click a name to see the chart. ",
+    el("p", { class: "subtitle" }, "Key figures for Lithuania, newest first. Click a name to see the chart. ",
       el("a", { href: `${ROOT}feed.xml` }, "Follow by RSS")), list, more);
 }
 
@@ -222,7 +223,7 @@ async function glanceCard() {
   const legend = ["Very weak", "", "Normal", "", "Very strong"];
   return el("div", { class: "card glance", id: "glance" },
     el("h3", {}, "The economy at a glance"),
-    el("p", { class: "subtitle" }, "Each quarter compared with the same indicator's own history since 2005 (or its first year). Blue: weak activity, a slack labor market or low price growth. Orange: strong activity, a tight labor market or high price growth."),
+    el("p", { class: "subtitle" }, "Each quarter compared with the same indicator's own history since 2005 (or its first year). Orange: weak activity, a slack labor market or low price growth. Blue: strong activity, a tight labor market or high price growth. Strong is not always good: high inflation is blue too."),
     el("div", { class: "glance-wrap" }, el("table", {},
       el("thead", {}, el("tr", {}, el("th", { scope: "col" }, "Quarterly averages, %"), qs.map((t, i) => el("th", { scope: "col", title: qName(t) },
         el("span", {}, `Q${new Date(t).getUTCMonth() / 3 + 1}`), i === 0 || new Date(t).getUTCMonth() === 0 ? el("small", {}, String(new Date(t).getUTCFullYear())) : null)))),
@@ -270,6 +271,21 @@ CARD_BUILDERS.calculator = (card, c) => {
 const SECTION_NAME = Object.fromEntries(SECTIONS.map((s) => [s.id, s.title]));
 const SRC_SHORT = { "Statistics Lithuania": "Statistics Lithuania", Eurostat: "Eurostat" };
 
+// Link to the chart the release updates; else to the section's page
+function calLink(e) {
+  const target = CARD_OF.get(`${e.concept}.LT`);
+  if (!target) return el("a", { href: `${ROOT}${SECTIONS.find((s) => s.id === e.section)?.slug ?? ""}/` }, e.title);
+  return el("a", { href: CARD_HREF.get(target), title: "Go to the chart",
+    onclick: (ev) => { if (document.getElementById(target)) { ev.preventDefault(); goToCard(target); } } }, e.title);
+}
+
+// Statistics Lithuania announces a new year only in late December
+function coverNote(d, today) {
+  const c = d.covered_to?.["Statistics Lithuania"];
+  if (!c || (utc(c) - utc(today)) / 864e5 > 30) return null;
+  return el("p", { class: "cal-note" }, `Statistics Lithuania has announced its releases up to ${dayLabel(c)}. Later dates appear here as soon as they are published.`);
+}
+
 function calendarCard() {
   const nW = state.catalogue.warnings.length, nE = state.catalogue.errors.length;
   const list = el("div", { class: "cal" }, el("p", { class: "loading" }, "Loading…"));
@@ -279,8 +295,9 @@ function calendarCard() {
     statusList());
   const card = el("div", { class: "card", id: "calendar" }, el("h3", {}, "Coming up"),
     el("p", { class: "subtitle" }, "Scheduled data releases, Vilnius time. From the official calendars of ",
-      el("a", { href: "https://osp.stat.gov.lt/en_GB/informacijos-skelbimo-kalendoriai", target: "_blank", rel: "noopener" }, "Statistics Lithuania"), " and ",
-      el("a", { href: "https://ec.europa.eu/eurostat/news/release-calendar", target: "_blank", rel: "noopener" }, "Eurostat")),
+      el("a", { href: "https://dataportal.gov.lt/en/calendar", target: "_blank", rel: "noopener" }, "Statistics Lithuania"), " and ",
+      el("a", { href: "https://ec.europa.eu/eurostat/news/release-calendar", target: "_blank", rel: "noopener" }, "Eurostat"), ". ",
+      el("a", { href: `${ROOT}calendar.ics`.replace(/^https?:/, "webcal:"), title: "Subscribe in your calendar app: new and moved dates appear by themselves" }, "Add to your calendar")),
     list, status);
   fetch(`${ROOT}data/calendar.json`, { cache: "no-cache" }).then((r) => r.json()).then((d) => {
     const today = new Date().toISOString().slice(0, 10);
@@ -289,9 +306,10 @@ function calendarCard() {
       list.replaceChildren(el("p", {}, d.errors.length ? "The release calendars could not be read at the last update." : "No releases scheduled in the coming weeks."));
       return;
     }
-    let shown = 7;
+    let all = false;
+    const key = ev.filter((e) => e.key).slice(0, 8), first = key.length ? key : ev.slice(0, 8);
     const draw = () => {
-      const byDay = d3.group(ev.slice(0, shown), (e) => e.date);
+      const byDay = d3.group(all ? ev : first, (e) => e.date);
       const day = (iso) => new Date(iso + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
       const rel = (iso) => {
         const n = Math.round((new Date(iso + "T00:00:00Z") - new Date(today + "T00:00:00Z")) / 864e5);
@@ -302,12 +320,14 @@ function calendarCard() {
           el("ul", {}, es.map((e) => el("li", {},
             el("span", { class: "cal-time" }, e.time),
             el("span", { class: "cal-title" },
-              e.section ? el("a", { href: `${ROOT}${SECTIONS.find((s) => s.id === e.section)?.slug ?? ""}/`, title: `Go to ${SECTION_NAME[e.section] ?? e.section}` }, e.title) : e.title,
-              e.flash ? el("span", { class: "flash-tag" }, "Flash") : null),
+              calLink(e),
+              e.flash ? el("span", { class: "flash-tag" }, "Flash") : null,
+              /^(moved|delay)/.test(e.status ?? "") ? el("span", { class: "flash-tag moved" }, "New date") : null),
             el("span", { class: "cal-period" }, e.period),
             el("span", { class: "cal-src" }, SRC_SHORT[e.source] ?? e.source)))))),
-        ev.length > shown ? el("button", { type: "button", class: "link-btn", onclick: () => { shown = ev.length; draw(); } },
+        !all && ev.length > first.length ? el("button", { type: "button", class: "link-btn", onclick: () => { all = true; draw(); } },
           `Show all ${ev.length} releases until ${new Date(ev.at(-1).date + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" })}`) : null,
+        coverNote(d, today),
         d.errors.length ? el("p", { class: "cal-note" }, `Not available at the last update: ${d.errors.map((x) => x.split(":")[0]).join(", ")}.`) : null]
         .flat().filter(Boolean));
     };
@@ -530,11 +550,11 @@ function buildCard(c) {
 }
 
 // ── sources ──────────────────────────────────────────────────────────────────
-const SOURCE_HOME = { ECB: "https://data.ecb.europa.eu/", Eurostat: "https://ec.europa.eu/eurostat", "Statistics Lithuania": "https://osp.stat.gov.lt/" };
+const SOURCE_HOME = { ECB: "https://data.ecb.europa.eu/", Eurostat: "https://ec.europa.eu/eurostat", "Statistics Lithuania": "https://dataportal.gov.lt/en" };
 const sourceLink = (n) => SOURCE_HOME[n] ? el("a", { href: SOURCE_HOME[n], target: "_blank", rel: "noopener" }, n) : n;
 function datasetUrl(m) {
   if (m.source === "eurostat") return `https://ec.europa.eu/eurostat/databrowser/view/${m.source_ref}/default/table?lang=en`;
-  if (m.source === "osp" || m.source === "ecb") return m.source_url;
+  if (m.source === "ldp" || m.source === "ecb") return m.source_url;
   return null;
 }
 // {n: source name, ref: dataset code or null, url}; a derived series ("op(a.LT, b.LT)") lists its inputs' sources

@@ -438,33 +438,33 @@
             "geo": "LT",
             "last_date": "2026-07-01",
             "first_date": "1995-01-01",
-            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S7R208",
+            "source_url": "https://dataportal.gov.lt/en/datasets/sd005215",
             "geo_name": "Lithuania",
             "id": "consumption_real.LT",
             "notes": "Statistics Lithuania. Households and non-profit institutions serving households, seasonally and calendar adjusted.",
             "latest": {
                 "pop": {
-                    "change": -2.498201,
+                    "change": -2.498588,
                     "date": "2026-07-01",
-                    "value": -0.6601332,
+                    "value": -0.6602342,
                     "context": {
                         "extreme": "lowest since 2024 Q2",
                         "avg10": 0.7
                     }
                 },
                 "yoy": {
-                    "change": -2.070469,
+                    "change": -2.071049,
                     "date": "2026-07-01",
-                    "value": 2.881304,
+                    "value": 2.881706,
                     "context": {
                         "extreme": null,
                         "avg10": 2.7
                     }
                 },
                 "level": {
-                    "change": -58.291,
+                    "change": -58.3,
                     "date": "2026-07-01",
-                    "value": 8771.879,
+                    "value": 8771.9,
                     "context": null
                 }
             },
@@ -491,46 +491,46 @@
                     "unit": "EUR million, chain-linked volumes"
                 }
             ],
-            "source": "osp",
+            "source": "ldp",
             "section": "growth",
             "default_view": "yoy",
             "unit": "EUR million, chain-linked volumes",
             "title": "Household consumption, real",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": null,
             "source_ref": "S7R208_M2110107_2"
         },
         {
             "geo": "LT",
             "last_date": "2026-07-01",
             "first_date": "1995-01-01",
-            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S7R208",
+            "source_url": "https://dataportal.gov.lt/en/datasets/sd005215",
             "geo_name": "Lithuania",
             "id": "government_real.LT",
             "notes": "Statistics Lithuania, seasonally and calendar adjusted.",
             "latest": {
                 "pop": {
-                    "change": -0.4735238,
+                    "change": -0.4711587,
                     "date": "2026-07-01",
-                    "value": -0.3881965,
+                    "value": -0.3875085,
                     "context": {
                         "extreme": "lowest since 2023 Q1",
                         "avg10": 0.1
                     }
                 },
                 "yoy": {
-                    "change": -0.6274092,
+                    "change": -0.6265304,
                     "date": "2026-07-01",
-                    "value": -0.05064899,
+                    "value": -0.0495559,
                     "context": {
-                        "extreme": "lowest since 2023 Q4",
+                        "extreme": null,
                         "avg10": 0.4
                     }
                 },
                 "level": {
-                    "change": -10.218,
+                    "change": -10.2,
                     "date": "2026-07-01",
-                    "value": 2621.982,
+                    "value": 2622,
                     "context": null
                 }
             },
@@ -557,46 +557,46 @@
                     "unit": "EUR million, chain-linked volumes"
                 }
             ],
-            "source": "osp",
+            "source": "ldp",
             "section": "growth",
             "default_view": "yoy",
             "unit": "EUR million, chain-linked volumes",
             "title": "Government consumption, real",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": null,
             "source_ref": "S7R208_M2110107_2"
         },
         {
             "geo": "LT",
             "last_date": "2026-07-01",
             "first_date": "1995-01-01",
-            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S7R208",
+            "source_url": "https://dataportal.gov.lt/en/datasets/sd005215",
             "geo_name": "Lithuania",
             "id": "investment_real.LT",
             "notes": "Statistics Lithuania, seasonally and calendar adjusted.",
             "latest": {
                 "pop": {
-                    "change": -14.0947,
+                    "change": -14.09236,
                     "date": "2026-07-01",
-                    "value": -5.184625,
+                    "value": -5.18365,
                     "context": {
                         "extreme": "lowest since 2020 Q2",
                         "avg10": 1.5
                     }
                 },
                 "yoy": {
-                    "change": -7.770329,
+                    "change": -7.767537,
                     "date": "2026-07-01",
-                    "value": 1.972058,
+                    "value": 1.97379,
                     "context": {
                         "extreme": null,
                         "avg10": 6.1
                     }
                 },
                 "level": {
-                    "change": -207.64,
+                    "change": -207.6,
                     "date": "2026-07-01",
-                    "value": 3797.275,
+                    "value": 3797.3,
                     "context": null
                 }
             },
@@ -623,44 +623,44 @@
                     "unit": "EUR million, chain-linked volumes"
                 }
             ],
-            "source": "osp",
+            "source": "ldp",
             "section": "growth",
             "default_view": "yoy",
             "unit": "EUR million, chain-linked volumes",
             "title": "Gross fixed capital formation, real",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": null,
             "source_ref": "S7R208_M2110107_2"
         },
         {
             "geo": "LT",
             "last_date": "2026-07-01",
             "first_date": "1995-01-01",
-            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S7R208",
+            "source_url": "https://dataportal.gov.lt/en/datasets/sd005215",
             "geo_name": "Lithuania",
             "id": "exports_real.LT",
             "notes": "Statistics Lithuania, seasonally and calendar adjusted.",
             "latest": {
                 "pop": {
-                    "change": -6.897873,
+                    "change": -6.89802,
                     "date": "2026-07-01",
-                    "value": -3.170429,
+                    "value": -3.170479,
                     "context": {
                         "extreme": "lowest since 2023 Q3",
                         "avg10": 1.7
                     }
                 },
                 "yoy": {
-                    "change": -3.81559,
+                    "change": -3.815814,
                     "date": "2026-07-01",
-                    "value": 5.318136,
+                    "value": 5.317777,
                     "context": {
                         "extreme": null,
                         "avg10": 6.9
                     }
                 },
                 "level": {
-                    "change": -446.59,
+                    "change": -446.6,
                     "date": "2026-07-01",
                     "value": 13639.6,
                     "context": null
@@ -689,46 +689,46 @@
                     "unit": "EUR million, chain-linked volumes"
                 }
             ],
-            "source": "osp",
+            "source": "ldp",
             "section": "growth",
             "default_view": "yoy",
             "unit": "EUR million, chain-linked volumes",
             "title": "Exports of goods and services, real",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": null,
             "source_ref": "S7R208_M2110107_2"
         },
         {
             "geo": "LT",
             "last_date": "2026-07-01",
             "first_date": "1995-01-01",
-            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S7R208",
+            "source_url": "https://dataportal.gov.lt/en/datasets/sd005215",
             "geo_name": "Lithuania",
             "id": "imports_real.LT",
             "notes": "Statistics Lithuania, seasonally and calendar adjusted.",
             "latest": {
                 "pop": {
-                    "change": -9.919812,
+                    "change": -9.91962,
                     "date": "2026-07-01",
-                    "value": -4.147606,
+                    "value": -4.147707,
                     "context": {
                         "extreme": "lowest since 2023 Q1",
                         "avg10": 1.6
                     }
                 },
                 "yoy": {
-                    "change": -7.218459,
+                    "change": -7.218599,
                     "date": "2026-07-01",
-                    "value": 6.487741,
+                    "value": 6.487541,
                     "context": {
                         "extreme": null,
                         "avg10": 6.4
                     }
                 },
                 "level": {
-                    "change": -578.78,
+                    "change": -578.8,
                     "date": "2026-07-01",
-                    "value": 13375.92,
+                    "value": 13375.9,
                     "context": null
                 }
             },
@@ -755,46 +755,46 @@
                     "unit": "EUR million, chain-linked volumes"
                 }
             ],
-            "source": "osp",
+            "source": "ldp",
             "section": "growth",
             "default_view": "yoy",
             "unit": "EUR million, chain-linked volumes",
             "title": "Imports of goods and services, real",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": null,
             "source_ref": "S7R208_M2110107_2"
         },
         {
             "geo": "LT",
             "last_date": "2026-07-01",
             "first_date": "1995-01-01",
-            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S7R203",
+            "source_url": "https://dataportal.gov.lt/en/datasets/sd005197",
             "geo_name": "Lithuania",
             "id": "gdp_real_osp.LT",
             "notes": "Statistics Lithuania, seasonally and calendar adjusted. Same concept as Real GDP (Eurostat), but available on Statistics Lithuania's release day.",
             "latest": {
                 "pop": {
-                    "change": -2.269322,
+                    "change": -2.269784,
                     "date": "2026-07-01",
-                    "value": -0.8288803,
+                    "value": -0.8290552,
                     "context": {
                         "extreme": "lowest since 2022 Q4",
                         "avg10": 0.8
                     }
                 },
                 "yoy": {
-                    "change": -1.523936,
+                    "change": -1.524594,
                     "date": "2026-07-01",
-                    "value": 2.415159,
+                    "value": 2.414765,
                     "context": {
                         "extreme": "lowest since 2024 Q3",
                         "avg10": 3.4
                     }
                 },
                 "level": {
-                    "change": -134.17,
+                    "change": -134.2,
                     "date": "2026-07-01",
-                    "value": 16052.92,
+                    "value": 16052.9,
                     "context": null
                 }
             },
@@ -821,37 +821,37 @@
                     "unit": "EUR million, chain-linked volumes"
                 }
             ],
-            "source": "osp",
+            "source": "ldp",
             "section": "growth",
             "default_view": "pop",
             "unit": "EUR million, chain-linked volumes",
             "title": "Real GDP (Statistics Lithuania)",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": null,
             "source_ref": "S7R203_M2110101_1"
         },
         {
             "geo": "LT",
             "last_date": "2026-07-01",
             "first_date": "1995-01-01",
-            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S7R192",
+            "source_url": "https://dataportal.gov.lt/en/datasets/sd005175",
             "geo_name": "Lithuania",
             "id": "gdp_cp_osp.LT",
             "notes": "",
             "latest": {
                 "yoy": {
-                    "change": 0.094543,
+                    "change": 0.094298,
                     "date": "2026-07-01",
-                    "value": 9.647681,
+                    "value": 9.647589,
                     "context": {
                         "extreme": null,
                         "avg10": 9.1
                     }
                 },
                 "level": {
-                    "change": 420.19,
+                    "change": 420.2,
                     "date": "2026-07-01",
-                    "value": 23512.48,
+                    "value": 23512.5,
                     "context": null
                 }
             },
@@ -873,37 +873,37 @@
                     "unit": "EUR million, current prices"
                 }
             ],
-            "source": "osp",
+            "source": "ldp",
             "section": "growth",
             "default_view": "yoy",
             "unit": "EUR million, current prices",
             "title": "Nominal GDP (Statistics Lithuania)",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": null,
             "source_ref": "S7R192_M2110107_1"
         },
         {
             "geo": "LT",
             "last_date": "2026-07-01",
             "first_date": "1995-01-01",
-            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S7R192",
+            "source_url": "https://dataportal.gov.lt/en/datasets/sd005175",
             "geo_name": "Lithuania",
             "id": "consumption_cp.LT",
             "notes": "",
             "latest": {
                 "yoy": {
-                    "change": -1.496313,
+                    "change": -1.496437,
                     "date": "2026-07-01",
-                    "value": 8.832647,
+                    "value": 8.833043,
                     "context": {
                         "extreme": null,
                         "avg10": 7.8
                     }
                 },
                 "level": {
-                    "change": -4.53,
+                    "change": -4.5,
                     "date": "2026-07-01",
-                    "value": 12515.75,
+                    "value": 12515.8,
                     "context": null
                 }
             },
@@ -925,37 +925,37 @@
                     "unit": "EUR million, current prices"
                 }
             ],
-            "source": "osp",
+            "source": "ldp",
             "section": "growth",
             "default_view": "yoy",
             "unit": "EUR million, current prices",
             "title": "Household consumption, current prices",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": null,
             "source_ref": "S7R192_M2110107_1"
         },
         {
             "geo": "LT",
             "last_date": "2026-07-01",
             "first_date": "1995-01-01",
-            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S7R192",
+            "source_url": "https://dataportal.gov.lt/en/datasets/sd005175",
             "geo_name": "Lithuania",
             "id": "government_cp.LT",
             "notes": "",
             "latest": {
                 "yoy": {
-                    "change": 0.40731,
+                    "change": 0.40608,
                     "date": "2026-07-01",
-                    "value": 10.92937,
+                    "value": 10.92859,
                     "context": {
                         "extreme": null,
                         "avg10": 10.7
                     }
                 },
                 "level": {
-                    "change": 145.44,
+                    "change": 145.4,
                     "date": "2026-07-01",
-                    "value": 4727.025,
+                    "value": 4727,
                     "context": null
                 }
             },
@@ -977,37 +977,37 @@
                     "unit": "EUR million, current prices"
                 }
             ],
-            "source": "osp",
+            "source": "ldp",
             "section": "growth",
             "default_view": "yoy",
             "unit": "EUR million, current prices",
             "title": "Government consumption, current prices",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": null,
             "source_ref": "S7R192_M2110107_1"
         },
         {
             "geo": "LT",
             "last_date": "2026-07-01",
             "first_date": "1995-01-01",
-            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S7R192",
+            "source_url": "https://dataportal.gov.lt/en/datasets/sd005175",
             "geo_name": "Lithuania",
             "id": "investment_cp.LT",
             "notes": "",
             "latest": {
                 "yoy": {
-                    "change": -4.094244,
+                    "change": -4.092979,
                     "date": "2026-07-01",
-                    "value": 3.81931,
+                    "value": 3.820186,
                     "context": {
                         "extreme": null,
                         "avg10": 10.1
                     }
                 },
                 "level": {
-                    "change": -72.069,
+                    "change": -72,
                     "date": "2026-07-01",
-                    "value": 4859.174,
+                    "value": 4859.2,
                     "context": null
                 }
             },
@@ -1029,37 +1029,37 @@
                     "unit": "EUR million, current prices"
                 }
             ],
-            "source": "osp",
+            "source": "ldp",
             "section": "growth",
             "default_view": "yoy",
             "unit": "EUR million, current prices",
             "title": "Gross fixed capital formation, current prices",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": null,
             "source_ref": "S7R192_M2110107_1"
         },
         {
             "geo": "LT",
             "last_date": "2026-07-01",
             "first_date": "1995-01-01",
-            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S7R192",
+            "source_url": "https://dataportal.gov.lt/en/datasets/sd005175",
             "geo_name": "Lithuania",
             "id": "exports_cp.LT",
             "notes": "",
             "latest": {
                 "yoy": {
-                    "change": -2.14337,
+                    "change": -2.14355,
                     "date": "2026-07-01",
-                    "value": 15.1694,
+                    "value": 15.16919,
                     "context": {
                         "extreme": null,
                         "avg10": 10.6
                     }
                 },
                 "level": {
-                    "change": -110.26,
+                    "change": -110.3,
                     "date": "2026-07-01",
-                    "value": 17378.81,
+                    "value": 17378.8,
                     "context": null
                 }
             },
@@ -1081,37 +1081,37 @@
                     "unit": "EUR million, current prices"
                 }
             ],
-            "source": "osp",
+            "source": "ldp",
             "section": "growth",
             "default_view": "yoy",
             "unit": "EUR million, current prices",
             "title": "Exports, current prices",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": null,
             "source_ref": "S7R192_M2110107_1"
         },
         {
             "geo": "LT",
             "last_date": "2026-07-01",
             "first_date": "1995-01-01",
-            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S7R192",
+            "source_url": "https://dataportal.gov.lt/en/datasets/sd005175",
             "geo_name": "Lithuania",
             "id": "imports_cp.LT",
             "notes": "",
             "latest": {
                 "yoy": {
-                    "change": -7.05069,
+                    "change": -7.05007,
                     "date": "2026-07-01",
-                    "value": 14.04913,
+                    "value": 14.04905,
                     "context": {
                         "extreme": null,
                         "avg10": 10.9
                     }
                 },
                 "level": {
-                    "change": -766.97,
+                    "change": -766.9,
                     "date": "2026-07-01",
-                    "value": 16467.18,
+                    "value": 16467.2,
                     "context": null
                 }
             },
@@ -1133,13 +1133,13 @@
                     "unit": "EUR million, current prices"
                 }
             ],
-            "source": "osp",
+            "source": "ldp",
             "section": "growth",
             "default_view": "yoy",
             "unit": "EUR million, current prices",
             "title": "Imports, current prices",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": null,
             "source_ref": "S7R192_M2110107_1"
         },
         {
@@ -2255,42 +2255,42 @@
             "notes": "Seasonally and calendar adjusted. Lithuania: Statistics Lithuania, which publishes about a week before Eurostat; the figures are the same once Eurostat has them. Other countries: Eurostat. The latest quarter is often the flash estimate (GDP only, no components).",
             "latest": {
                 "level": {
-                    "change": -134.17,
+                    "change": -134.2,
                     "date": "2026-07-01",
-                    "value": 16052.92,
+                    "value": 16052.9,
                     "context": null
                 },
                 "pop": {
-                    "change": -2.269322,
+                    "change": -2.269784,
                     "date": "2026-07-01",
-                    "value": -0.8288803,
+                    "value": -0.8290552,
                     "context": {
                         "extreme": "lowest since 2022 Q4",
                         "avg10": 0.8
                     }
                 },
                 "yoy": {
-                    "change": -1.523936,
+                    "change": -1.524594,
                     "date": "2026-07-01",
-                    "value": 2.415159,
+                    "value": 2.414765,
                     "context": {
                         "extreme": "lowest since 2024 Q3",
                         "avg10": 3.4
                     }
                 },
                 "pop_ann": {
-                    "change": -9.161987,
+                    "change": -9.163866,
                     "date": "2026-07-01",
-                    "value": -3.274526,
+                    "value": -3.275208,
                     "context": {
                         "extreme": "lowest since 2022 Q4",
                         "avg10": 3.4
                     }
                 },
                 "index:2019": {
-                    "change": -1.0021,
+                    "change": -1.0023,
                     "date": "2026-07-01",
-                    "value": 119.8921,
+                    "value": 119.8919,
                     "context": null
                 }
             },
@@ -2333,7 +2333,7 @@
             "unit": "EUR million, chain-linked volumes",
             "title": "Real GDP",
             "source_name": "Statistics Lithuania; Eurostat",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": null,
             "source_ref": "extend(gdp_real_osp.LT, gdp_real_estat.LT)"
         },
         {
@@ -2346,9 +2346,9 @@
             "notes": "",
             "latest": {
                 "level": {
-                    "change": -2.269322,
+                    "change": -2.269784,
                     "date": "2026-07-01",
-                    "value": -0.8288803,
+                    "value": -0.8290552,
                     "context": {
                         "extreme": "lowest since 2022 Q4",
                         "avg10": 0.8
@@ -2374,7 +2374,7 @@
             "unit": "% q/q",
             "title": "GDP growth",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": null,
             "source_ref": "contrib(gdp_real_osp.LT, gdp_cp_osp.LT, gdp_cp_osp.LT)"
         },
         {
@@ -2387,9 +2387,9 @@
             "notes": "",
             "latest": {
                 "level": {
-                    "change": -1.363056,
+                    "change": -1.363263,
                     "date": "2026-07-01",
-                    "value": -0.357914,
+                    "value": -0.3579691,
                     "context": {
                         "extreme": "lowest since 2024 Q2",
                         "avg10": 0.3
@@ -2415,7 +2415,7 @@
             "unit": "pp of GDP growth, q/q",
             "title": "Household consumption",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": null,
             "source_ref": "contrib(consumption_real.LT, consumption_cp.LT, gdp_cp_osp.LT)"
         },
         {
@@ -2428,9 +2428,9 @@
             "notes": "",
             "latest": {
                 "level": {
-                    "change": -0.09409082,
+                    "change": -0.09361892,
                     "date": "2026-07-01",
-                    "value": -0.07701946,
+                    "value": -0.07688317,
                     "context": {
                         "extreme": null,
                         "avg10": 0
@@ -2456,7 +2456,7 @@
             "unit": "pp of GDP growth, q/q",
             "title": "Government consumption",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": null,
             "source_ref": "contrib(government_real.LT, government_cp.LT, gdp_cp_osp.LT)"
         },
         {
@@ -2469,9 +2469,9 @@
             "notes": "",
             "latest": {
                 "level": {
-                    "change": -3.00805,
+                    "change": -3.007535,
                     "date": "2026-07-01",
-                    "value": -1.107151,
+                    "value": -1.106932,
                     "context": {
                         "extreme": null,
                         "avg10": 0.3
@@ -2497,7 +2497,7 @@
             "unit": "pp of GDP growth, q/q",
             "title": "Fixed investment",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": null,
             "source_ref": "contrib(investment_real.LT, investment_cp.LT, gdp_cp_osp.LT)"
         },
         {
@@ -2510,9 +2510,9 @@
             "notes": "",
             "latest": {
                 "level": {
-                    "change": -5.133634,
+                    "change": -5.133742,
                     "date": "2026-07-01",
-                    "value": -2.401142,
+                    "value": -2.401182,
                     "context": {
                         "extreme": "lowest since 2023 Q3",
                         "avg10": 1.2
@@ -2538,7 +2538,7 @@
             "unit": "pp of GDP growth, q/q",
             "title": "Exports",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": null,
             "source_ref": "contrib(exports_real.LT, exports_cp.LT, gdp_cp_osp.LT)"
         },
         {
@@ -2551,9 +2551,9 @@
             "notes": "",
             "latest": {
                 "level": {
-                    "change": -7.118593,
+                    "change": -7.118436,
                     "date": "2026-07-01",
-                    "value": -3.095426,
+                    "value": -3.09549,
                     "context": {
                         "extreme": "lowest since 2023 Q1",
                         "avg10": 1
@@ -2579,7 +2579,7 @@
             "unit": "pp of GDP growth, q/q",
             "title": "Imports",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": null,
             "source_ref": "contrib(imports_real.LT, imports_cp.LT, gdp_cp_osp.LT)"
         },
         {
@@ -2592,9 +2592,9 @@
             "notes": "",
             "latest": {
                 "level": {
-                    "change": 1.984959,
+                    "change": 1.984693,
                     "date": "2026-07-01",
-                    "value": 0.6942841,
+                    "value": 0.6943079,
                     "context": {
                         "extreme": null,
                         "avg10": 0.2
@@ -2620,7 +2620,7 @@
             "unit": "pp of GDP growth, q/q",
             "title": "Net exports",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": null,
             "source_ref": "diff(gdp_contrib_x.LT, gdp_contrib_m.LT)"
         },
         {
@@ -2633,9 +2633,9 @@
             "notes": "Changes in inventories and valuables, including the statistical discrepancy (residual).",
             "latest": {
                 "level": {
-                    "change": 0.2109151,
+                    "change": 0.2099395,
                     "date": "2026-07-01",
-                    "value": 0.01892009,
+                    "value": 0.01842156,
                     "context": {
                         "extreme": null,
                         "avg10": 0
@@ -2661,7 +2661,7 @@
             "unit": "pp of GDP growth, q/q",
             "title": "Inventories",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-12-01",
+            "dataset_updated": null,
             "source_ref": "residual(gdp_contrib_total.LT, gdp_contrib_hh.LT, gdp_contrib_gov.LT, gdp_contrib_inv.LT, gdp_contrib_nx.LT)"
         },
         {
@@ -3598,7 +3598,7 @@
             "unit": "ratio",
             "title": "House prices relative to wages",
             "source_name": "Eurostat; Statistics Lithuania",
-            "dataset_updated": "2026-10-01",
+            "dataset_updated": null,
             "source_ref": "ratio(house_prices.LT, wages.LT)"
         },
         {
@@ -6275,7 +6275,7 @@
             "geo": "LT",
             "last_date": "2026-11-01",
             "first_date": "2019-12-01",
-            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S10R022",
+            "source_url": "https://dataportal.gov.lt/en/datasets/sd000025",
             "geo_name": "Lithuania",
             "id": "vacancies_m.LT",
             "notes": "Statistics Lithuania experimental statistics, all activities (NACE Rev. 2.1), not seasonally adjusted. Monthly and more recent than the quarterly survey, but a different measure: its quarterly averages ran about 2-3% above the survey's unadjusted counts in 2026.",
@@ -6325,20 +6325,20 @@
                     "unit": "%"
                 }
             ],
-            "source": "osp",
+            "source": "ldp",
             "section": "labour",
             "default_view": "ma:3",
             "unit": "vacancies",
             "title": "Job vacancies, monthly (experimental)",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-12-21",
+            "dataset_updated": null,
             "source_ref": "S10R022_M3060216_2"
         },
         {
             "geo": "LT",
             "last_date": "2026-07-01",
             "first_date": "2011-01-01",
-            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S3R0050",
+            "source_url": "https://dataportal.gov.lt/en/datasets/sd000351",
             "geo_name": "Lithuania",
             "id": "wages.LT",
             "notes": "Statistics Lithuania, whole economy including sole proprietorships, both sexes, gross. Break in 2019 Q1: the tax reform moved employer social contributions to employees and raised gross wages by a factor of 1.289, so y/y growth during 2019 compares two definitions and is not shown.",
@@ -6377,20 +6377,20 @@
                     "unit": "EUR per month"
                 }
             ],
-            "source": "osp",
+            "source": "ldp",
             "section": "labour",
             "default_view": "yoy",
             "unit": "EUR per month",
             "title": "Average gross monthly earnings",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-12-08",
+            "dataset_updated": null,
             "source_ref": "S3R0050_M3060322"
         },
         {
             "geo": "LT",
             "last_date": "2026-10-01",
             "first_date": "2022-07-01",
-            "source_url": "https://osp.stat.gov.lt/statistiniu-rodikliu-analize?indicator=S10R026",
+            "source_url": "https://dataportal.gov.lt/en/datasets/sd000030",
             "geo_name": "Lithuania",
             "id": "wages_m.LT",
             "notes": "Statistics Lithuania experimental monthly statistics (from July 2022), whole economy excluding sole proprietorships.",
@@ -6426,13 +6426,13 @@
                     "unit": "EUR per month"
                 }
             ],
-            "source": "osp",
+            "source": "ldp",
             "section": "labour",
             "default_view": "yoy",
             "unit": "EUR per month",
             "title": "Average gross monthly earnings (monthly, experimental)",
             "source_name": "Statistics Lithuania",
-            "dataset_updated": "2026-12-15",
+            "dataset_updated": null,
             "source_ref": "S10R026_M3060315_3"
         },
         {
@@ -6626,7 +6626,7 @@
             "unit": "EUR per month, 2025 prices",
             "title": "Real average gross earnings",
             "source_name": "Statistics Lithuania; Eurostat",
-            "dataset_updated": "2026-12-08",
+            "dataset_updated": null,
             "source_ref": "ratio(wages.LT, hicp.LT)"
         },
         {
@@ -7357,5 +7357,5 @@
             "source_ref": "diff(gov_yield.EE, gov_yield.DE)"
         }
     ],
-    "generated": "2026-12-22T08:52:04.941"
+    "generated": "2026-12-22T09:16:51.701"
 }

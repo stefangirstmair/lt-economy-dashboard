@@ -174,7 +174,7 @@ export const SECTIONS = [
 ];
 
 // "At a glance" table on the Overview: where each quarter stands in the indicator's own history since 2005.
-// `reversed`: a low value means a hot economy (unemployment).
+// `reversed`: a low value means a strong economy (unemployment).
 export const HEATMAP = [
   { group: "Activity" },
   { id: "gdp_real.LT", view: "yoy", label: "Real GDP, y/y" },
