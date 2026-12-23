@@ -1,5 +1,5 @@
 {
-    "today": "2026-12-22",
+    "today": "2026-12-23",
     "geo_names": {
         "EA21": "Euro area",
         "LT": "Lithuania",
@@ -131,7 +131,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -222,7 +222,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -313,7 +313,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -379,7 +379,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP (Eurostat)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -431,7 +431,7 @@
             "unit": "EUR million, current prices",
             "title": "Nominal GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -1370,7 +1370,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-22",
+            "dataset_updated": "2026-12-23",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -1447,7 +1447,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-22",
+            "dataset_updated": "2026-12-23",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -1955,7 +1955,7 @@
             "unit": "% of EU average",
             "title": "GDP per person relative to the EU",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "nama_10_pc"
         },
         {
@@ -1996,7 +1996,7 @@
             "unit": "% of EU average",
             "title": "GDP per person relative to the EU",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "nama_10_pc"
         },
         {
@@ -2037,7 +2037,7 @@
             "unit": "% of EU average",
             "title": "GDP per person relative to the EU",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "nama_10_pc"
         },
         {
@@ -2078,7 +2078,7 @@
             "unit": "% of EU average",
             "title": "GDP per person relative to the EU",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "nama_10_pc"
         },
         {
@@ -4538,7 +4538,7 @@
             "unit": "index, 2020 = 100",
             "title": "GDP deflator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -4590,7 +4590,7 @@
             "unit": "index, 2020 = 100",
             "title": "GDP deflator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -7357,5 +7357,5 @@
             "source_ref": "diff(gov_yield.EE, gov_yield.DE)"
         }
     ],
-    "generated": "2026-12-22T14:36:45.985"
+    "generated": "2026-12-23T10:36:51.186"
 }
