@@ -1,5 +1,5 @@
 {
-    "today": "2026-12-24",
+    "today": "2026-12-25",
     "geo_names": {
         "EA21": "Euro area",
         "LT": "Lithuania",
@@ -7357,5 +7357,5 @@
             "source_ref": "diff(gov_yield.EE, gov_yield.DE)"
         }
     ],
-    "generated": "2026-12-24T10:32:55.089"
+    "generated": "2026-12-25T10:32:32.953"
 }
