@@ -82,6 +82,9 @@ a:hover { color: var(--brand-dark); }
   border-radius: var(--radius); padding: 5px 12px; font: 500 13px var(--font-body); cursor: pointer;
 }
 .theme-toggle:hover { background: rgba(255,255,255,.12); }
+.header-tools { display: flex; gap: 8px; }
+a.lang-switch { text-decoration: none; }
+a.lang-switch:hover { color: var(--header-text); }
 
 .site-nav {
   position: sticky; top: 0; z-index: 20; background: var(--surface);

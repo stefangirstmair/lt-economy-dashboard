@@ -23,23 +23,33 @@
     "warnings": [
         {
             "message": "latest observation is 2025 Q4",
-            "id": "jvr.LT"
+            "id": "jvr.LT",
+            "code": "old",
+            "date": "2025-10-01"
         },
         {
             "message": "latest observation is 2025 Q4",
-            "id": "jvr.LV"
+            "id": "jvr.LV",
+            "code": "old",
+            "date": "2025-10-01"
         },
         {
             "message": "latest observation is 2025 Q4",
-            "id": "jvr.EE"
+            "id": "jvr.EE",
+            "code": "old",
+            "date": "2025-10-01"
         },
         {
             "message": "latest observation is 2025 Q4",
-            "id": "vacancies.LT"
+            "id": "vacancies.LT",
+            "code": "old",
+            "date": "2025-10-01"
         },
         {
             "message": "latest observation is 2025 Q4",
-            "id": "vu_ratio.LT"
+            "id": "vu_ratio.LT",
+            "code": "old",
+            "date": "2025-10-01"
         }
     ],
     "series": [
@@ -64,7 +74,10 @@
                     "value": 0.3913897,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.4
+                        "begin": null,
+                        "avg10": 0.4,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "yoy": {
@@ -73,7 +86,10 @@
                     "value": 1.286082,
                     "context": {
                         "extreme": null,
-                        "avg10": 1.5
+                        "begin": null,
+                        "avg10": 1.5,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "pop_ann": {
@@ -82,7 +98,10 @@
                     "value": 1.574774,
                     "context": {
                         "extreme": null,
-                        "avg10": 2
+                        "begin": null,
+                        "avg10": 2,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "index:2019": {
@@ -155,7 +174,10 @@
                     "value": 0.4691325,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.5
+                        "begin": null,
+                        "avg10": 0.5,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "yoy": {
@@ -164,7 +186,10 @@
                     "value": 2.618807,
                     "context": {
                         "extreme": null,
-                        "avg10": 1.8
+                        "begin": null,
+                        "avg10": 1.8,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "pop_ann": {
@@ -173,7 +198,10 @@
                     "value": 1.889777,
                     "context": {
                         "extreme": null,
-                        "avg10": 2.3
+                        "begin": null,
+                        "avg10": 2.3,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "index:2019": {
@@ -246,7 +274,10 @@
                     "value": 0.9492884,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.5
+                        "begin": null,
+                        "avg10": 0.5,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "yoy": {
@@ -255,7 +286,10 @@
                     "value": 2.874146,
                     "context": {
                         "extreme": "highest since 2022 Q1",
-                        "avg10": 2
+                        "begin": null,
+                        "avg10": 2,
+                        "high": true,
+                        "since": "2022-01-01"
                     }
                 },
                 "pop_ann": {
@@ -264,7 +298,10 @@
                     "value": 3.851565,
                     "context": {
                         "extreme": null,
-                        "avg10": 2.2
+                        "begin": null,
+                        "avg10": 2.2,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "index:2019": {
@@ -331,7 +368,10 @@
                     "value": -0.8290176,
                     "context": {
                         "extreme": "lowest since 2022 Q4",
-                        "avg10": 0.8
+                        "begin": null,
+                        "avg10": 0.8,
+                        "high": false,
+                        "since": "2022-10-01"
                     }
                 },
                 "yoy": {
@@ -340,7 +380,10 @@
                     "value": 2.415123,
                     "context": {
                         "extreme": "lowest since 2024 Q3",
-                        "avg10": 3.4
+                        "begin": null,
+                        "avg10": 3.4,
+                        "high": false,
+                        "since": "2024-07-01"
                     }
                 },
                 "level": {
@@ -397,7 +440,10 @@
                     "value": 9.647589,
                     "context": {
                         "extreme": null,
-                        "avg10": 9.1
+                        "begin": null,
+                        "avg10": 9.1,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -449,7 +495,10 @@
                     "value": -0.6602342,
                     "context": {
                         "extreme": "lowest since 2024 Q2",
-                        "avg10": 0.7
+                        "begin": null,
+                        "avg10": 0.7,
+                        "high": false,
+                        "since": "2024-04-01"
                     }
                 },
                 "yoy": {
@@ -458,7 +507,10 @@
                     "value": 2.881706,
                     "context": {
                         "extreme": null,
-                        "avg10": 2.7
+                        "begin": null,
+                        "avg10": 2.7,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -515,7 +567,10 @@
                     "value": -0.3875085,
                     "context": {
                         "extreme": "lowest since 2023 Q1",
-                        "avg10": 0.1
+                        "begin": null,
+                        "avg10": 0.1,
+                        "high": false,
+                        "since": "2023-01-01"
                     }
                 },
                 "yoy": {
@@ -524,7 +579,10 @@
                     "value": -0.0495559,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.4
+                        "begin": null,
+                        "avg10": 0.4,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -581,7 +639,10 @@
                     "value": -5.18365,
                     "context": {
                         "extreme": "lowest since 2020 Q2",
-                        "avg10": 1.5
+                        "begin": null,
+                        "avg10": 1.5,
+                        "high": false,
+                        "since": "2020-04-01"
                     }
                 },
                 "yoy": {
@@ -590,7 +651,10 @@
                     "value": 1.97379,
                     "context": {
                         "extreme": null,
-                        "avg10": 6.1
+                        "begin": null,
+                        "avg10": 6.1,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -647,7 +711,10 @@
                     "value": -3.170479,
                     "context": {
                         "extreme": "lowest since 2023 Q3",
-                        "avg10": 1.7
+                        "begin": null,
+                        "avg10": 1.7,
+                        "high": false,
+                        "since": "2023-07-01"
                     }
                 },
                 "yoy": {
@@ -656,7 +723,10 @@
                     "value": 5.317777,
                     "context": {
                         "extreme": null,
-                        "avg10": 6.9
+                        "begin": null,
+                        "avg10": 6.9,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -713,7 +783,10 @@
                     "value": -4.147707,
                     "context": {
                         "extreme": "lowest since 2023 Q1",
-                        "avg10": 1.6
+                        "begin": null,
+                        "avg10": 1.6,
+                        "high": false,
+                        "since": "2023-01-01"
                     }
                 },
                 "yoy": {
@@ -722,7 +795,10 @@
                     "value": 6.487541,
                     "context": {
                         "extreme": null,
-                        "avg10": 6.4
+                        "begin": null,
+                        "avg10": 6.4,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -779,7 +855,10 @@
                     "value": -0.8290552,
                     "context": {
                         "extreme": "lowest since 2022 Q4",
-                        "avg10": 0.8
+                        "begin": null,
+                        "avg10": 0.8,
+                        "high": false,
+                        "since": "2022-10-01"
                     }
                 },
                 "yoy": {
@@ -788,7 +867,10 @@
                     "value": 2.414765,
                     "context": {
                         "extreme": "lowest since 2024 Q3",
-                        "avg10": 3.4
+                        "begin": null,
+                        "avg10": 3.4,
+                        "high": false,
+                        "since": "2024-07-01"
                     }
                 },
                 "level": {
@@ -845,7 +927,10 @@
                     "value": 9.647589,
                     "context": {
                         "extreme": null,
-                        "avg10": 9.1
+                        "begin": null,
+                        "avg10": 9.1,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -897,7 +982,10 @@
                     "value": 8.833043,
                     "context": {
                         "extreme": null,
-                        "avg10": 7.8
+                        "begin": null,
+                        "avg10": 7.8,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -949,7 +1037,10 @@
                     "value": 10.92859,
                     "context": {
                         "extreme": null,
-                        "avg10": 10.7
+                        "begin": null,
+                        "avg10": 10.7,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -1001,7 +1092,10 @@
                     "value": 3.820186,
                     "context": {
                         "extreme": null,
-                        "avg10": 10.1
+                        "begin": null,
+                        "avg10": 10.1,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -1053,7 +1147,10 @@
                     "value": 15.16919,
                     "context": {
                         "extreme": null,
-                        "avg10": 10.6
+                        "begin": null,
+                        "avg10": 10.6,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -1105,7 +1202,10 @@
                     "value": 14.04905,
                     "context": {
                         "extreme": null,
-                        "avg10": 10.9
+                        "begin": null,
+                        "avg10": 10.9,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -1157,7 +1257,10 @@
                     "value": 7.461385,
                     "context": {
                         "extreme": null,
-                        "avg10": 4.9
+                        "begin": null,
+                        "avg10": 4.9,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "yoy": {
@@ -1166,7 +1269,10 @@
                     "value": 10.63218,
                     "context": {
                         "extreme": "highest since Aug 2022",
-                        "avg10": 4.9
+                        "begin": null,
+                        "avg10": 4.9,
+                        "high": true,
+                        "since": "2022-08-01"
                     }
                 },
                 "level": {
@@ -1234,7 +1340,10 @@
                     "value": -0.7786522,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.4
+                        "begin": null,
+                        "avg10": 0.4,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "yoy": {
@@ -1243,7 +1352,10 @@
                     "value": -0.4069176,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.4
+                        "begin": null,
+                        "avg10": 0.4,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -1311,7 +1423,10 @@
                     "value": 4.801386,
                     "context": {
                         "extreme": null,
-                        "avg10": 4.7
+                        "begin": null,
+                        "avg10": 4.7,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "yoy": {
@@ -1320,7 +1435,10 @@
                     "value": 4.56621,
                     "context": {
                         "extreme": null,
-                        "avg10": 4.6
+                        "begin": null,
+                        "avg10": 4.6,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -1388,7 +1506,10 @@
                     "value": 0.579932,
                     "context": {
                         "extreme": "lowest since Jul 2024",
-                        "avg10": 1.6
+                        "begin": null,
+                        "avg10": 1.6,
+                        "high": false,
+                        "since": "2024-07-01"
                     }
                 },
                 "yoy": {
@@ -1397,7 +1518,10 @@
                     "value": 0.2884615,
                     "context": {
                         "extreme": null,
-                        "avg10": 1.6
+                        "begin": null,
+                        "avg10": 1.6,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -1465,7 +1589,10 @@
                     "value": 103.6,
                     "context": {
                         "extreme": null,
-                        "avg10": 102.9
+                        "begin": null,
+                        "avg10": 102.9,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -1474,7 +1601,10 @@
                     "value": 103.8,
                     "context": {
                         "extreme": null,
-                        "avg10": 102.9
+                        "begin": null,
+                        "avg10": 102.9,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -1520,7 +1650,10 @@
                     "value": 96.5,
                     "context": {
                         "extreme": null,
-                        "avg10": 101.6
+                        "begin": null,
+                        "avg10": 101.6,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -1529,7 +1662,10 @@
                     "value": 95.8,
                     "context": {
                         "extreme": null,
-                        "avg10": 101.5
+                        "begin": null,
+                        "avg10": 101.5,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -1575,7 +1711,10 @@
                     "value": 100.2333,
                     "context": {
                         "extreme": null,
-                        "avg10": 98.8
+                        "begin": null,
+                        "avg10": 98.8,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -1584,7 +1723,10 @@
                     "value": 100.8,
                     "context": {
                         "extreme": null,
-                        "avg10": 98.8
+                        "begin": null,
+                        "avg10": 98.8,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -1630,7 +1772,10 @@
                     "value": 95.66667,
                     "context": {
                         "extreme": null,
-                        "avg10": 95.8
+                        "begin": null,
+                        "avg10": 95.8,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -1639,7 +1784,10 @@
                     "value": 95.5,
                     "context": {
                         "extreme": null,
-                        "avg10": 95.8
+                        "begin": null,
+                        "avg10": 95.8,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -1685,7 +1833,10 @@
                     "value": -1.4,
                     "context": {
                         "extreme": null,
-                        "avg10": -0.8
+                        "begin": null,
+                        "avg10": -0.8,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -1726,7 +1877,10 @@
                     "value": -16.9,
                     "context": {
                         "extreme": null,
-                        "avg10": -11
+                        "begin": null,
+                        "avg10": -11,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -1767,7 +1921,10 @@
                     "value": -0.825,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.2
+                        "begin": null,
+                        "avg10": 0.2,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -1776,7 +1933,10 @@
                     "value": -4.7,
                     "context": {
                         "extreme": "lowest since 2022 Q4",
-                        "avg10": 0.2
+                        "begin": null,
+                        "avg10": 0.2,
+                        "high": false,
+                        "since": "2022-10-01"
                     }
                 }
             },
@@ -1822,7 +1982,10 @@
                     "value": -5.025,
                     "context": {
                         "extreme": null,
-                        "avg10": -2.5
+                        "begin": null,
+                        "avg10": -2.5,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -1831,7 +1994,10 @@
                     "value": -7.5,
                     "context": {
                         "extreme": "lowest since 2023 Q1",
-                        "avg10": -2.7
+                        "begin": null,
+                        "avg10": -2.7,
+                        "high": false,
+                        "since": "2023-01-01"
                     }
                 }
             },
@@ -1877,7 +2043,10 @@
                     "value": -0.3,
                     "context": {
                         "extreme": null,
-                        "avg10": -0.7
+                        "begin": null,
+                        "avg10": -0.7,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -1886,7 +2055,10 @@
                     "value": -2.6,
                     "context": {
                         "extreme": null,
-                        "avg10": -0.8
+                        "begin": null,
+                        "avg10": -0.8,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -1932,7 +2104,10 @@
                     "value": 87.5,
                     "context": {
                         "extreme": null,
-                        "avg10": 84
+                        "begin": null,
+                        "avg10": 84,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -1973,7 +2148,10 @@
                     "value": 103.2,
                     "context": {
                         "extreme": "lowest since the series began in 1995",
-                        "avg10": 104.3
+                        "begin": 1995,
+                        "avg10": 104.3,
+                        "high": false,
+                        "since": null
                     }
                 }
             },
@@ -2014,7 +2192,10 @@
                     "value": 71.1,
                     "context": {
                         "extreme": "highest since the series began in 1995",
-                        "avg10": 67.6
+                        "begin": 1995,
+                        "avg10": 67.6,
+                        "high": true,
+                        "since": null
                     }
                 }
             },
@@ -2055,7 +2236,10 @@
                     "value": 79.7,
                     "context": {
                         "extreme": null,
-                        "avg10": 81.4
+                        "begin": null,
+                        "avg10": 81.4,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -2096,7 +2280,10 @@
                     "value": 82.4,
                     "context": {
                         "extreme": "highest since the series began in 1995",
-                        "avg10": 69.8
+                        "begin": 1995,
+                        "avg10": 69.8,
+                        "high": true,
+                        "since": null
                     }
                 }
             },
@@ -2137,7 +2324,10 @@
                     "value": 103.6,
                     "context": {
                         "extreme": "lowest since 2008",
-                        "avg10": 104.8
+                        "begin": null,
+                        "avg10": 104.8,
+                        "high": false,
+                        "since": "2008-01-01"
                     }
                 }
             },
@@ -2178,7 +2368,10 @@
                     "value": 80.1,
                     "context": {
                         "extreme": "highest since the series began in 1995",
-                        "avg10": 74.6
+                        "begin": 1995,
+                        "avg10": 74.6,
+                        "high": true,
+                        "since": null
                     }
                 }
             },
@@ -2219,7 +2412,10 @@
                     "value": 95.4,
                     "context": {
                         "extreme": null,
-                        "avg10": 86.5
+                        "begin": null,
+                        "avg10": 86.5,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -2266,7 +2462,10 @@
                     "value": -0.8290552,
                     "context": {
                         "extreme": "lowest since 2022 Q4",
-                        "avg10": 0.8
+                        "begin": null,
+                        "avg10": 0.8,
+                        "high": false,
+                        "since": "2022-10-01"
                     }
                 },
                 "yoy": {
@@ -2275,7 +2474,10 @@
                     "value": 2.414765,
                     "context": {
                         "extreme": "lowest since 2024 Q3",
-                        "avg10": 3.4
+                        "begin": null,
+                        "avg10": 3.4,
+                        "high": false,
+                        "since": "2024-07-01"
                     }
                 },
                 "pop_ann": {
@@ -2284,7 +2486,10 @@
                     "value": -3.275208,
                     "context": {
                         "extreme": "lowest since 2022 Q4",
-                        "avg10": 3.4
+                        "begin": null,
+                        "avg10": 3.4,
+                        "high": false,
+                        "since": "2022-10-01"
                     }
                 },
                 "index:2019": {
@@ -2351,7 +2556,10 @@
                     "value": -0.8290552,
                     "context": {
                         "extreme": "lowest since 2022 Q4",
-                        "avg10": 0.8
+                        "begin": null,
+                        "avg10": 0.8,
+                        "high": false,
+                        "since": "2022-10-01"
                     }
                 }
             },
@@ -2392,7 +2600,10 @@
                     "value": -0.3579691,
                     "context": {
                         "extreme": "lowest since 2024 Q2",
-                        "avg10": 0.3
+                        "begin": null,
+                        "avg10": 0.3,
+                        "high": false,
+                        "since": "2024-04-01"
                     }
                 }
             },
@@ -2433,7 +2644,10 @@
                     "value": -0.07688317,
                     "context": {
                         "extreme": null,
-                        "avg10": 0
+                        "begin": null,
+                        "avg10": 0,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -2474,7 +2688,10 @@
                     "value": -1.106932,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.3
+                        "begin": null,
+                        "avg10": 0.3,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -2515,7 +2732,10 @@
                     "value": -2.401182,
                     "context": {
                         "extreme": "lowest since 2023 Q3",
-                        "avg10": 1.2
+                        "begin": null,
+                        "avg10": 1.2,
+                        "high": false,
+                        "since": "2023-07-01"
                     }
                 }
             },
@@ -2556,7 +2776,10 @@
                     "value": -3.09549,
                     "context": {
                         "extreme": "lowest since 2023 Q1",
-                        "avg10": 1
+                        "begin": null,
+                        "avg10": 1,
+                        "high": false,
+                        "since": "2023-01-01"
                     }
                 }
             },
@@ -2597,7 +2820,10 @@
                     "value": 0.6943079,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.2
+                        "begin": null,
+                        "avg10": 0.2,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -2638,7 +2864,10 @@
                     "value": 0.01842156,
                     "context": {
                         "extreme": null,
-                        "avg10": 0
+                        "begin": null,
+                        "avg10": 0,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -2679,7 +2908,10 @@
                     "value": 5.000931,
                     "context": {
                         "extreme": "highest since 2022 Q2",
-                        "avg10": 2.6
+                        "begin": null,
+                        "avg10": 2.6,
+                        "high": true,
+                        "since": "2022-04-01"
                     }
                 },
                 "yoy": {
@@ -2688,7 +2920,10 @@
                     "value": 14.33932,
                     "context": {
                         "extreme": "highest since 2022 Q4",
-                        "avg10": 10.5
+                        "begin": null,
+                        "avg10": 10.5,
+                        "high": true,
+                        "since": "2022-10-01"
                     }
                 },
                 "level": {
@@ -2756,7 +2991,10 @@
                     "value": 1.074324,
                     "context": {
                         "extreme": null,
-                        "avg10": 1.1
+                        "begin": null,
+                        "avg10": 1.1,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "yoy": {
@@ -2765,7 +3003,10 @@
                     "value": 3.9787,
                     "context": {
                         "extreme": null,
-                        "avg10": 4.5
+                        "begin": null,
+                        "avg10": 4.5,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -2833,7 +3074,10 @@
                     "value": 3.935207,
                     "context": {
                         "extreme": null,
-                        "avg10": 1.9
+                        "begin": null,
+                        "avg10": 1.9,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "yoy": {
@@ -2842,7 +3086,10 @@
                     "value": 11.36294,
                     "context": {
                         "extreme": "highest since 2022 Q3",
-                        "avg10": 8.1
+                        "begin": null,
+                        "avg10": 8.1,
+                        "high": true,
+                        "since": "2022-07-01"
                     }
                 },
                 "level": {
@@ -2910,7 +3157,10 @@
                     "value": 3.503185,
                     "context": {
                         "extreme": null,
-                        "avg10": 2.1
+                        "begin": null,
+                        "avg10": 2.1,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "yoy": {
@@ -2919,7 +3169,10 @@
                     "value": 5.800533,
                     "context": {
                         "extreme": null,
-                        "avg10": 8.6
+                        "begin": null,
+                        "avg10": 8.6,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -2987,7 +3240,10 @@
                     "value": 4.37,
                     "context": {
                         "extreme": null,
-                        "avg10": 3.2
+                        "begin": null,
+                        "avg10": 3.2,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -3028,7 +3284,10 @@
                     "value": 3.69,
                     "context": {
                         "extreme": "highest since Aug 2024",
-                        "avg10": 2.4
+                        "begin": null,
+                        "avg10": 2.4,
+                        "high": true,
+                        "since": "2024-08-01"
                     }
                 }
             },
@@ -3069,7 +3328,10 @@
                     "value": 4.6,
                     "context": {
                         "extreme": null,
-                        "avg10": 3.5
+                        "begin": null,
+                        "avg10": 3.5,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -3110,7 +3372,10 @@
                     "value": 4.51,
                     "context": {
                         "extreme": null,
-                        "avg10": 3.4
+                        "begin": null,
+                        "avg10": 3.4,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -3151,7 +3416,10 @@
                     "value": 14.3221,
                     "context": {
                         "extreme": null,
-                        "avg10": 9.8
+                        "begin": null,
+                        "avg10": 9.8,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -3192,7 +3460,10 @@
                     "value": 9.584923,
                     "context": {
                         "extreme": null,
-                        "avg10": 3.8
+                        "begin": null,
+                        "avg10": 3.8,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -3233,7 +3504,10 @@
                     "value": 10.50618,
                     "context": {
                         "extreme": null,
-                        "avg10": 8
+                        "begin": null,
+                        "avg10": 8,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -3274,7 +3548,10 @@
                     "value": 2.78748,
                     "context": {
                         "extreme": null,
-                        "avg10": 1
+                        "begin": null,
+                        "avg10": 1,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -3315,7 +3592,10 @@
                     "value": 3.3139,
                     "context": {
                         "extreme": "highest since Jul 2024",
-                        "avg10": 1.2
+                        "begin": null,
+                        "avg10": 1.2,
+                        "high": true,
+                        "since": "2024-07-01"
                     }
                 }
             },
@@ -3356,7 +3636,10 @@
                     "value": 8.771432,
                     "context": {
                         "extreme": "highest since 2024 Q2",
-                        "avg10": 5.5
+                        "begin": null,
+                        "avg10": 5.5,
+                        "high": true,
+                        "since": "2024-04-01"
                     }
                 },
                 "index:2019": {
@@ -3408,7 +3691,10 @@
                     "value": 0.952153,
                     "context": {
                         "extreme": null,
-                        "avg10": 1.8
+                        "begin": null,
+                        "avg10": 1.8,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "index:2019": {
@@ -3460,7 +3746,10 @@
                     "value": 7.871097,
                     "context": {
                         "extreme": "highest since 2021 Q4",
-                        "avg10": 3.6
+                        "begin": null,
+                        "avg10": 3.6,
+                        "high": true,
+                        "since": "2021-10-01"
                     }
                 },
                 "index:2019": {
@@ -3512,7 +3801,10 @@
                     "value": 2.801776,
                     "context": {
                         "extreme": null,
-                        "avg10": 3.2
+                        "begin": null,
+                        "avg10": 3.2,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "index:2019": {
@@ -3564,7 +3856,10 @@
                     "value": 3.805763,
                     "context": {
                         "extreme": "highest since 2022 Q3",
-                        "avg10": 1.1
+                        "begin": null,
+                        "avg10": 1.1,
+                        "high": true,
+                        "since": "2022-07-01"
                     }
                 },
                 "index:2019": {
@@ -3616,7 +3911,10 @@
                     "value": 0.2818754,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.4
+                        "begin": null,
+                        "avg10": 0.4,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "yoy": {
@@ -3625,7 +3923,10 @@
                     "value": 5.956517,
                     "context": {
                         "extreme": null,
-                        "avg10": 5.1
+                        "begin": null,
+                        "avg10": 5.1,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -3682,7 +3983,10 @@
                     "value": -0.648855,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.2
+                        "begin": null,
+                        "avg10": 0.2,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "yoy": {
@@ -3691,7 +3995,10 @@
                     "value": 3.653559,
                     "context": {
                         "extreme": null,
-                        "avg10": 2.9
+                        "begin": null,
+                        "avg10": 2.9,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -3748,7 +4055,10 @@
                     "value": 0.115429,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.4
+                        "begin": null,
+                        "avg10": 0.4,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "yoy": {
@@ -3757,7 +4067,10 @@
                     "value": 3.531284,
                     "context": {
                         "extreme": null,
-                        "avg10": 4.6
+                        "begin": null,
+                        "avg10": 4.6,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -3814,7 +4127,10 @@
                     "value": 0.1432118,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.4
+                        "begin": null,
+                        "avg10": 0.4,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "yoy": {
@@ -3823,7 +4139,10 @@
                     "value": 4.264414,
                     "context": {
                         "extreme": null,
-                        "avg10": 5.4
+                        "begin": null,
+                        "avg10": 5.4,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -3880,7 +4199,10 @@
                     "value": 3.49332,
                     "context": {
                         "extreme": null,
-                        "avg10": 4.2
+                        "begin": null,
+                        "avg10": 4.2,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -3932,7 +4254,10 @@
                     "value": 2.387585,
                     "context": {
                         "extreme": null,
-                        "avg10": 2.2
+                        "begin": null,
+                        "avg10": 2.2,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -3984,7 +4309,10 @@
                     "value": 3.228691,
                     "context": {
                         "extreme": null,
-                        "avg10": 3.5
+                        "begin": null,
+                        "avg10": 3.5,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -4036,7 +4364,10 @@
                     "value": 2.606091,
                     "context": {
                         "extreme": null,
-                        "avg10": 4.1
+                        "begin": null,
+                        "avg10": 4.1,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -4088,7 +4419,10 @@
                     "value": 6.151716,
                     "context": {
                         "extreme": null,
-                        "avg10": 6.3
+                        "begin": null,
+                        "avg10": 6.3,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -4140,7 +4474,10 @@
                     "value": 3.094121,
                     "context": {
                         "extreme": null,
-                        "avg10": 2.6
+                        "begin": null,
+                        "avg10": 2.6,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -4192,7 +4529,10 @@
                     "value": 0.9307852,
                     "context": {
                         "extreme": null,
-                        "avg10": 2.5
+                        "begin": null,
+                        "avg10": 2.5,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -4244,7 +4584,10 @@
                     "value": 1.107704,
                     "context": {
                         "extreme": null,
-                        "avg10": 1.4
+                        "begin": null,
+                        "avg10": 1.4,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -4296,7 +4639,10 @@
                     "value": 1.891488,
                     "context": {
                         "extreme": null,
-                        "avg10": 6.1
+                        "begin": null,
+                        "avg10": 6.1,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -4348,7 +4694,10 @@
                     "value": 1.600557,
                     "context": {
                         "extreme": null,
-                        "avg10": 3.7
+                        "begin": null,
+                        "avg10": 3.7,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -4400,7 +4749,10 @@
                     "value": 29.43949,
                     "context": {
                         "extreme": null,
-                        "avg10": 8
+                        "begin": null,
+                        "avg10": 8,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -4452,7 +4804,10 @@
                     "value": 17.93636,
                     "context": {
                         "extreme": null,
-                        "avg10": 6
+                        "begin": null,
+                        "avg10": 6,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -4504,7 +4859,10 @@
                     "value": 7.062143,
                     "context": {
                         "extreme": "highest since 2023 Q4",
-                        "avg10": 5.5
+                        "begin": null,
+                        "avg10": 5.5,
+                        "high": true,
+                        "since": "2023-10-01"
                     }
                 },
                 "level": {
@@ -4556,7 +4914,10 @@
                     "value": 3.019385,
                     "context": {
                         "extreme": "highest since 2024 Q2",
-                        "avg10": 2.7
+                        "begin": null,
+                        "avg10": 2.7,
+                        "high": true,
+                        "since": "2024-04-01"
                     }
                 },
                 "level": {
@@ -4912,7 +5273,10 @@
                     "value": 1.836787,
                     "context": {
                         "extreme": null,
-                        "avg10": 1.7
+                        "begin": null,
+                        "avg10": 1.7,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -4953,7 +5317,10 @@
                     "value": 1.438072,
                     "context": {
                         "extreme": null,
-                        "avg10": 1.1
+                        "begin": null,
+                        "avg10": 1.1,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -4994,7 +5361,10 @@
                     "value": 0.2826546,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.8
+                        "begin": null,
+                        "avg10": 0.8,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -5035,7 +5405,10 @@
                     "value": 0.2810015,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.4
+                        "begin": null,
+                        "avg10": 0.4,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -5076,7 +5449,10 @@
                     "value": 0.5286222,
                     "context": {
                         "extreme": null,
-                        "avg10": 1.7
+                        "begin": null,
+                        "avg10": 1.7,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -5117,7 +5493,10 @@
                     "value": 0.3035822,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.8
+                        "begin": null,
+                        "avg10": 0.8,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -5158,7 +5537,10 @@
                     "value": 3.311219,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.9
+                        "begin": null,
+                        "avg10": 0.9,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -5199,7 +5581,10 @@
                     "value": 1.635238,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.6
+                        "begin": null,
+                        "avg10": 0.6,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -5240,7 +5625,10 @@
                     "value": -0.1,
                     "context": {
                         "extreme": null,
-                        "avg10": -0.1
+                        "begin": null,
+                        "avg10": -0.1,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -5249,7 +5637,10 @@
                     "value": 6.6,
                     "context": {
                         "extreme": null,
-                        "avg10": 6.9
+                        "begin": null,
+                        "avg10": 6.9,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -5295,7 +5686,10 @@
                     "value": 0.3,
                     "context": {
                         "extreme": "highest since May 2021",
-                        "avg10": -0.4
+                        "begin": null,
+                        "avg10": -0.4,
+                        "high": true,
+                        "since": "2021-05-01"
                     }
                 },
                 "level": {
@@ -5304,7 +5698,10 @@
                     "value": 6.6,
                     "context": {
                         "extreme": "highest since Oct 2023",
-                        "avg10": 7.3
+                        "begin": null,
+                        "avg10": 7.3,
+                        "high": true,
+                        "since": "2023-10-01"
                     }
                 }
             },
@@ -5350,7 +5747,10 @@
                     "value": -0.1,
                     "context": {
                         "extreme": null,
-                        "avg10": -0.3
+                        "begin": null,
+                        "avg10": -0.3,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -5359,7 +5759,10 @@
                     "value": 6.8,
                     "context": {
                         "extreme": null,
-                        "avg10": 7.3
+                        "begin": null,
+                        "avg10": 7.3,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -5405,7 +5808,10 @@
                     "value": 1.4,
                     "context": {
                         "extreme": "highest since Sep 2024",
-                        "avg10": 0
+                        "begin": null,
+                        "avg10": 0,
+                        "high": true,
+                        "since": "2024-09-01"
                     }
                 },
                 "level": {
@@ -5414,7 +5820,10 @@
                     "value": 8.2,
                     "context": {
                         "extreme": null,
-                        "avg10": 6.3
+                        "begin": null,
+                        "avg10": 6.3,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -5460,7 +5869,10 @@
                     "value": 16.03333,
                     "context": {
                         "extreme": null,
-                        "avg10": 14
+                        "begin": null,
+                        "avg10": 14,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -5469,7 +5881,10 @@
                     "value": 15.9,
                     "context": {
                         "extreme": null,
-                        "avg10": 14
+                        "begin": null,
+                        "avg10": 14,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -5515,7 +5930,10 @@
                     "value": 15.56667,
                     "context": {
                         "extreme": "highest since Oct 2021",
-                        "avg10": 16.4
+                        "begin": null,
+                        "avg10": 16.4,
+                        "high": true,
+                        "since": "2021-10-01"
                     }
                 },
                 "level": {
@@ -5524,7 +5942,10 @@
                     "value": 15.7,
                     "context": {
                         "extreme": "highest since Aug 2021",
-                        "avg10": 16.3
+                        "begin": null,
+                        "avg10": 16.3,
+                        "high": true,
+                        "since": "2021-08-01"
                     }
                 }
             },
@@ -5570,7 +5991,10 @@
                     "value": 6.6,
                     "context": {
                         "extreme": null,
-                        "avg10": 6.9
+                        "begin": null,
+                        "avg10": 6.9,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -5611,7 +6035,10 @@
                     "value": -3.669725,
                     "context": {
                         "extreme": null,
-                        "avg10": 0
+                        "begin": null,
+                        "avg10": 0,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -5663,7 +6090,10 @@
                     "value": 0.2,
                     "context": {
                         "extreme": "lowest since 2024 Q3",
-                        "avg10": 0.6
+                        "begin": null,
+                        "avg10": 0.6,
+                        "high": false,
+                        "since": "2024-07-01"
                     }
                 },
                 "level": {
@@ -5672,7 +6102,10 @@
                     "value": 80.4,
                     "context": {
                         "extreme": null,
-                        "avg10": 78.2
+                        "begin": null,
+                        "avg10": 78.2,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -5718,7 +6151,10 @@
                     "value": 0.3,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.7
+                        "begin": null,
+                        "avg10": 0.7,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -5727,7 +6163,10 @@
                     "value": 75.9,
                     "context": {
                         "extreme": null,
-                        "avg10": 73.2
+                        "begin": null,
+                        "avg10": 73.2,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -5773,7 +6212,10 @@
                     "value": 0.4,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.5
+                        "begin": null,
+                        "avg10": 0.5,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -5782,7 +6224,10 @@
                     "value": 78.7,
                     "context": {
                         "extreme": null,
-                        "avg10": 76.8
+                        "begin": null,
+                        "avg10": 76.8,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -5828,7 +6273,10 @@
                     "value": -1.1,
                     "context": {
                         "extreme": "lowest since 2021 Q1",
-                        "avg10": 0.5
+                        "begin": null,
+                        "avg10": 0.5,
+                        "high": false,
+                        "since": "2021-01-01"
                     }
                 },
                 "level": {
@@ -5837,7 +6285,10 @@
                     "value": 81.2,
                     "context": {
                         "extreme": null,
-                        "avg10": 80.6
+                        "begin": null,
+                        "avg10": 80.6,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -5883,7 +6334,10 @@
                     "value": 0.1,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.5
+                        "begin": null,
+                        "avg10": 0.5,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -5892,7 +6346,10 @@
                     "value": 86.2,
                     "context": {
                         "extreme": null,
-                        "avg10": 84.1
+                        "begin": null,
+                        "avg10": 84.1,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -5938,7 +6395,10 @@
                     "value": 0.3779031,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.2
+                        "begin": null,
+                        "avg10": 0.2,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "yoy": {
@@ -5947,7 +6407,10 @@
                     "value": 0.01003157,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.9
+                        "begin": null,
+                        "avg10": 0.9,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -6004,7 +6467,10 @@
                     "value": 0.0499018,
                     "context": {
                         "extreme": "lowest since 2021 Q1",
-                        "avg10": 0.3
+                        "begin": null,
+                        "avg10": 0.3,
+                        "high": false,
+                        "since": "2021-01-01"
                     }
                 },
                 "yoy": {
@@ -6013,7 +6479,10 @@
                     "value": 0.3810888,
                     "context": {
                         "extreme": "lowest since 2021 Q1",
-                        "avg10": 1.1
+                        "begin": null,
+                        "avg10": 1.1,
+                        "high": false,
+                        "since": "2021-01-01"
                     }
                 },
                 "level": {
@@ -6070,7 +6539,10 @@
                     "value": 2.3,
                     "context": {
                         "extreme": "highest since the series began in 2010",
-                        "avg10": 1.7
+                        "begin": 2010,
+                        "avg10": 1.7,
+                        "high": true,
+                        "since": null
                     }
                 }
             },
@@ -6111,7 +6583,10 @@
                     "value": 2.1,
                     "context": {
                         "extreme": null,
-                        "avg10": 2.4
+                        "begin": null,
+                        "avg10": 2.4,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -6152,7 +6627,10 @@
                     "value": 2.2,
                     "context": {
                         "extreme": null,
-                        "avg10": 2.4
+                        "begin": null,
+                        "avg10": 2.4,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -6193,7 +6671,10 @@
                     "value": 1.6,
                     "context": {
                         "extreme": null,
-                        "avg10": 1.8
+                        "begin": null,
+                        "avg10": 1.8,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -6234,7 +6715,10 @@
                     "value": 15.50357,
                     "context": {
                         "extreme": "highest since 2022 Q1",
-                        "avg10": 10.4
+                        "begin": null,
+                        "avg10": 10.4,
+                        "high": true,
+                        "since": "2022-01-01"
                     }
                 },
                 "level": {
@@ -6292,7 +6776,10 @@
                     "value": -1.675902,
                     "context": {
                         "extreme": null,
-                        "avg10": 12
+                        "begin": null,
+                        "avg10": 12,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -6349,7 +6836,10 @@
                     "value": 9.574864,
                     "context": {
                         "extreme": null,
-                        "avg10": 10.4
+                        "begin": null,
+                        "avg10": 10.4,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -6450,7 +6940,10 @@
                     "value": 8.833718,
                     "context": {
                         "extreme": null,
-                        "avg10": 9.9
+                        "begin": null,
+                        "avg10": 9.9,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -6502,7 +6995,10 @@
                     "value": 3.396852,
                     "context": {
                         "extreme": null,
-                        "avg10": 3.2
+                        "begin": null,
+                        "avg10": 3.2,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -6592,7 +7088,10 @@
                     "value": 3.675981,
                     "context": {
                         "extreme": "lowest since 2023 Q2",
-                        "avg10": 5.1
+                        "begin": null,
+                        "avg10": 5.1,
+                        "high": false,
+                        "since": "2023-04-01"
                     }
                 },
                 "level": {
@@ -6644,7 +7143,10 @@
                     "value": 4.9,
                     "context": {
                         "extreme": "highest since 2021 Q1",
-                        "avg10": 0.1
+                        "begin": null,
+                        "avg10": 0.1,
+                        "high": true,
+                        "since": "2021-01-01"
                     }
                 },
                 "level": {
@@ -6653,7 +7155,10 @@
                     "value": 43.8,
                     "context": {
                         "extreme": "highest since 2021 Q3",
-                        "avg10": 38.9
+                        "begin": null,
+                        "avg10": 38.9,
+                        "high": true,
+                        "since": "2021-07-01"
                     }
                 }
             },
@@ -6699,7 +7204,10 @@
                     "value": 1.5,
                     "context": {
                         "extreme": null,
-                        "avg10": -0.3
+                        "begin": null,
+                        "avg10": -0.3,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -6708,7 +7216,10 @@
                     "value": 88.8,
                     "context": {
                         "extreme": "highest since 2022 Q4",
-                        "avg10": 89
+                        "begin": null,
+                        "avg10": 89,
+                        "high": true,
+                        "since": "2022-10-01"
                     }
                 }
             },
@@ -6754,7 +7265,10 @@
                     "value": 0.9,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.7
+                        "begin": null,
+                        "avg10": 0.7,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -6763,7 +7277,10 @@
                     "value": 48,
                     "context": {
                         "extreme": "highest since 2012 Q1",
-                        "avg10": 42.9
+                        "begin": null,
+                        "avg10": 42.9,
+                        "high": true,
+                        "since": "2012-01-01"
                     }
                 }
             },
@@ -6809,7 +7326,10 @@
                     "value": 3,
                     "context": {
                         "extreme": null,
-                        "avg10": 1.4
+                        "begin": null,
+                        "avg10": 1.4,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -6818,7 +7338,10 @@
                     "value": 26.1,
                     "context": {
                         "extreme": "highest since the series began in 2000",
-                        "avg10": 16.6
+                        "begin": 2000,
+                        "avg10": 16.6,
+                        "high": true,
+                        "since": null
                     }
                 }
             },
@@ -6864,7 +7387,10 @@
                     "value": -1.775,
                     "context": {
                         "extreme": null,
-                        "avg10": -1
+                        "begin": null,
+                        "avg10": -1,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -6873,7 +7399,10 @@
                     "value": -3.2,
                     "context": {
                         "extreme": "lowest since 2022 Q4",
-                        "avg10": -1.1
+                        "begin": null,
+                        "avg10": -1.1,
+                        "high": false,
+                        "since": "2022-10-01"
                     }
                 }
             },
@@ -6919,7 +7448,10 @@
                     "value": -3.225,
                     "context": {
                         "extreme": null,
-                        "avg10": -2.9
+                        "begin": null,
+                        "avg10": -2.9,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -6928,7 +7460,10 @@
                     "value": -3.3,
                     "context": {
                         "extreme": "lowest since 2023 Q4",
-                        "avg10": -2.9
+                        "begin": null,
+                        "avg10": -2.9,
+                        "high": false,
+                        "since": "2023-10-01"
                     }
                 }
             },
@@ -6974,7 +7509,10 @@
                     "value": -2.4,
                     "context": {
                         "extreme": null,
-                        "avg10": -2.5
+                        "begin": null,
+                        "avg10": -2.5,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -6983,7 +7521,10 @@
                     "value": -2.8,
                     "context": {
                         "extreme": null,
-                        "avg10": -2.6
+                        "begin": null,
+                        "avg10": -2.6,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -7029,7 +7570,10 @@
                     "value": -2.1,
                     "context": {
                         "extreme": null,
-                        "avg10": -1.7
+                        "begin": null,
+                        "avg10": -1.7,
+                        "high": null,
+                        "since": null
                     }
                 },
                 "level": {
@@ -7038,7 +7582,10 @@
                     "value": -3.2,
                     "context": {
                         "extreme": "lowest since 2023 Q4",
-                        "avg10": -1.9
+                        "begin": null,
+                        "avg10": -1.9,
+                        "high": false,
+                        "since": "2023-10-01"
                     }
                 }
             },
@@ -7084,7 +7631,10 @@
                     "value": 4.36,
                     "context": {
                         "extreme": null,
-                        "avg10": 1.4
+                        "begin": null,
+                        "avg10": 1.4,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -7125,7 +7675,10 @@
                     "value": 4.14,
                     "context": {
                         "extreme": null,
-                        "avg10": 1.8
+                        "begin": null,
+                        "avg10": 1.8,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -7166,7 +7719,10 @@
                     "value": 4.14,
                     "context": {
                         "extreme": null,
-                        "avg10": 2.5
+                        "begin": null,
+                        "avg10": 2.5,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -7207,7 +7763,10 @@
                     "value": 3.293,
                     "context": {
                         "extreme": null,
-                        "avg10": 1.1
+                        "begin": null,
+                        "avg10": 1.1,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -7248,7 +7807,10 @@
                     "value": 1.067,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.3
+                        "begin": null,
+                        "avg10": 0.3,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -7289,7 +7851,10 @@
                     "value": 0.847,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.7
+                        "begin": null,
+                        "avg10": 0.7,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -7330,7 +7895,10 @@
                     "value": 0.847,
                     "context": {
                         "extreme": null,
-                        "avg10": 0.9
+                        "begin": null,
+                        "avg10": 0.9,
+                        "high": null,
+                        "since": null
                     }
                 }
             },
@@ -7357,5 +7925,5 @@
             "source_ref": "diff(gov_yield.EE, gov_yield.DE)"
         }
     ],
-    "generated": "2026-12-26T10:36:11.958"
+    "generated": "2026-12-26T18:28:52.206"
 }
