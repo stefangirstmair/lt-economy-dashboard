@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nedarbo lygis ir vidutinis darbo užmokestis Lietuvoje</title>
+  <meta name="description" content="Nedarbo lygis, užimtumas, laisvos darbo vietos, vidutinis bruto ir realusis darbo užmokestis Lietuvoje. Palyginimas su Latvija, Estija ir euro zona." />
+  <meta name="theme-color" content="#3b4a1e" />
+  <meta name="author" content="Stefan Girstmair" />
+  <link rel="canonical" href="https://stefangirstmair.github.io/lt-economy-dashboard/lt/darbo-rinka/" />
+  <link rel="alternate" hreflang="en" href="https://stefangirstmair.github.io/lt-economy-dashboard/labor-market/" />
+  <link rel="alternate" hreflang="lt" href="https://stefangirstmair.github.io/lt-economy-dashboard/lt/darbo-rinka/" />
+  <link rel="alternate" hreflang="x-default" href="https://stefangirstmair.github.io/lt-economy-dashboard/labor-market/" />
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+  <!-- Sharing previews (Open Graph, X). og-image-lt.png is a fixed picture with no data in it, so it never goes stale. -->
+  <meta property="og:site_name" content="Lietuvos ekonomikos švieslentė" />
+  <meta property="og:title" content="Nedarbo lygis ir vidutinis darbo užmokestis Lietuvoje" />
+  <meta property="og:description" content="Nedarbo lygis, užimtumas, laisvos darbo vietos, vidutinis bruto ir realusis darbo užmokestis Lietuvoje. Palyginimas su Latvija, Estija ir euro zona." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="lt_LT" />
+  <meta property="og:url" content="https://stefangirstmair.github.io/lt-economy-dashboard/lt/darbo-rinka/" />
+  <meta property="og:image" content="https://stefangirstmair.github.io/lt-economy-dashboard/og-image-lt.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Lietuvos ekonomikos švieslentė: ekonomikos augimo, darbo rinkos ir infliacijos grafikai" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@GirstmairStefan" />
+  <!-- Structured data. No licence is declared until DECISIONS O4 is resolved. -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"inLanguage":"lt","name":"Nedarbo lygis ir vidutinis darbo užmokestis Lietuvoje","isPartOf":{"name":"Lietuvos ekonomikos švieslentė","@type":"WebSite","url":"https://stefangirstmair.github.io/lt-economy-dashboard/lt/"},"author":{"name":"Stefan Girstmair","@type":"Person","url":"https://stefangirstmair.github.io/"},"dateModified":"2026-12-21","@type":"WebPage","description":"Nedarbo lygis, užimtumas, laisvos darbo vietos, vidutinis bruto ir realusis darbo užmokestis Lietuvoje. Palyginimas su Latvija, Estija ir euro zona.","url":"https://stefangirstmair.github.io/lt-economy-dashboard/lt/darbo-rinka/"},{"itemListElement":[{"name":"Lietuvos ekonomikos švieslentė","item":"https://stefangirstmair.github.io/lt-economy-dashboard/lt/","position":1,"@type":"ListItem"},{"name":"Darbo rinka","item":"https://stefangirstmair.github.io/lt-economy-dashboard/lt/darbo-rinka/","position":2,"@type":"ListItem"}],"@type":"BreadcrumbList"}]}</script>
+  <!-- Google Analytics (same property as the distribution plotter) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D0HC79KE8B"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-D0HC79KE8B');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Slab:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="alternate" type="application/rss+xml" title="Lietuvos ekonomikos švieslentė: nauji duomenys" href="../feed.xml" />
+  <link rel="stylesheet" href="../../assets/site.css" />
+  <!-- defer: no render blocking; deferred and module scripts still run in document order (d3, Plot, app.js) -->
+  <script defer src="../../vendor/d3-7.9.0.min.js"></script>
+  <script defer src="../../vendor/plot-0.6.16.umd.min.js"></script>
+  <script type="module" src="../../assets/app.js"></script>
+</head>
+<body data-section="labour">
+  <header class="site-header">
+    <div class="inner">
+      <div>
+        <h1>Lietuvos darbo rinka</h1>
+        <p class="lede">Nedarbas, užimtumas, laisvos darbo vietos ir darbo užmokestis. Tai <a href="../">Lietuvos ekonomikos švieslentės</a> dalis.
+          <br />Autorius – <a href="https://stefangirstmair.github.io/">Stefan Girstmair</a>. Tai asmeninis projektas, o ne oficialus Lietuvos banko leidinys.</p>
+        <p id="updated">Įkeliama…</p>
+      </div>
+      <div class="header-tools"><a class="theme-toggle lang-switch" href="../../labor-market/" hreflang="en" lang="en">English</a><button id="theme-toggle" class="theme-toggle" type="button">Tamsus režimas</button></div>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Skyriai">
+    <div class="inner">
+      <!-- Static links for crawlers and no-JavaScript readers; app.js rebuilds the list -->
+      <ul id="nav-links">
+        <li><a href="../#overview">Apžvalga</a></li>
+        <li><a href="../ekonomikos-augimas/">Ekonomikos augimas</a></li>
+        <li><a href="../darbo-rinka/" class="active" aria-current="page">Darbo rinka</a></li>
+        <li><a href="../infliacija/">Infliacija</a></li>
+        <li><a href="../bustas/">Būstas</a></li>
+        <li><a href="../viesieji-finansai/">Viešieji finansai</a></li>
+      </ul>
+      <div id="range" class="range-control"></div>
+    </div>
+  </nav>
+
+  <div class="about-wrap latest-wrap">
+    <section class="block" id="latest">
+      <h2>Naujausi rodikliai</h2>
+      <div class="static-table"><table><thead><tr><th>Rodiklis</th><th>Laikotarpis</th><th class="num">Lietuva</th><th class="num">Ankstesnis laikotarpis</th><th class="num">Euro zona</th><th>Palyginimas</th></tr></thead><tbody>
+<tr><td>Nedarbo lygis <small>(palyginti su darbo jėga, %)</small></td><td>2026 m. spalis</td><td class="num main">6,6 %</td><td class="num">6,7 %</td><td class="num">6,6 %</td><td class="ctx">10 metų vidurkis 6,9 %</td></tr>
+<tr><td>Jaunimo nedarbo lygis (iki 25 m.) <small>(palyginti su darbo jėga iki 25 m., %)</small></td><td>2026 m. spalis</td><td class="num main">15,9 %</td><td class="num">16,5 %</td><td class="num">15,7 %</td><td class="ctx">10 metų vidurkis 14,0 %</td></tr>
+<tr><td>Užimtumo lygis (20–64 m.) <small>(palyginti su visais 20–64 m. gyventojais, %)</small></td><td>2026 m. III ketv.</td><td class="num main">80,4 %</td><td class="num">80,3 %</td><td class="num">75,9 %</td><td class="ctx">10 metų vidurkis 78,2 %</td></tr>
+<tr><td>Užimtųjų skaičius (nacionalinės sąskaitos) <small>(Pokytis per metus, %)</small></td><td>2026 m. III ketv.</td><td class="num main">0,0 %</td><td class="num">0,3 %</td><td class="num">0,4 %</td><td class="ctx">10 metų vidurkis 0,9 %</td></tr>
+<tr><td>Laisvų darbo vietų lygis <small>(palyginti su visomis darbo vietomis, %)</small></td><td>2025 m. IV ketv.</td><td class="num main">2,3 %</td><td class="num">2,2 %</td><td class="num">–</td><td class="ctx">Didžiausia reikšmė nuo duomenų pradžios 2010 m.</td></tr>
+<tr><td>Vidutinis mėnesinis bruto darbo užmokestis <small>(Pokytis per metus, %)</small></td><td>2026 m. III ketv.</td><td class="num main">9,6 %</td><td class="num">10,1 %</td><td class="num">–</td><td class="ctx">10 metų vidurkis 10,4 %</td></tr>
+<tr><td>Vidutinis realusis bruto darbo užmokestis <small>(Pokytis per metus, %)</small></td><td>2026 m. III ketv.</td><td class="num main">3,7 %</td><td class="num">4,8 %</td><td class="num">–</td><td class="ctx">Mažiausia reikšmė nuo 2023 m. II ketv.</td></tr>
+<tr><td>Darbo sąnaudų indeksas <small>(Pokytis per metus, %)</small></td><td>2026 m. III ketv.</td><td class="num main">8,8 %</td><td class="num">9,6 %</td><td class="num">3,4 %</td><td class="ctx">10 metų vidurkis 9,9 %</td></tr>
+</tbody></table></div>
+      <p>Euro zonos duomenys rodomi, kai jau paskelbti to paties laikotarpio rodikliai.</p>
+    </section>
+  </div>
+
+  <main id="content">
+    <noscript><p>Grafikams reikia „JavaScript“. Naujausius rodiklius ir paaiškinimus matysite ir be jos.</p></noscript>
+    <p class="loading">Įkeliami duomenys…</p>
+  </main>
+
+  <div class="about-wrap">
+    <section class="block" id="about">
+      <h2>Kaip suprasti šiuos rodiklius</h2>
+      <p>Nedarbo lygis parodo, kuri darbo jėgos, tai yra dirbančių ir darbo ieškančių žmonių, dalis neturi darbo. Bedarbiu laikomas tik tas, kas ieško darbo ir galėtų netrukus pradėti dirbti. Mėnesiniai Lietuvos duomenys yra įverčiai, suderinti su ketvirtiniu gyventojų užimtumo tyrimu, todėl jie gali būti tikslinami. Užimtumo lygis parodo, kuri 20–64 metų gyventojų dalis dirba.</p>
+      <p>Laisvų darbo vietų skaičius rodo, kiek darbuotojų ieško įmonės. Palyginus jį su bedarbių skaičiumi matyti, kokia yra įtampa darbo rinkoje: kuo daugiau laisvų darbo vietų tenka vienam bedarbiui, tuo sunkiau įmonėms rasti darbuotojų. Beveridžo kreivė abu rodiklius sujungia viename grafike. Paprastai mažėjant nedarbui laisvų darbo vietų daugėja. Jei didėja abu rodikliai, gali būti, kad darbo ieškančių žmonių įgūdžiai prasčiau atitinka darbdavių poreikius.</p>
+      <p>Nominalusis darbo užmokestis yra eurais mokama suma. Realusis darbo užmokestis apskaičiuojamas atsižvelgiant į vartotojų kainas ir parodo, kiek už atlyginimą galima nusipirkti. Kai atlyginimai didėja lėčiau nei kainos, realusis darbo užmokestis mažėja, nors algalapyje suma ir auga. Darbo sąnaudų indeksas apima ne tik atlyginimus, bet ir kitas darbdavio išlaidas, pavyzdžiui, socialinio draudimo įmokas.</p>
+      <p>Dviejuose grafikuose, pažymėtuose kaip eksperimentinė statistika, pateikiami naujesni mėnesiniai <a href="https://dataportal.gov.lt/lt" rel="noopener">Valstybės duomenų agentūros</a> duomenys. Jie paskelbiami anksčiau nei ketvirtiniai, bet apskaičiuojami kitaip. Be to, iš mėnesinių laisvų darbo vietų duomenų nepašalinta sezono įtaka, todėl geriausia juos lyginti su to paties mėnesio duomenimis prieš metus.</p>
+    </section>
+    <section class="block" id="sources">
+      <h2>Šaltiniai</h2>
+      <div class="static-table"><table><thead><tr><th>Rodiklis (Lietuva)</th><th>Šaltinis</th><th>Duomenų rinkinys</th></tr></thead><tbody>
+<tr><td>Nedarbo lygis</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostatas</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table?lang=en" rel="noopener">une_rt_m</a></td></tr>
+<tr><td>Jaunimo nedarbo lygis (iki 25 m.)</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostatas</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table?lang=en" rel="noopener">une_rt_m</a></td></tr>
+<tr><td>Nedarbo lygis (ketvirtinis gyventojų užimtumo tyrimas)</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostatas</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/une_rt_q/default/table?lang=en" rel="noopener">une_rt_q</a></td></tr>
+<tr><td>Užimtumo lygis (20–64 m.)</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostatas</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_q/default/table?lang=en" rel="noopener">lfsi_emp_q</a></td></tr>
+<tr><td>Užimtųjų skaičius (nacionalinės sąskaitos)</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostatas</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/namq_10_pe/default/table?lang=en" rel="noopener">namq_10_pe</a></td></tr>
+<tr><td>Laisvų darbo vietų lygis</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostatas</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/jvs_q_r21/default/table?lang=en" rel="noopener">jvs_q_r21</a></td></tr>
+<tr><td>Laisvų darbo vietų ir bedarbių santykis</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostatas</a></td><td>Apskaičiuota pagal šaltinio duomenis</td></tr>
+<tr><td>Laisvos darbo vietos, mėnesiniai duomenys (eksperimentinė statistika)</td><td><a href="https://dataportal.gov.lt/lt" rel="noopener">Valstybės duomenų agentūra</a></td><td><a href="https://dataportal.gov.lt/lt/datasets/sd000025" rel="noopener">S10R022_M3060216_2</a></td></tr>
+<tr><td>Vidutinis mėnesinis bruto darbo užmokestis</td><td><a href="https://dataportal.gov.lt/lt" rel="noopener">Valstybės duomenų agentūra</a></td><td><a href="https://dataportal.gov.lt/lt/datasets/sd000351" rel="noopener">S3R0050_M3060322</a></td></tr>
+<tr><td>Vidutinis realusis bruto darbo užmokestis</td><td><a href="https://dataportal.gov.lt/lt" rel="noopener">Valstybės duomenų agentūra</a>; <a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostatas</a></td><td>Apskaičiuota pagal šaltinio duomenis</td></tr>
+<tr><td>Vidutinis mėnesinis bruto darbo užmokestis (eksperimentinė statistika)</td><td><a href="https://dataportal.gov.lt/lt" rel="noopener">Valstybės duomenų agentūra</a></td><td><a href="https://dataportal.gov.lt/lt/datasets/sd000030" rel="noopener">S10R026_M3060315_3</a></td></tr>
+<tr><td>Darbo sąnaudų indeksas</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostatas</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table?lang=en" rel="noopener">lc_lci_r2_q</a></td></tr>
+</tbody></table></div>
+      <p>Kiekvieną grafiką galima peržiūrėti kaip lentelę arba atsisiųsti CSV formatu. Oficialūs duomenys:
+        <a href="https://ec.europa.eu/eurostat">Eurostatas</a> ir
+        <a href="https://dataportal.gov.lt/lt">Valstybės duomenų agentūra</a>.
+        Artimiausi skelbimai: <a href="../#calendar">duomenų skelbimo kalendorius</a>.</p>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <p>Šaltiniai: <a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostatas</a>, <a href="https://dataportal.gov.lt/lt" rel="noopener">Valstybės duomenų agentūra</a> ir <a href="https://data.ecb.europa.eu/" rel="noopener">ECB</a>. Augimo tempai apskaičiuoti pagal paskelbtus duomenis ir sutikrinti su Eurostato rodikliais.</p>
+      <p>Duomenų rinkiniui, skaičiavimams ir grafikams taikoma <a href="https://creativecommons.org/licenses/by/4.0/deed.lt" rel="license noopener">CC BY 4.0</a> licencija. Nurodykite šaltinį: &bdquo;Stefan Girstmair, Lietuvos ekonomikos švieslentė&ldquo;. Pirminei statistikai taikomos ECB, <a href="https://ec.europa.eu/eurostat/help/copyright-notice" rel="noopener">Eurostato</a> ir Valstybės duomenų agentūros naudojimo sąlygos, pagal kurias būtina nurodyti šaltinį. Nė viena iš šių institucijų neatsako už čia perskaičiuotus duomenis.</p>
+      <p>Tai asmeninis Stefan Girstmair projektas, sukurtas laisvalaikiu ir kasdien automatiškai atnaujinamas. Jis nėra
+        oficialus Lietuvos banko ar kitos institucijos leidinys ir nėra jų remiamas. Čia išdėstytos mintys ir galimos klaidos yra
+        tik autoriaus. Lietuvos banko prognozes ir analizę rasite jo
+        <a href="https://www.lb.lt/lt/" rel="noopener">svetainėje</a>.
+        Taip pat žr. autoriaus <a href="https://stefangirstmair.github.io/at-economy-dashboard/">Austrijos ekonomikos švieslentę</a> (anglų kalba).</p>
+      <p>&copy; Stefan Girstmair &mdash; <a href="https://stefangirstmair.github.io/" target="_blank" rel="noopener">svetainė</a> (anglų kalba)</p>
+    </div>
+  </footer>
+</body>
+</html>

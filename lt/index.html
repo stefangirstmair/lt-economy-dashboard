@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lietuvos ekonomikos rodikliai: BVP, infliacija, nedarbas, atlyginimai</title>
+  <meta name="description" content="Naujausi Lietuvos duomenys: BVP, infliacija, vidutinis darbo užmokestis, nedarbo lygis, būsto kainos ir valstybės skola. Palyginimas su Latvija, Estija ir euro zona." />
+  <meta name="theme-color" content="#3b4a1e" />
+  <meta name="author" content="Stefan Girstmair" />
+  <link rel="canonical" href="https://stefangirstmair.github.io/lt-economy-dashboard/lt/" />
+  <link rel="alternate" hreflang="en" href="https://stefangirstmair.github.io/lt-economy-dashboard/" />
+  <link rel="alternate" hreflang="lt" href="https://stefangirstmair.github.io/lt-economy-dashboard/lt/" />
+  <link rel="alternate" hreflang="x-default" href="https://stefangirstmair.github.io/lt-economy-dashboard/" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <!-- Sharing previews (Open Graph, X). og-image-lt.png is a fixed picture with no data in it, so it never goes stale. -->
+  <meta property="og:site_name" content="Lietuvos ekonomikos švieslentė" />
+  <meta property="og:title" content="Lietuvos ekonomikos švieslentė" />
+  <meta property="og:description" content="Ekonomikos augimas, darbo rinka, infliacija, būstas ir viešieji finansai Lietuvoje, palyginti su Latvija, Estija ir euro zona. Asmeninis Stefan Girstmair projektas, atnaujinamas kasdien." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="lt_LT" />
+  <meta property="og:url" content="https://stefangirstmair.github.io/lt-economy-dashboard/lt/" />
+  <meta property="og:image" content="https://stefangirstmair.github.io/lt-economy-dashboard/og-image-lt.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Lietuvos ekonomikos švieslentė: ekonomikos augimo, darbo rinkos ir infliacijos grafikai" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@GirstmairStefan" />
+  <!-- Structured data. Licence: DECISIONS O4 (CC BY 4.0 for the compilation; sources' terms for the statistics). -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Lietuvos ekonomikos švieslentė",
+        "url": "https://stefangirstmair.github.io/lt-economy-dashboard/lt/",
+        "inLanguage": "lt"
+      },
+      {
+        "@type": "Dataset",
+        "name": "Lietuvos ekonomikos rodikliai: ekonomikos augimas, darbo rinka ir infliacija",
+        "description": "Mėnesiniai ir ketvirtiniai Lietuvos rodikliai, palyginti su Latvija, Estija ir euro zona: realusis BVP ir jo sudedamosios dalys, pramonės produkcija, mažmeninė prekyba, ekonominių vertinimų rodiklis, nedarbas, užimtumas, laisvos darbo vietos, darbo užmokestis ir infliacija pagal suderintą vartotojų kainų indeksą (SVKI), grynoji infliacija ir svarbiausios infliacijos sudedamosios dalys. Taip pat būsto kainos, būsto paskolų palūkanų normos, būsto paskolos, valdžios sektoriaus skola ir balansas bei obligacijų pajamingumas. Parengta pagal Eurostato, Valstybės duomenų agentūros ir ECB duomenis, atnaujinama kiekvieną darbo dieną. Asmeninis projektas, o ne oficialus Lietuvos banko leidinys.",
+        "url": "https://stefangirstmair.github.io/lt-economy-dashboard/lt/",
+        "inLanguage": "lt",
+        "creator": { "@type": "Person", "name": "Stefan Girstmair", "url": "https://stefangirstmair.github.io/" },
+        "isBasedOn": ["https://ec.europa.eu/eurostat", "https://dataportal.gov.lt/lt", "https://data.ecb.europa.eu/"],
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "creditText": "Stefan Girstmair, Lietuvos ekonomikos švieslentė; pirminiai duomenys: Eurostatas, Valstybės duomenų agentūra ir ECB",
+        "isAccessibleForFree": true,
+        "spatialCoverage": ["Lietuva", "Latvija", "Estija", "Euro zona"],
+        "keywords": ["Lietuva", "ekonomikos rodikliai", "BVP", "infliacija", "SVKI", "grynoji infliacija", "nedarbo lygis", "vidutinis darbo užmokestis", "atlyginimai", "laisvos darbo vietos", "būsto kainos", "palūkanų normos", "valstybės skola", "Baltijos šalys", "euro zona"]
+      }
+    ]
+  }
+  </script>
+  <!-- Google Analytics (same property as the distribution plotter) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D0HC79KE8B"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-D0HC79KE8B');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Slab:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="alternate" type="application/rss+xml" title="Lietuvos ekonomikos švieslentė: nauji duomenys" href="feed.xml" />
+  <link rel="stylesheet" href="../assets/site.css" />
+  <!-- defer: no render blocking; deferred and module scripts still run in document order (d3, Plot, app.js) -->
+  <script defer src="../vendor/d3-7.9.0.min.js"></script>
+  <script defer src="../vendor/plot-0.6.16.umd.min.js"></script>
+  <script type="module" src="../assets/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <div>
+        <h1>Lietuvos ekonomikos švieslentė</h1>
+        <p class="lede">Ekonomikos augimas, darbo rinka ir infliacija Lietuvoje, palyginti su Latvija, Estija ir euro zona.
+          <br />Autorius – <a href="https://stefangirstmair.github.io/">Stefan Girstmair</a>. Tai asmeninis projektas, o ne oficialus Lietuvos banko leidinys.</p>
+        <p id="updated">Įkeliama…</p>
+      </div>
+      <div class="header-tools"><a class="theme-toggle lang-switch" href="../" hreflang="en" lang="en">English</a><button id="theme-toggle" class="theme-toggle" type="button">Tamsus režimas</button></div>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Skyriai">
+    <div class="inner">
+      <!-- Static links for crawlers and no-JavaScript readers; app.js rebuilds the list -->
+      <ul id="nav-links">
+        <li><a href="#overview" class="active" aria-current="page">Apžvalga</a></li>
+        <li><a href="ekonomikos-augimas/">Ekonomikos augimas</a></li>
+        <li><a href="darbo-rinka/">Darbo rinka</a></li>
+        <li><a href="infliacija/">Infliacija</a></li>
+        <li><a href="bustas/">Būstas</a></li>
+        <li><a href="viesieji-finansai/">Viešieji finansai</a></li>
+      </ul>
+      <div id="range" class="range-control"></div>
+    </div>
+  </nav>
+
+  <main id="content">
+    <noscript><p>Grafikams reikia „JavaScript“. Žemiau aprašyta, kokie duomenys čia pateikiami.</p></noscript>
+    <p class="loading">Įkeliami duomenys…</p>
+  </main>
+
+  <!-- Static text: outside #content, which app.js replaces when the data have loaded -->
+  <div class="about-wrap">
+    <section class="block" id="about">
+      <h2>Apie švieslentę</h2>
+      <p>Čia pateikiami rodikliai, pagal kuriuos ekonomistai, analitikai ir žurnalistai dažniausiai vertina Lietuvos ekonomiką:
+        realusis BVP ir jo sudedamosios dalys, pramonės produkcija, mažmeninė prekyba ir lūkesčiai, nedarbas, užimtumas, laisvos
+        darbo vietos ir darbo užmokestis, taip pat infliacija pagal suderintą vartotojų kainų indeksą (SVKI), grynoji infliacija
+        ir svarbiausių prekių bei paslaugų grupių kainos. Atskiri skyriai skirti būsto kainoms, paskolų palūkanoms ir viešiesiems
+        finansams. Kai yra duomenų, Lietuva rodoma greta Latvijos, Estijos ir euro zonos, kad kiekvieną rodiklį būtų galima
+        vertinti ne atskirai, o palyginti su kaimynais.</p>
+      <p>Naudojami <a href="https://ec.europa.eu/eurostat">Eurostato</a> ir
+        <a href="https://dataportal.gov.lt/lt">Valstybės duomenų agentūros</a> duomenys, o bankų palūkanų normų ir paskolų duomenys – <a href="https://data.ecb.europa.eu/">ECB</a>. Jie atnaujinami kasdien. Augimo tempai
+        apskaičiuojami pagal paskelbtus duomenis ir sutikrinami su Eurostato rodikliais. Kiekvieną grafiką galima peržiūrėti kaip
+        lentelę arba atsisiųsti CSV formatu, o kalendoriuje nurodytos artimiausių duomenų skelbimų datos. Prognozių čia nėra.</p>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <p>Šaltiniai: <a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostatas</a>, <a href="https://dataportal.gov.lt/lt" rel="noopener">Valstybės duomenų agentūra</a> ir <a href="https://data.ecb.europa.eu/" rel="noopener">ECB</a>. Augimo tempai apskaičiuoti pagal paskelbtus duomenis ir sutikrinti su Eurostato rodikliais.</p>
+      <p>Duomenų rinkiniui, skaičiavimams ir grafikams taikoma <a href="https://creativecommons.org/licenses/by/4.0/deed.lt" rel="license noopener">CC BY 4.0</a> licencija. Nurodykite šaltinį: &bdquo;Stefan Girstmair, Lietuvos ekonomikos švieslentė&ldquo;. Pirminei statistikai taikomos ECB, <a href="https://ec.europa.eu/eurostat/help/copyright-notice" rel="noopener">Eurostato</a> ir Valstybės duomenų agentūros naudojimo sąlygos, pagal kurias būtina nurodyti šaltinį. Nė viena iš šių institucijų neatsako už čia perskaičiuotus duomenis.</p>
+      <p>Tai asmeninis Stefan Girstmair projektas, sukurtas laisvalaikiu ir kasdien automatiškai atnaujinamas. Jis nėra
+        oficialus Lietuvos banko ar kitos institucijos leidinys ir nėra jų remiamas. Čia išdėstytos mintys ir galimos klaidos yra
+        tik autoriaus. Lietuvos banko prognozes ir analizę rasite jo
+        <a href="https://www.lb.lt/lt/" rel="noopener">svetainėje</a>.
+        Taip pat žr. autoriaus <a href="https://stefangirstmair.github.io/at-economy-dashboard/">Austrijos ekonomikos švieslentę</a> (anglų kalba).</p>
+      <p>&copy; Stefan Girstmair &mdash; <a href="https://stefangirstmair.github.io/" target="_blank" rel="noopener">svetainė</a> (anglų kalba)</p>
+    </div>
+  </footer>
+</body>
+</html>

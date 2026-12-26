@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lietuvos BVP ir ekonomikos augimas: naujausi duomenys</title>
+  <meta name="description" content="Realiojo BVP augimas Lietuvoje ir kas jį lėmė, pramonės produkcija, mažmeninė prekyba, lūkesčių rodikliai. Palyginimas su Latvija, Estija ir euro zona." />
+  <meta name="theme-color" content="#3b4a1e" />
+  <meta name="author" content="Stefan Girstmair" />
+  <link rel="canonical" href="https://stefangirstmair.github.io/lt-economy-dashboard/lt/ekonomikos-augimas/" />
+  <link rel="alternate" hreflang="en" href="https://stefangirstmair.github.io/lt-economy-dashboard/growth/" />
+  <link rel="alternate" hreflang="lt" href="https://stefangirstmair.github.io/lt-economy-dashboard/lt/ekonomikos-augimas/" />
+  <link rel="alternate" hreflang="x-default" href="https://stefangirstmair.github.io/lt-economy-dashboard/growth/" />
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+  <!-- Sharing previews (Open Graph, X). og-image-lt.png is a fixed picture with no data in it, so it never goes stale. -->
+  <meta property="og:site_name" content="Lietuvos ekonomikos švieslentė" />
+  <meta property="og:title" content="Lietuvos BVP ir ekonomikos augimas: naujausi duomenys" />
+  <meta property="og:description" content="Realiojo BVP augimas Lietuvoje ir kas jį lėmė, pramonės produkcija, mažmeninė prekyba, lūkesčių rodikliai. Palyginimas su Latvija, Estija ir euro zona." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="lt_LT" />
+  <meta property="og:url" content="https://stefangirstmair.github.io/lt-economy-dashboard/lt/ekonomikos-augimas/" />
+  <meta property="og:image" content="https://stefangirstmair.github.io/lt-economy-dashboard/og-image-lt.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Lietuvos ekonomikos švieslentė: ekonomikos augimo, darbo rinkos ir infliacijos grafikai" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@GirstmairStefan" />
+  <!-- Structured data. No licence is declared until DECISIONS O4 is resolved. -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"inLanguage":"lt","name":"Lietuvos BVP ir ekonomikos augimas: naujausi duomenys","isPartOf":{"name":"Lietuvos ekonomikos švieslentė","@type":"WebSite","url":"https://stefangirstmair.github.io/lt-economy-dashboard/lt/"},"author":{"name":"Stefan Girstmair","@type":"Person","url":"https://stefangirstmair.github.io/"},"dateModified":"2026-12-18","@type":"WebPage","description":"Realiojo BVP augimas Lietuvoje ir kas jį lėmė, pramonės produkcija, mažmeninė prekyba, lūkesčių rodikliai. Palyginimas su Latvija, Estija ir euro zona.","url":"https://stefangirstmair.github.io/lt-economy-dashboard/lt/ekonomikos-augimas/"},{"itemListElement":[{"name":"Lietuvos ekonomikos švieslentė","item":"https://stefangirstmair.github.io/lt-economy-dashboard/lt/","position":1,"@type":"ListItem"},{"name":"Ekonomikos augimas","item":"https://stefangirstmair.github.io/lt-economy-dashboard/lt/ekonomikos-augimas/","position":2,"@type":"ListItem"}],"@type":"BreadcrumbList"}]}</script>
+  <!-- Google Analytics (same property as the distribution plotter) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D0HC79KE8B"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-D0HC79KE8B');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Slab:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="alternate" type="application/rss+xml" title="Lietuvos ekonomikos švieslentė: nauji duomenys" href="../feed.xml" />
+  <link rel="stylesheet" href="../../assets/site.css" />
+  <!-- defer: no render blocking; deferred and module scripts still run in document order (d3, Plot, app.js) -->
+  <script defer src="../../vendor/d3-7.9.0.min.js"></script>
+  <script defer src="../../vendor/plot-0.6.16.umd.min.js"></script>
+  <script type="module" src="../../assets/app.js"></script>
+</head>
+<body data-section="growth">
+  <header class="site-header">
+    <div class="inner">
+      <div>
+        <h1>Lietuvos ekonomikos augimas</h1>
+        <p class="lede">BVP, jo augimo veiksniai ir mėnesiniai rodikliai, rodantys, kuria kryptimi juda ekonomika. Tai <a href="../">Lietuvos ekonomikos švieslentės</a> dalis.
+          <br />Autorius – <a href="https://stefangirstmair.github.io/">Stefan Girstmair</a>. Tai asmeninis projektas, o ne oficialus Lietuvos banko leidinys.</p>
+        <p id="updated">Įkeliama…</p>
+      </div>
+      <div class="header-tools"><a class="theme-toggle lang-switch" href="../../growth/" hreflang="en" lang="en">English</a><button id="theme-toggle" class="theme-toggle" type="button">Tamsus režimas</button></div>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Skyriai">
+    <div class="inner">
+      <!-- Static links for crawlers and no-JavaScript readers; app.js rebuilds the list -->
+      <ul id="nav-links">
+        <li><a href="../#overview">Apžvalga</a></li>
+        <li><a href="../ekonomikos-augimas/" class="active" aria-current="page">Ekonomikos augimas</a></li>
+        <li><a href="../darbo-rinka/">Darbo rinka</a></li>
+        <li><a href="../infliacija/">Infliacija</a></li>
+        <li><a href="../bustas/">Būstas</a></li>
+        <li><a href="../viesieji-finansai/">Viešieji finansai</a></li>
+      </ul>
+      <div id="range" class="range-control"></div>
+    </div>
+  </nav>
+
+  <div class="about-wrap latest-wrap">
+    <section class="block" id="latest">
+      <h2>Naujausi rodikliai</h2>
+      <div class="static-table"><table><thead><tr><th>Rodiklis</th><th>Laikotarpis</th><th class="num">Lietuva</th><th class="num">Ankstesnis laikotarpis</th><th class="num">Euro zona</th><th>Palyginimas</th></tr></thead><tbody>
+<tr><td>Realusis BVP <small>(Pokytis per metus, %)</small></td><td>2026 m. III ketv.</td><td class="num main">2,4 %</td><td class="num">3,9 %</td><td class="num">1,3 %</td><td class="ctx">Mažiausia reikšmė nuo 2024 m. III ketv.</td></tr>
+<tr><td>Realusis BVP <small>(Pokytis per ketvirtį, %)</small></td><td>2026 m. III ketv.</td><td class="num main">−0,8 %</td><td class="num">1,4 %</td><td class="num">0,4 %</td><td class="ctx">Mažiausia reikšmė nuo 2022 m. IV ketv.</td></tr>
+<tr><td>Namų ūkių vartojimas, palyginamosiomis kainomis <small>(Pokytis per metus, %)</small></td><td>2026 m. III ketv.</td><td class="num main">2,9 %</td><td class="num">5,0 %</td><td class="num">–</td><td class="ctx">10 metų vidurkis 2,7 %</td></tr>
+<tr><td>Bendrojo pagrindinio kapitalo formavimas, palyginamosiomis kainomis <small>(Pokytis per metus, %)</small></td><td>2026 m. III ketv.</td><td class="num main">2,0 %</td><td class="num">9,7 %</td><td class="num">–</td><td class="ctx">10 metų vidurkis 6,1 %</td></tr>
+<tr><td>Prekių ir paslaugų eksportas, palyginamosiomis kainomis <small>(Pokytis per metus, %)</small></td><td>2026 m. III ketv.</td><td class="num main">5,3 %</td><td class="num">9,1 %</td><td class="num">–</td><td class="ctx">10 metų vidurkis 6,9 %</td></tr>
+<tr><td>Pramonės produkcija <small>(Pokytis per metus, 3 mėn. slankusis vidurkis, %)</small></td><td>2026 m. spalis</td><td class="num main">7,5 %</td><td class="num">5,6 %</td><td class="num">−0,8 %</td><td class="ctx">10 metų vidurkis 4,9 %</td></tr>
+<tr><td>Mažmeninė prekyba, palyginamosiomis kainomis <small>(Pokytis per metus, 3 mėn. slankusis vidurkis, %)</small></td><td>2026 m. spalis</td><td class="num main">4,8 %</td><td class="num">5,2 %</td><td class="num">0,6 %</td><td class="ctx">10 metų vidurkis 4,7 %</td></tr>
+<tr><td>Ekonominių vertinimų rodiklis <small>(indeksas, ilgalaikis vidurkis = 100)</small></td><td>2026 m. lapkritis</td><td class="num main">103,8</td><td class="num">102,6</td><td class="num">95,8</td><td class="ctx">10 metų vidurkis 102,9</td></tr>
+<tr><td>Einamosios sąskaitos balansas <small>(4 ketv. slankusis vidurkis)</small></td><td>2026 m. II ketv.</td><td class="num main">−0,8 %</td><td class="num">−0,1 %</td><td class="num">–</td><td class="ctx">10 metų vidurkis 0,2 %</td></tr>
+<tr><td>BVP vienam gyventojui, palyginti su ES <small>(palyginti su ES vidurkiu, %)</small></td><td>2025 m.</td><td class="num main">87,5 %</td><td class="num">87,8 %</td><td class="num">103,2 %</td><td class="ctx">10 metų vidurkis 84,0 %</td></tr>
+<tr><td>Kainų lygis, palyginti su ES <small>(palyginti su ES vidurkiu, %)</small></td><td>2025 m.</td><td class="num main">82,4 %</td><td class="num">79,2 %</td><td class="num">103,6 %</td><td class="ctx">Didžiausia reikšmė nuo duomenų pradžios 1995 m.</td></tr>
+</tbody></table></div>
+      <p>Euro zonos duomenys rodomi, kai jau paskelbti to paties laikotarpio rodikliai.</p>
+    </section>
+  </div>
+
+  <main id="content">
+    <noscript><p>Grafikams reikia „JavaScript“. Naujausius rodiklius ir paaiškinimus matysite ir be jos.</p></noscript>
+    <p class="loading">Įkeliami duomenys…</p>
+  </main>
+
+  <div class="about-wrap">
+    <section class="block" id="about">
+      <h2>Kaip suprasti šiuos rodiklius</h2>
+      <p>Bendrasis vidaus produktas (BVP) parodo, kiek šalyje per tam tikrą laiką pagaminta prekių ir suteikta paslaugų. Realusis BVP skaičiuojamas palyginamosiomis kainomis, todėl matyti, ar iš tiesų sukuriama daugiau, ar tik pakilo kainos. BVP skelbiamas kas ketvirtį. Grafike pirmiausia rodomas pokytis per metus, o mygtukais galima pasirinkti pokytį per ketvirtį. Jis anksčiau parodo ekonomikos lūžius, bet labiau svyruoja.</p>
+      <p>Kitame grafike matyti, kas lėmė BVP augimą: namų ūkių ir valdžios sektoriaus vartojimas, investicijos, grynasis eksportas (eksportas atėmus importą) ar atsargos, tai yra pagamintos arba nupirktos, bet dar neparduotos prekės. Atsargos apskaičiuojamos kaip likutis, kurio nepaaiškina kitos sudedamosios dalys, todėl į jas patenka ir statistiniai neatitikimai. Dėl to šį rodiklį reikėtų vertinti apdairiai.</p>
+      <p>Kadangi BVP skelbiamas tik kartą per ketvirtį, čia pateikiami ir mėnesiniai rodikliai. Pramonės produkcija ir mažmeninė prekyba rodo, kiek iš tiesų pagaminta ir parduota. Ekonominių vertinimų ir vartotojų pasitikėjimo rodikliai sudaromi pagal apklausas. Jie paskelbiami anksčiau, tačiau atspindi įmonių ir gyventojų nuotaikas, o ne tikruosius jų veiksmus.</p>
+      <p>Pirmasis paskelbtas BVP skaičius dažnai yra išankstinis įvertis. Jis remiasi dar ne visais duomenimis, todėl vėliau gali būti patikslintas. Kai yra duomenų, Lietuva lyginama su Latvija, Estija ir euro zona.</p>
+      <p>Paskutiniai grafikai skirti ilgesnio laikotarpio tendencijoms. Einamosios sąskaitos balansas parodo, ar šalis užsienyje uždirba daugiau, nei ten išleidžia. Iš BVP vienam gyventojui ir kainų lygio, palyginti su ES vidurkiu, matyti, kiek Lietuva priartėjo prie kitų ES šalių: šaliai turtėjant, pajamos ir kainos paprastai kyla kartu.</p>
+    </section>
+    <section class="block" id="sources">
+      <h2>Šaltiniai</h2>
+      <div class="static-table"><table><thead><tr><th>Rodiklis (Lietuva)</th><th>Šaltinis</th><th>Duomenų rinkinys</th></tr></thead><tbody>
+<tr><td>Realusis BVP</td><td><a href="https://dataportal.gov.lt/lt" rel="noopener">Valstybės duomenų agentūra</a>; <a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostatas</a></td><td>Apskaičiuota pagal šaltinio duomenis</td></tr>
+<tr><td>BVP augimas</td><td><a href="https://dataportal.gov.lt/lt" rel="noopener">Valstybės duomenų agentūra</a></td><td>Apskaičiuota pagal šaltinio duomenis</td></tr>
+<tr><td>Namų ūkių vartojimas, palyginamosiomis kainomis</td><td><a href="https://dataportal.gov.lt/lt" rel="noopener">Valstybės duomenų agentūra</a></td><td><a href="https://dataportal.gov.lt/lt/datasets/sd005215" rel="noopener">S7R208_M2110107_2</a></td></tr>
+<tr><td>Bendrojo pagrindinio kapitalo formavimas, palyginamosiomis kainomis</td><td><a href="https://dataportal.gov.lt/lt" rel="noopener">Valstybės duomenų agentūra</a></td><td><a href="https://dataportal.gov.lt/lt/datasets/sd005215" rel="noopener">S7R208_M2110107_2</a></td></tr>
+<tr><td>Prekių ir paslaugų eksportas, palyginamosiomis kainomis</td><td><a href="https://dataportal.gov.lt/lt" rel="noopener">Valstybės duomenų agentūra</a></td><td><a href="https://dataportal.gov.lt/lt/datasets/sd005215" rel="noopener">S7R208_M2110107_2</a></td></tr>
+<tr><td>Prekių ir paslaugų importas, palyginamosiomis kainomis</td><td><a href="https://dataportal.gov.lt/lt" rel="noopener">Valstybės duomenų agentūra</a></td><td><a href="https://dataportal.gov.lt/lt/datasets/sd005215" rel="noopener">S7R208_M2110107_2</a></td></tr>
+<tr><td>Pramonės produkcija</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostatas</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=en" rel="noopener">sts_inpr_m</a></td></tr>
+<tr><td>Mažmeninė prekyba, palyginamosiomis kainomis</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostatas</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/sts_trtu_m/default/table?lang=en" rel="noopener">sts_trtu_m</a></td></tr>
+<tr><td>Ekonominių vertinimų rodiklis</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostatas</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/ei_bssi_m_r2/default/table?lang=en" rel="noopener">ei_bssi_m_r2</a></td></tr>
+<tr><td>Vartotojų pasitikėjimo rodiklis</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostatas</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/ei_bssi_m_r2/default/table?lang=en" rel="noopener">ei_bssi_m_r2</a></td></tr>
+<tr><td>Einamosios sąskaitos balansas</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostatas</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/bop_gdp6_q/default/table?lang=en" rel="noopener">bop_gdp6_q</a></td></tr>
+<tr><td>BVP vienam gyventojui, palyginti su ES</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostatas</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/nama_10_pc/default/table?lang=en" rel="noopener">nama_10_pc</a></td></tr>
+<tr><td>Kainų lygis, palyginti su ES</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostatas</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind_1/default/table?lang=en" rel="noopener">prc_ppp_ind_1</a></td></tr>
+</tbody></table></div>
+      <p>Kiekvieną grafiką galima peržiūrėti kaip lentelę arba atsisiųsti CSV formatu. Oficialūs duomenys:
+        <a href="https://ec.europa.eu/eurostat">Eurostatas</a> ir
+        <a href="https://dataportal.gov.lt/lt">Valstybės duomenų agentūra</a>.
+        Artimiausi skelbimai: <a href="../#calendar">duomenų skelbimo kalendorius</a>.</p>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <p>Šaltiniai: <a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostatas</a>, <a href="https://dataportal.gov.lt/lt" rel="noopener">Valstybės duomenų agentūra</a> ir <a href="https://data.ecb.europa.eu/" rel="noopener">ECB</a>. Augimo tempai apskaičiuoti pagal paskelbtus duomenis ir sutikrinti su Eurostato rodikliais.</p>
+      <p>Duomenų rinkiniui, skaičiavimams ir grafikams taikoma <a href="https://creativecommons.org/licenses/by/4.0/deed.lt" rel="license noopener">CC BY 4.0</a> licencija. Nurodykite šaltinį: &bdquo;Stefan Girstmair, Lietuvos ekonomikos švieslentė&ldquo;. Pirminei statistikai taikomos ECB, <a href="https://ec.europa.eu/eurostat/help/copyright-notice" rel="noopener">Eurostato</a> ir Valstybės duomenų agentūros naudojimo sąlygos, pagal kurias būtina nurodyti šaltinį. Nė viena iš šių institucijų neatsako už čia perskaičiuotus duomenis.</p>
+      <p>Tai asmeninis Stefan Girstmair projektas, sukurtas laisvalaikiu ir kasdien automatiškai atnaujinamas. Jis nėra
+        oficialus Lietuvos banko ar kitos institucijos leidinys ir nėra jų remiamas. Čia išdėstytos mintys ir galimos klaidos yra
+        tik autoriaus. Lietuvos banko prognozes ir analizę rasite jo
+        <a href="https://www.lb.lt/lt/" rel="noopener">svetainėje</a>.
+        Taip pat žr. autoriaus <a href="https://stefangirstmair.github.io/at-economy-dashboard/">Austrijos ekonomikos švieslentę</a> (anglų kalba).</p>
+      <p>&copy; Stefan Girstmair &mdash; <a href="https://stefangirstmair.github.io/" target="_blank" rel="noopener">svetainė</a> (anglų kalba)</p>
+    </div>
+  </footer>
+</body>
+</html>

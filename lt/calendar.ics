@@ -1,0 +1,231 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lithuanian Economy Dashboard//Release calendar//LT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Lietuvos ekonomika: duomenų skelbimo kalendorius
+BEGIN:VEVENT
+UID:statistics-lithuania-hicp-flash-lithuania-dec-2026-lt@lt-economy-dashboard
+DTSTAMP:20261229T070000Z
+DTSTART:20261229T070000Z
+DTEND:20261229T071500Z
+SUMMARY:Infliacija pagal SVKI\, Lietuva (2026 m. gruodis)
+DESCRIPTION:Šaltinis: Valstybės duomenų agentūra
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-lithuania-industrial-production-lithuania-nov-2026-lt@lt-economy-dashboard
+DTSTAMP:20261229T070000Z
+DTSTART:20261229T070000Z
+DTEND:20261229T071500Z
+SUMMARY:Pramonės produkcija\, Lietuva (2026 m. lapkritis)
+DESCRIPTION:Šaltinis: Valstybės duomenų agentūra
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-lithuania-retail-trade-lithuania-nov-2026-lt@lt-economy-dashboard
+DTSTAMP:20261229T070000Z
+DTSTART:20261229T070000Z
+DTEND:20261229T071500Z
+SUMMARY:Mažmeninė prekyba\, Lietuva (2026 m. lapkritis)
+DESCRIPTION:Šaltinis: Valstybės duomenų agentūra
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-lithuania-unemployment-rate-lithuania-nov-2026-lt@lt-economy-dashboard
+DTSTAMP:20261231T070000Z
+DTSTART:20261231T070000Z
+DTEND:20261231T071500Z
+SUMMARY:Nedarbo lygis\, Lietuva (2026 m. lapkritis)
+DESCRIPTION:Šaltinis: Valstybės duomenų agentūra
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-hicp-flash-euro-area-countries-dec-2026-lt@lt-economy-dashboard
+DTSTAMP:20270106T110000Z
+DTSTART:20270106T110000Z
+DTEND:20270106T111500Z
+SUMMARY:Infliacija pagal SVKI\, euro zonos šalys (2026 m. gruodis)
+DESCRIPTION:Šaltinis: Eurostatas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-unemployment-eu-countries-nov-2026-lt@lt-economy-dashboard
+DTSTAMP:20270107T110000Z
+DTSTART:20270107T110000Z
+DTEND:20270107T111500Z
+SUMMARY:Nedarbas\, ES šalys (2026 m. lapkritis)
+DESCRIPTION:Šaltinis: Eurostatas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-economic-sentiment-and-confidence-dec-2026-lt@lt-economy-dashboard
+DTSTAMP:20270108T110000Z
+DTSTART:20270108T110000Z
+DTEND:20270108T111500Z
+SUMMARY:Ekonominių vertinimų ir pasitikėjimo rodikliai (2026 m. gruodis)
+DESCRIPTION:Šaltinis: Eurostatas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-retail-trade-volume-eu-countries-nov-2026-lt@lt-economy-dashboard
+DTSTAMP:20270108T110000Z
+DTSTART:20270108T110000Z
+DTEND:20270108T111500Z
+SUMMARY:Mažmeninė prekyba\, ES šalys (2026 m. lapkritis)
+DESCRIPTION:Šaltinis: Eurostatas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-house-prices-eu-countries-q3-2026-lt@lt-economy-dashboard
+DTSTAMP:20270111T110000Z
+DTSTART:20270111T110000Z
+DTEND:20270111T111500Z
+SUMMARY:Būsto kainos\, ES šalys (2026 m. III ketv.)
+DESCRIPTION:Šaltinis: Eurostatas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-industrial-production-eu-countries-nov-2026-lt@lt-economy-dashboard
+DTSTAMP:20270114T110000Z
+DTSTART:20270114T110000Z
+DTEND:20270114T111500Z
+SUMMARY:Pramonės produkcija\, ES šalys (2026 m. lapkritis)
+DESCRIPTION:Šaltinis: Eurostatas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-gdp-and-employment-eu-countries-q3-2026-lt@lt-economy-dashboard
+DTSTAMP:20270119T110000Z
+DTSTART:20270119T110000Z
+DTEND:20270119T111500Z
+SUMMARY:BVP ir užimtumas\, ES šalys (2026 m. III ketv.)
+DESCRIPTION:Šaltinis: Eurostatas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-hicp-by-component-eu-countries-dec-2026-lt@lt-economy-dashboard
+DTSTAMP:20270119T110000Z
+DTSTART:20270119T110000Z
+DTEND:20270119T111500Z
+SUMMARY:Infliacijos pagal SVKI sudedamosios dalys\, ES šalys (2026 m. gruodis)
+DESCRIPTION:Šaltinis: Eurostatas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-economic-sentiment-and-confidence-jan-2027-lt@lt-economy-dashboard
+DTSTAMP:20270128T110000Z
+DTSTART:20270128T110000Z
+DTEND:20270128T111500Z
+SUMMARY:Ekonominių vertinimų ir pasitikėjimo rodikliai (2027 m. sausis)
+DESCRIPTION:Šaltinis: Eurostatas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-gdp-preliminary-flash-euro-area-q4-2026-lt@lt-economy-dashboard
+DTSTAMP:20270129T110000Z
+DTSTART:20270129T110000Z
+DTEND:20270129T111500Z
+SUMMARY:BVP\, pirmasis įvertis\, euro zona (2026 m. IV ketv.)
+DESCRIPTION:Šaltinis: Eurostatas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-unemployment-eu-countries-dec-2026-lt@lt-economy-dashboard
+DTSTAMP:20270201T110000Z
+DTSTART:20270201T110000Z
+DTEND:20270201T111500Z
+SUMMARY:Nedarbas\, ES šalys (2026 m. gruodis)
+DESCRIPTION:Šaltinis: Eurostatas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-hicp-flash-euro-area-countries-jan-2027-lt@lt-economy-dashboard
+DTSTAMP:20270202T110000Z
+DTSTART:20270202T110000Z
+DTEND:20270202T111500Z
+SUMMARY:Infliacija pagal SVKI\, euro zonos šalys (2027 m. sausis)
+DESCRIPTION:Šaltinis: Eurostatas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-retail-trade-volume-eu-countries-dec-2026-lt@lt-economy-dashboard
+DTSTAMP:20270205T110000Z
+DTSTART:20270205T110000Z
+DTEND:20270205T111500Z
+SUMMARY:Mažmeninė prekyba\, ES šalys (2026 m. gruodis)
+DESCRIPTION:Šaltinis: Eurostatas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-industrial-production-eu-countries-dec-2026-lt@lt-economy-dashboard
+DTSTAMP:20270212T110000Z
+DTSTART:20270212T110000Z
+DTEND:20270212T111500Z
+SUMMARY:Pramonės produkcija\, ES šalys (2026 m. gruodis)
+DESCRIPTION:Šaltinis: Eurostatas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-gdp-and-employment-flash-euro-area-q4-2026-lt@lt-economy-dashboard
+DTSTAMP:20270215T110000Z
+DTSTART:20270215T110000Z
+DTEND:20270215T111500Z
+SUMMARY:BVP ir užimtumas\, euro zona (2026 m. IV ketv.)
+DESCRIPTION:Šaltinis: Eurostatas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-hicp-by-component-eu-countries-jan-2027-lt@lt-economy-dashboard
+DTSTAMP:20270224T110000Z
+DTSTART:20270224T110000Z
+DTEND:20270224T111500Z
+SUMMARY:Infliacijos pagal SVKI sudedamosios dalys\, ES šalys (2027 m. sausis)
+DESCRIPTION:Šaltinis: Eurostatas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-economic-sentiment-and-confidence-feb-2027-lt@lt-economy-dashboard
+DTSTAMP:20270225T110000Z
+DTSTART:20270225T110000Z
+DTEND:20270225T111500Z
+SUMMARY:Ekonominių vertinimų ir pasitikėjimo rodikliai (2027 m. vasaris)
+DESCRIPTION:Šaltinis: Eurostatas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-hicp-flash-euro-area-countries-feb-2027-lt@lt-economy-dashboard
+DTSTAMP:20270302T110000Z
+DTSTART:20270302T110000Z
+DTEND:20270302T111500Z
+SUMMARY:Infliacija pagal SVKI\, euro zonos šalys (2027 m. vasaris)
+DESCRIPTION:Šaltinis: Eurostatas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-unemployment-eu-countries-jan-2027-lt@lt-economy-dashboard
+DTSTAMP:20270304T110000Z
+DTSTART:20270304T110000Z
+DTEND:20270304T111500Z
+SUMMARY:Nedarbas\, ES šalys (2027 m. sausis)
+DESCRIPTION:Šaltinis: Eurostatas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-gdp-and-employment-eu-countries-q4-2026-lt@lt-economy-dashboard
+DTSTAMP:20270305T110000Z
+DTSTART:20270305T110000Z
+DTEND:20270305T111500Z
+SUMMARY:BVP ir užimtumas\, ES šalys (2026 m. IV ketv.)
+DESCRIPTION:Šaltinis: Eurostatas
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-retail-trade-volume-eu-countries-jan-2027-lt@lt-economy-dashboard
+DTSTAMP:20270305T110000Z
+DTSTART:20270305T110000Z
+DTEND:20270305T111500Z
+SUMMARY:Mažmeninė prekyba\, ES šalys (2027 m. sausis)
+DESCRIPTION:Šaltinis: Eurostatas
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

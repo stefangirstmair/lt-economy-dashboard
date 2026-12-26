@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Lietuvos ekonomikos švieslentė: nauji duomenys</title>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/lt/</link>
+  <atom:link href="https://stefangirstmair.github.io/lt-economy-dashboard/lt/feed.xml" rel="self" type="application/rss+xml" />
+  <description>Trumpai apie kiekvieną naują Lietuvos ekonomikos rodiklį: augimas, darbo rinka, kainos, būstas ir viešieji finansai.</description>
+  <language>lt</language>
+  <item>
+  <title>BVP vienam gyventojui, palyginti su ES vidurkiu: 87,5 % (2025 m.)</title>
+  <description>Mažiau nei 2024 m. (87,8 %). 10 metų vidurkis: 84,0 %. Euro zona: 103,2 %.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/lt/ekonomikos-augimas/</link>
+  <guid isPermaLink="false">gdp_pc_pps.LT/2025 m.</guid>
+  <pubDate>Fri, 18 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Darbo sąnaudų indeksas, pokytis per metus: 8,8 % (2026 m. III ketv.)</title>
+  <description>Mažiau nei 2026 m. II ketv. (9,6 %). 10 metų vidurkis: 9,9 %. Euro zona: 3,4 %.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/lt/darbo-rinka/</link>
+  <guid isPermaLink="false">lci.LT/2026 m. III ketv.</guid>
+  <pubDate>Thu, 17 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>10 metų Vyriausybės obligacijų pajamingumas: 4,4 % (2026 m. lapkritis)</title>
+  <description>Mažiau nei 2026 m. spalį (4,6 %). 10 metų vidurkis: 1,4 %.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/lt/viesieji-finansai/</link>
+  <guid isPermaLink="false">gov_yield.LT/2026 m. lapkritis</guid>
+  <pubDate>Fri, 11 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Pramonės produkcija, per metus: 10,6 % (2026 m. spalis)</title>
+  <description>Daugiau nei 2026 m. rugsėjį (8,6 %). Didžiausia reikšmė nuo 2022 m. rugpjūčio mėn. 10 metų vidurkis: 4,9 %. Euro zona: −0,4 %.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/lt/ekonomikos-augimas/</link>
+  <guid isPermaLink="false">industrial_production.LT/2026 m. spalis</guid>
+  <pubDate>Thu, 03 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Nedarbo lygis: 6,6 % (2026 m. spalis)</title>
+  <description>Mažiau nei 2026 m. rugsėjį (6,7 %). 10 metų vidurkis: 6,9 %. Euro zona: 6,6 %.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/lt/darbo-rinka/</link>
+  <guid isPermaLink="false">unemp_rate.LT/2026 m. spalis</guid>
+  <pubDate>Wed, 02 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Vidutinis bruto darbo užmokestis, pokytis per metus: 9,6 % (2026 m. III ketv.)</title>
+  <description>Mažiau nei 2026 m. II ketv. (10,1 %). 10 metų vidurkis: 10,4 %.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/lt/darbo-rinka/</link>
+  <guid isPermaLink="false">wages.LT/2026 m. III ketv.</guid>
+  <pubDate>Wed, 02 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Mažmeninė prekyba palyginamosiomis kainomis, pokytis per metus: 4,6 % (2026 m. spalis)</title>
+  <description>Mažiau nei 2026 m. rugsėjį (5,8 %). 10 metų vidurkis: 4,6 %. Euro zona: 0,3 %.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/lt/ekonomikos-augimas/</link>
+  <guid isPermaLink="false">retail_trade.LT/2026 m. spalis</guid>
+  <pubDate>Wed, 02 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Infliacija (SVKI): 6,0 % (2026 m. lapkritis)</title>
+  <description>Mažiau nei 2026 m. spalį (6,1 %). 10 metų vidurkis: 5,1 %. Euro zona: 3,7 %. Didžiausią įtaką darė: energija +3,3 proc. p., paslaugos +1,8 proc. p.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/lt/infliacija/</link>
+  <guid isPermaLink="false">hicp.LT/2026 m. lapkritis</guid>
+  <pubDate>Tue, 01 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Grynoji infliacija: 3,5 % (2026 m. lapkritis)</title>
+  <description>Mažiau nei 2026 m. spalį (3,8 %). 10 metų vidurkis: 4,2 %. Euro zona: 2,4 %.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/lt/infliacija/</link>
+  <guid isPermaLink="false">hicp_core.LT/2026 m. lapkritis</guid>
+  <pubDate>Tue, 01 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Ekonominių vertinimų rodiklis (vidurkis = 100): 103,8 (2026 m. lapkritis)</title>
+  <description>Daugiau nei 2026 m. spalį (102,6). 10 metų vidurkis: 102,9. Euro zona: 95,8.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/lt/ekonomikos-augimas/</link>
+  <guid isPermaLink="false">esi.LT/2026 m. lapkritis</guid>
+  <pubDate>Fri, 27 Nov 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Realusis BVP, pokytis per metus: 2,4 % (2026 m. III ketv.)</title>
+  <description>Mažiau nei 2026 m. II ketv. (3,9 %). Mažiausia reikšmė nuo 2024 m. III ketv. 10 metų vidurkis: 3,4 %. Euro zona: 1,3 %. Palyginti su ankstesniu ketvirčiu: −0,8 %. Didžiausią įtaką ketvirtiniam pokyčiui darė: investicijos −1,1 proc. p., grynasis eksportas +0,7 proc. p.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/lt/ekonomikos-augimas/</link>
+  <guid isPermaLink="false">gdp_real.LT/2026 m. III ketv.</guid>
+  <pubDate>Mon, 16 Nov 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Užimtųjų skaičius, per metus: 0,0 % (2026 m. III ketv.)</title>
+  <description>Mažiau nei 2026 m. II ketv. (0,3 %). 10 metų vidurkis: 0,9 %. Euro zona: 0,4 %.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/lt/darbo-rinka/</link>
+  <guid isPermaLink="false">employment.LT/2026 m. III ketv.</guid>
+  <pubDate>Mon, 16 Nov 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Valdžios sektoriaus skola, palyginti su BVP: 43,8 % (2026 m. II ketv.)</title>
+  <description>Daugiau nei 2026 m. I ketv. (42,1 %). Didžiausia reikšmė nuo 2021 m. III ketv. 10 metų vidurkis: 38,9 %. Euro zona: 88,8 %.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/lt/viesieji-finansai/</link>
+  <guid isPermaLink="false">gov_debt.LT/2026 m. II ketv.</guid>
+  <pubDate>Thu, 12 Nov 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Einamosios sąskaitos balansas, palyginti su BVP, 4 ketv. vidurkis: −0,8 % (2026 m. II ketv.)</title>
+  <description>Mažiau nei 2026 m. I ketv. (−0,2 %). 10 metų vidurkis: 0,2 %.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/lt/ekonomikos-augimas/</link>
+  <guid isPermaLink="false">current_account.LT/2026 m. II ketv.</guid>
+  <pubDate>Thu, 29 Oct 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Valdžios sektoriaus balansas, palyginti su BVP, 4 ketv. vidurkis: −1,8 % (2026 m. II ketv.)</title>
+  <description>Mažiau nei 2026 m. I ketv. (−1,6 %). 10 metų vidurkis: −1,0 %. Euro zona: −3,2 %.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/lt/viesieji-finansai/</link>
+  <guid isPermaLink="false">gov_balance.LT/2026 m. II ketv.</guid>
+  <pubDate>Wed, 21 Oct 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Būsto kainos, per metus: 14,3 % (2026 m. II ketv.)</title>
+  <description>Daugiau nei 2026 m. I ketv. (11,9 %). Didžiausia reikšmė nuo 2022 m. IV ketv. 10 metų vidurkis: 10,5 %. Euro zona: 4,0 %.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/lt/bustas/</link>
+  <guid isPermaLink="false">house_prices.LT/2026 m. II ketv.</guid>
+  <pubDate>Thu, 01 Oct 2026 10:30:00 +0000</pubDate>
+</item>
+</channel>
+</rss>
