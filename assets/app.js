@@ -182,7 +182,7 @@ function newsCard() {
   }).catch(() => list.replaceChildren(el("li", {}, t("The summaries could not be loaded."))));
   return el("div", { class: "card" }, el("h3", {}, t("What's new")),
     el("p", { class: "subtitle" }, t("Key figures for Lithuania, newest first. Click a name to see the chart."), " ",
-      el("a", { href: `${HOME}feed.xml` }, t("Follow by RSS"))), list, more);
+      el("a", { href: pageUrl({ id: "follow", slug: "follow" }) }, t("Follow by email, RSS or calendar"))), list, more);
 }
 
 // ── "At a glance": each quarter's rank in the indicator's own history since 2005 ───────────────────────
@@ -880,7 +880,22 @@ function setupLanguageLink() {
   }
 }
 
+// Page "Follow" (follow/, src/sitegen.jl): static text without charts; add the copy buttons
+async function followPage() {
+  setupLanguageLink();
+  await loadLang(ROOT).catch(() => {});
+  setupTheme();
+  for (const row of document.querySelectorAll(".copy-row")) {
+    const btn = el("button", { type: "button", onclick: async () => {
+      try { await navigator.clipboard.writeText(row.querySelector("code").textContent); btn.textContent = t("Copied"); setTimeout(() => { btn.textContent = t("Copy"); }, 1500); }
+      catch { getSelection().selectAllChildren(row.querySelector("code")); }
+    } }, t("Copy"));
+    row.append(btn);
+  }
+}
+
 async function main() {
+  if (PAGE === "follow") return followPage();
   const root = document.getElementById("content");
   setupLanguageLink();
   try {

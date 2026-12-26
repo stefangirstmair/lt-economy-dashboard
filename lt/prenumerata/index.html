@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lietuvos ekonomikos duomenys el. paštu, RSS ir kalendoriuje</title>
+  <meta name="description" content="Naujausi Lietuvos ekonomikos rodikliai el. paštu arba naujienų skaitytuvėje, o BVP, infliacijos ir darbo rinkos duomenų skelbimo datos – jūsų kalendoriuje." />
+  <meta name="theme-color" content="#3b4a1e" />
+  <meta name="author" content="Stefan Girstmair" />
+  <link rel="canonical" href="https://stefangirstmair.github.io/lt-economy-dashboard/lt/prenumerata/" />
+  <link rel="alternate" hreflang="en" href="https://stefangirstmair.github.io/lt-economy-dashboard/follow/" />
+  <link rel="alternate" hreflang="lt" href="https://stefangirstmair.github.io/lt-economy-dashboard/lt/prenumerata/" />
+  <link rel="alternate" hreflang="x-default" href="https://stefangirstmair.github.io/lt-economy-dashboard/follow/" />
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+  <!-- Sharing previews (Open Graph, X). og-image-lt.png is a fixed picture with no data in it, so it never goes stale. -->
+  <meta property="og:site_name" content="Lietuvos ekonomikos švieslentė" />
+  <meta property="og:title" content="Lietuvos ekonomikos duomenys el. paštu, RSS ir kalendoriuje" />
+  <meta property="og:description" content="Naujausi Lietuvos ekonomikos rodikliai el. paštu arba naujienų skaitytuvėje, o BVP, infliacijos ir darbo rinkos duomenų skelbimo datos – jūsų kalendoriuje." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="lt_LT" />
+  <meta property="og:url" content="https://stefangirstmair.github.io/lt-economy-dashboard/lt/prenumerata/" />
+  <meta property="og:image" content="https://stefangirstmair.github.io/lt-economy-dashboard/og-image-lt.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Lietuvos ekonomikos švieslentė: ekonomikos augimo, darbo rinkos ir infliacijos grafikai" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@GirstmairStefan" />
+  <!-- Structured data. No licence is declared until DECISIONS O4 is resolved. -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"inLanguage":"lt","name":"Lietuvos ekonomikos duomenys el. paštu, RSS ir kalendoriuje","isPartOf":{"name":"Lietuvos ekonomikos švieslentė","@type":"WebSite","url":"https://stefangirstmair.github.io/lt-economy-dashboard/lt/"},"author":{"name":"Stefan Girstmair","@type":"Person","url":"https://stefangirstmair.github.io/"},"@type":"WebPage","description":"Naujausi Lietuvos ekonomikos rodikliai el. paštu arba naujienų skaitytuvėje, o BVP, infliacijos ir darbo rinkos duomenų skelbimo datos – jūsų kalendoriuje.","url":"https://stefangirstmair.github.io/lt-economy-dashboard/lt/prenumerata/"},{"itemListElement":[{"name":"Lietuvos ekonomikos švieslentė","item":"https://stefangirstmair.github.io/lt-economy-dashboard/lt/","position":1,"@type":"ListItem"},{"name":"Naujų duomenų prenumerata","item":"https://stefangirstmair.github.io/lt-economy-dashboard/lt/prenumerata/","position":2,"@type":"ListItem"}],"@type":"BreadcrumbList"}]}</script>
+  <!-- Google Analytics (same property as the distribution plotter) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D0HC79KE8B"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-D0HC79KE8B');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Slab:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="alternate" type="application/rss+xml" title="Lietuvos ekonomikos švieslentė: nauji duomenys" href="../feed.xml" />
+  <link rel="stylesheet" href="../../assets/site.css" />
+  <!-- defer: no render blocking; deferred and module scripts still run in document order (d3, Plot, app.js) -->
+  <script defer src="../../vendor/d3-7.9.0.min.js"></script>
+  <script defer src="../../vendor/plot-0.6.16.umd.min.js"></script>
+  <script type="module" src="../../assets/app.js"></script>
+</head>
+<body data-section="follow">
+  <header class="site-header">
+    <div class="inner">
+      <div>
+        <h1>Naujų duomenų prenumerata</h1>
+        <p class="lede">Nauji duomenys el. paštu arba naujienų skaitytuvėje, skelbimo datos kalendoriuje. Tai <a href="../">Lietuvos ekonomikos švieslentės</a> dalis.
+          <br />Autorius – <a href="https://stefangirstmair.github.io/">Stefan Girstmair</a>. Tai asmeninis projektas, o ne oficialus Lietuvos banko leidinys.</p>
+      </div>
+      <div class="header-tools"><a class="theme-toggle lang-switch" href="../../follow/" hreflang="en" lang="en">English</a><button id="theme-toggle" class="theme-toggle" type="button">Tamsus režimas</button></div>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Skyriai">
+    <div class="inner">
+      <!-- Static links for crawlers and no-JavaScript readers; app.js rebuilds the list -->
+      <ul id="nav-links">
+        <li><a href="../#overview">Apžvalga</a></li>
+        <li><a href="../ekonomikos-augimas/">Ekonomikos augimas</a></li>
+        <li><a href="../darbo-rinka/">Darbo rinka</a></li>
+        <li><a href="../infliacija/">Infliacija</a></li>
+        <li><a href="../bustas/">Būstas</a></li>
+        <li><a href="../viesieji-finansai/">Viešieji finansai</a></li>
+      </ul>
+      <div id="range" class="range-control"></div>
+    </div>
+  </nav>
+
+  <div class="about-wrap follow">
+    <section class="block" id="follow">
+      <h2>Nauji duomenys el. paštu arba naujienų skaitytuvėje</h2>
+      <p>Paskelbus naują rodiklį, čia pateikiama trumpa jo santrauka: reikšmė, pokytis ir palyginimas su ankstesniais metais bei
+        euro zona. Šias santraukas galite gauti ir patys. Registruotis šioje svetainėje nereikia, o jūsų el. pašto adreso ji
+        nesužino. Pakanka vieno adreso – RSS srauto:</p>
+      <div class="copy-row"><code>https://stefangirstmair.github.io/lt-economy-dashboard/lt/feed.xml</code></div>
+      <h3>El. paštu</h3>
+      <p>Tokios paslaugos kaip <a href="https://blogtrottr.com/" rel="noopener">Blogtrottr</a> ir
+        <a href="https://feedrabbit.com/" rel="noopener">Feedrabbit</a> išsiunčia laišką, kai sraute atsiranda naujas įrašas. Ten
+        įveskite aukščiau nurodytą adresą ir savo el. pašto adresą. Abi turi nemokamą versiją, kurioje gali būti reklamos, ir
+        nėra susijusios su šia svetaine.</p>
+      <h3>Naujienų skaitytuvėje</h3>
+      <p>Naujienų skaitytuvės vienoje vietoje surenka visų jūsų sekamų svetainių naujienas. Atverkite srautą programoje
+        <a href="https://feedly.com/i/subscription/feed%2Fhttps%3A%2F%2Fstefangirstmair.github.io%2Flt-economy-dashboard%2Flt%2Ffeed.xml" rel="noopener">Feedly</a> arba
+        <a href="https://www.inoreader.com/?add_feed=https%3A%2F%2Fstefangirstmair.github.io%2Flt-economy-dashboard%2Flt%2Ffeed.xml" rel="noopener">Inoreader</a> arba pridėkite adresą kitoje
+        programoje, pavyzdžiui, Thunderbird.</p>
+      <p>Naršyklėje šiuo adresu matysite tik kodą. Tai ne klaida: srautas skirtas programoms.</p>
+    </section>
+    <section class="block" id="dates">
+      <h2>Duomenų skelbimo datos jūsų kalendoriuje</h2>
+      <p>Kalendoriuje rasite artimiausias duomenų skelbimo datas, o joms pasikeitus jis atsinaujina pats. „Apple“ kalendoriuje ir „Outlook“
+        pakanka vieno spustelėjimo: <a href="webcal://stefangirstmair.github.io/lt-economy-dashboard/lt/calendar.ics">pridėti prie kalendoriaus</a>. „Google“ kalendoriuje pasirinkite „Kiti kalendoriai“, tada
+        „Iš URL“ ir įklijuokite šį adresą:</p>
+      <div class="copy-row"><code>https://stefangirstmair.github.io/lt-economy-dashboard/lt/calendar.ics</code></div>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <p>Šaltiniai: <a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostatas</a>, <a href="https://dataportal.gov.lt/lt" rel="noopener">Valstybės duomenų agentūra</a> ir <a href="https://data.ecb.europa.eu/" rel="noopener">ECB</a>. Augimo tempai apskaičiuoti pagal paskelbtus duomenis ir sutikrinti su Eurostato rodikliais.</p>
+      <p>Duomenų rinkiniui, skaičiavimams ir grafikams taikoma <a href="https://creativecommons.org/licenses/by/4.0/deed.lt" rel="license noopener">CC BY 4.0</a> licencija. Nurodykite šaltinį: &bdquo;Stefan Girstmair, Lietuvos ekonomikos švieslentė&ldquo;. Pirminei statistikai taikomos ECB, <a href="https://ec.europa.eu/eurostat/help/copyright-notice" rel="noopener">Eurostato</a> ir Valstybės duomenų agentūros naudojimo sąlygos, pagal kurias būtina nurodyti šaltinį. Nė viena iš šių institucijų neatsako už čia perskaičiuotus duomenis.</p>
+      <p>Tai asmeninis Stefan Girstmair projektas, sukurtas laisvalaikiu ir kasdien automatiškai atnaujinamas. Jis nėra
+        oficialus Lietuvos banko ar kitos institucijos leidinys ir nėra jų remiamas. Čia išdėstytos mintys ir galimos klaidos yra
+        tik autoriaus. Lietuvos banko prognozes ir analizę rasite jo
+        <a href="https://www.lb.lt/lt/" rel="noopener">svetainėje</a>.
+        Taip pat žr. autoriaus <a href="https://stefangirstmair.github.io/at-economy-dashboard/">Austrijos ekonomikos švieslentę</a> (anglų kalba).</p>
+      <p>&copy; Stefan Girstmair &mdash; <a href="https://stefangirstmair.github.io/" target="_blank" rel="noopener">svetainė</a> (anglų kalba)</p>
+    </div>
+  </footer>
+</body>
+</html>
