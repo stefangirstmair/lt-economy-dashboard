@@ -228,4 +228,13 @@ SUMMARY:Mažmeninė prekyba\, ES šalys (2027 m. sausis)
 DESCRIPTION:Šaltinis: Eurostatas
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-industrial-production-eu-countries-jan-2027-lt@lt-economy-dashboard
+DTSTAMP:20270315T110000Z
+DTSTART:20270315T110000Z
+DTEND:20270315T111500Z
+SUMMARY:Pramonės produkcija\, ES šalys (2027 m. sausis)
+DESCRIPTION:Šaltinis: Eurostatas
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -324,16 +324,29 @@
             "section": "growth",
             "status": "",
             "title": "Retail trade volume, EU countries"
+        },
+        {
+            "key": false,
+            "utc": "2027-03-15T11:00:00",
+            "flash": false,
+            "time": "13:00",
+            "concept": "industrial_production",
+            "date": "2027-03-15",
+            "source": "Eurostat",
+            "period": "Jan 2027",
+            "section": "growth",
+            "status": "",
+            "title": "Industrial production, EU countries"
         }
     ],
     "errors": [
     ],
     "covered_to": {
-        "Eurostat": "2027-03-08",
+        "Eurostat": "2027-03-15",
         "Statistics Lithuania": "2026-12-31"
     },
     "notes": [
     ],
-    "to": "2027-03-07",
-    "from": "2026-12-27"
+    "to": "2027-03-08",
+    "from": "2026-12-28"
 }

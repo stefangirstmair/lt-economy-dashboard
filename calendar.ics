@@ -228,4 +228,13 @@ SUMMARY:Retail trade volume\, EU countries (Jan 2027)
 DESCRIPTION:Source: Eurostat
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-industrial-production-eu-countries-jan-2027@lt-economy-dashboard
+DTSTAMP:20270315T110000Z
+DTSTART:20270315T110000Z
+DTEND:20270315T111500Z
+SUMMARY:Industrial production\, EU countries (Jan 2027)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
