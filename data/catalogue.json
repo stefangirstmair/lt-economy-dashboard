@@ -1,5 +1,5 @@
 {
-    "today": "2026-12-29",
+    "today": "2026-12-30",
     "geo_names": {
         "EA21": "Euro area",
         "LT": "Lithuania",
@@ -3403,7 +3403,7 @@
         },
         {
             "geo": "LT",
-            "last_date": "2026-10-01",
+            "last_date": "2026-11-01",
             "first_date": "2005-06-01",
             "source_url": "https://data.ecb.europa.eu/data/datasets/BSI/BSI.M.LT.N.A.A22.A.I.U2.2250.Z01.A",
             "geo_name": "Lithuania",
@@ -3411,9 +3411,9 @@
             "notes": "Annual growth of bank loans to households for house purchase, adjusted for reclassifications and loan sales.",
             "latest": {
                 "level": {
-                    "change": -0.11293,
-                    "date": "2026-10-01",
-                    "value": 14.3221,
+                    "change": -0.12014,
+                    "date": "2026-11-01",
+                    "value": 14.20196,
                     "context": {
                         "extreme": null,
                         "begin": null,
@@ -3423,12 +3423,12 @@
                     }
                 }
             },
-            "new_data_since": "",
+            "new_data_since": "2026-12-30",
             "concept": "housing_loans",
             "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Oct 2026",
+            "last_period": "Nov 2026",
             "views": [
                 {
                     "label": "Level",
@@ -3447,7 +3447,7 @@
         },
         {
             "geo": "LV",
-            "last_date": "2026-10-01",
+            "last_date": "2026-11-01",
             "first_date": "2011-09-01",
             "source_url": "https://data.ecb.europa.eu/data/datasets/BSI/BSI.M.LV.N.A.A22.A.I.U2.2250.Z01.A",
             "geo_name": "Latvia",
@@ -3455,24 +3455,24 @@
             "notes": "Annual growth of bank loans to households for house purchase, adjusted for reclassifications and loan sales.",
             "latest": {
                 "level": {
-                    "change": 0.320543,
-                    "date": "2026-10-01",
-                    "value": 9.584923,
+                    "change": 0.258097,
+                    "date": "2026-11-01",
+                    "value": 9.84302,
                     "context": {
-                        "extreme": null,
-                        "begin": null,
-                        "avg10": 3.8,
-                        "high": null,
+                        "extreme": "highest since the series began in 2011",
+                        "begin": 2011,
+                        "avg10": 3.9,
+                        "high": true,
                         "since": null
                     }
                 }
             },
-            "new_data_since": "",
+            "new_data_since": "2026-12-30",
             "concept": "housing_loans",
             "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Oct 2026",
+            "last_period": "Nov 2026",
             "views": [
                 {
                     "label": "Level",
@@ -3491,7 +3491,7 @@
         },
         {
             "geo": "EE",
-            "last_date": "2026-10-01",
+            "last_date": "2026-11-01",
             "first_date": "2009-01-01",
             "source_url": "https://data.ecb.europa.eu/data/datasets/BSI/BSI.M.EE.N.A.A22.A.I.U2.2250.Z01.A",
             "geo_name": "Estonia",
@@ -3499,24 +3499,24 @@
             "notes": "Annual growth of bank loans to households for house purchase, adjusted for reclassifications and loan sales.",
             "latest": {
                 "level": {
-                    "change": 0.09827,
-                    "date": "2026-10-01",
-                    "value": 10.50618,
+                    "change": 0.27939,
+                    "date": "2026-11-01",
+                    "value": 10.78557,
                     "context": {
-                        "extreme": null,
+                        "extreme": "highest since Jan 2023",
                         "begin": null,
                         "avg10": 8,
-                        "high": null,
-                        "since": null
+                        "high": true,
+                        "since": "2023-01-01"
                     }
                 }
             },
-            "new_data_since": "",
+            "new_data_since": "2026-12-30",
             "concept": "housing_loans",
             "stale": false,
             "group": "",
             "freq": "M",
-            "last_period": "Oct 2026",
+            "last_period": "Nov 2026",
             "views": [
                 {
                     "label": "Level",
@@ -7925,5 +7925,5 @@
             "source_ref": "diff(gov_yield.EE, gov_yield.DE)"
         }
     ],
-    "generated": "2026-12-29T10:35:45.301"
+    "generated": "2026-12-30T10:36:22.570"
 }

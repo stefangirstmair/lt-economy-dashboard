@@ -2,45 +2,6 @@
     "events": [
         {
             "key": true,
-            "utc": "2026-12-29T07:00:00",
-            "flash": true,
-            "time": "09:00",
-            "concept": "hicp",
-            "date": "2026-12-29",
-            "source": "Statistics Lithuania",
-            "period": "Dec 2026",
-            "section": "inflation",
-            "status": "unpublished",
-            "title": "HICP flash, Lithuania"
-        },
-        {
-            "key": true,
-            "utc": "2026-12-29T07:00:00",
-            "flash": false,
-            "time": "09:00",
-            "concept": "industrial_production",
-            "date": "2026-12-29",
-            "source": "Statistics Lithuania",
-            "period": "Nov 2026",
-            "section": "growth",
-            "status": "unpublished",
-            "title": "Industrial production, Lithuania"
-        },
-        {
-            "key": true,
-            "utc": "2026-12-29T07:00:00",
-            "flash": false,
-            "time": "09:00",
-            "concept": "retail_trade",
-            "date": "2026-12-29",
-            "source": "Statistics Lithuania",
-            "period": "Nov 2026",
-            "section": "growth",
-            "status": "unpublished",
-            "title": "Retail trade, Lithuania"
-        },
-        {
-            "key": true,
             "utc": "2026-12-31T07:00:00",
             "flash": false,
             "time": "09:00",
@@ -347,6 +308,6 @@
     },
     "notes": [
     ],
-    "to": "2027-03-09",
-    "from": "2026-12-29"
+    "to": "2027-03-10",
+    "from": "2026-12-30"
 }

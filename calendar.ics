@@ -4,33 +4,6 @@ PRODID:-//Lithuanian Economy Dashboard//Release calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Lithuanian economy: data releases
 BEGIN:VEVENT
-UID:statistics-lithuania-hicp-flash-lithuania-dec-2026@lt-economy-dashboard
-DTSTAMP:20261229T070000Z
-DTSTART:20261229T070000Z
-DTEND:20261229T071500Z
-SUMMARY:HICP flash\, Lithuania (Dec 2026)
-DESCRIPTION:Source: Statistics Lithuania
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:statistics-lithuania-industrial-production-lithuania-nov-2026@lt-economy-dashboard
-DTSTAMP:20261229T070000Z
-DTSTART:20261229T070000Z
-DTEND:20261229T071500Z
-SUMMARY:Industrial production\, Lithuania (Nov 2026)
-DESCRIPTION:Source: Statistics Lithuania
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:statistics-lithuania-retail-trade-lithuania-nov-2026@lt-economy-dashboard
-DTSTAMP:20261229T070000Z
-DTSTART:20261229T070000Z
-DTEND:20261229T071500Z
-SUMMARY:Retail trade\, Lithuania (Nov 2026)
-DESCRIPTION:Source: Statistics Lithuania
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:statistics-lithuania-unemployment-rate-lithuania-nov-2026@lt-economy-dashboard
 DTSTAMP:20261231T070000Z
 DTSTART:20261231T070000Z

@@ -4,33 +4,6 @@ PRODID:-//Lithuanian Economy Dashboard//Release calendar//LT
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Lietuvos ekonomika: duomenų skelbimo kalendorius
 BEGIN:VEVENT
-UID:statistics-lithuania-hicp-flash-lithuania-dec-2026-lt@lt-economy-dashboard
-DTSTAMP:20261229T070000Z
-DTSTART:20261229T070000Z
-DTEND:20261229T071500Z
-SUMMARY:Infliacija pagal SVKI\, Lietuva (2026 m. gruodis)
-DESCRIPTION:Šaltinis: Valstybės duomenų agentūra
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:statistics-lithuania-industrial-production-lithuania-nov-2026-lt@lt-economy-dashboard
-DTSTAMP:20261229T070000Z
-DTSTART:20261229T070000Z
-DTEND:20261229T071500Z
-SUMMARY:Pramonės produkcija\, Lietuva (2026 m. lapkritis)
-DESCRIPTION:Šaltinis: Valstybės duomenų agentūra
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:statistics-lithuania-retail-trade-lithuania-nov-2026-lt@lt-economy-dashboard
-DTSTAMP:20261229T070000Z
-DTSTART:20261229T070000Z
-DTEND:20261229T071500Z
-SUMMARY:Mažmeninė prekyba\, Lietuva (2026 m. lapkritis)
-DESCRIPTION:Šaltinis: Valstybės duomenų agentūra
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:statistics-lithuania-unemployment-rate-lithuania-nov-2026-lt@lt-economy-dashboard
 DTSTAMP:20261231T070000Z
 DTSTART:20261231T070000Z

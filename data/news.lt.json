@@ -1,6 +1,17 @@
 [
     {
         "key": false,
+        "name": "Būsto paskolos, metinis augimas",
+        "period": "2026 m. lapkritis",
+        "period_in": "2026 m. lapkritį",
+        "id": "housing_loans.LT",
+        "section": "housing",
+        "date": "2026-12-30",
+        "value": "14,2 %",
+        "text": "Mažiau nei 2026 m. spalį (14,3 %). 10 metų vidurkis: 9,8 %."
+    },
+    {
+        "key": false,
         "name": "BVP vienam gyventojui, palyginti su ES vidurkiu",
         "period": "2025 m.",
         "period_in": "2025 m.",

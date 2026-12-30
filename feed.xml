@@ -7,6 +7,13 @@
   <description>A short summary of each new figure for Lithuania: growth, labor market, prices, housing and public finances.</description>
   <language>en</language>
   <item>
+  <title>Housing loans, annual growth: 14.2% in Nov 2026</title>
+  <description>Down from 14.3% in Oct 2026. 10-year average: 9.8%.</description>
+  <link>https://stefangirstmair.github.io/lt-economy-dashboard/housing/</link>
+  <guid isPermaLink="false">housing_loans.LT/Nov 2026</guid>
+  <pubDate>Wed, 30 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
   <title>GDP per person, % of EU average: 87.5% in 2025</title>
   <description>Down from 87.8% in 2024. 10-year average: 84.0%. Euro area: 103.2%.</description>
   <link>https://stefangirstmair.github.io/lt-economy-dashboard/growth/</link>

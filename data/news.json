@@ -1,6 +1,17 @@
 [
     {
         "key": false,
+        "name": "Housing loans, annual growth",
+        "period": "Nov 2026",
+        "period_in": "Nov 2026",
+        "id": "housing_loans.LT",
+        "section": "housing",
+        "date": "2026-12-30",
+        "value": "14.2%",
+        "text": "Down from 14.3% in Oct 2026. 10-year average: 9.8%."
+    },
+    {
+        "key": false,
         "name": "GDP per person, % of EU average",
         "period": "2025",
         "period_in": "2025",
