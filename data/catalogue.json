@@ -1,5 +1,5 @@
 {
-    "today": "2026-12-30",
+    "today": "2026-12-31",
     "geo_names": {
         "EA21": "Euro area",
         "LT": "Lithuania",
@@ -21,6 +21,62 @@
     ],
     "models": false,
     "warnings": [
+        {
+            "message": "dataset hicp_contrib last updated 2026-10-16: may be discontinued; check for a successor",
+            "id": "hicp_contrib_services.LT",
+            "code": "stale",
+            "date": "2026-10-16",
+            "dataset": "hicp_contrib"
+        },
+        {
+            "message": "dataset hicp_contrib last updated 2026-10-16: may be discontinued; check for a successor",
+            "id": "hicp_contrib_services.EA21",
+            "code": "stale",
+            "date": "2026-10-16",
+            "dataset": "hicp_contrib"
+        },
+        {
+            "message": "dataset hicp_contrib last updated 2026-10-16: may be discontinued; check for a successor",
+            "id": "hicp_contrib_goods.LT",
+            "code": "stale",
+            "date": "2026-10-16",
+            "dataset": "hicp_contrib"
+        },
+        {
+            "message": "dataset hicp_contrib last updated 2026-10-16: may be discontinued; check for a successor",
+            "id": "hicp_contrib_goods.EA21",
+            "code": "stale",
+            "date": "2026-10-16",
+            "dataset": "hicp_contrib"
+        },
+        {
+            "message": "dataset hicp_contrib last updated 2026-10-16: may be discontinued; check for a successor",
+            "id": "hicp_contrib_food.LT",
+            "code": "stale",
+            "date": "2026-10-16",
+            "dataset": "hicp_contrib"
+        },
+        {
+            "message": "dataset hicp_contrib last updated 2026-10-16: may be discontinued; check for a successor",
+            "id": "hicp_contrib_food.EA21",
+            "code": "stale",
+            "date": "2026-10-16",
+            "dataset": "hicp_contrib"
+        },
+        {
+            "message": "dataset hicp_contrib last updated 2026-10-16: may be discontinued; check for a successor",
+            "id": "hicp_contrib_energy.LT",
+            "code": "stale",
+            "date": "2026-10-16",
+            "dataset": "hicp_contrib"
+        },
+        {
+            "message": "dataset hicp_contrib last updated 2026-10-16: may be discontinued; check for a successor",
+            "id": "hicp_contrib_energy.EA21",
+            "code": "stale",
+            "date": "2026-10-16",
+            "dataset": "hicp_contrib"
+        },
         {
             "message": "latest observation is 2025 Q4",
             "id": "jvr.LT",
@@ -5282,7 +5338,7 @@
             },
             "new_data_since": "2026-10-16",
             "concept": "hicp_contrib_services",
-            "stale": false,
+            "stale": true,
             "group": "hicp_contrib",
             "freq": "M",
             "last_period": "Nov 2026",
@@ -5326,7 +5382,7 @@
             },
             "new_data_since": "2026-10-16",
             "concept": "hicp_contrib_services",
-            "stale": false,
+            "stale": true,
             "group": "hicp_contrib",
             "freq": "M",
             "last_period": "Nov 2026",
@@ -5370,7 +5426,7 @@
             },
             "new_data_since": "2026-10-16",
             "concept": "hicp_contrib_goods",
-            "stale": false,
+            "stale": true,
             "group": "hicp_contrib",
             "freq": "M",
             "last_period": "Nov 2026",
@@ -5414,7 +5470,7 @@
             },
             "new_data_since": "2026-10-16",
             "concept": "hicp_contrib_goods",
-            "stale": false,
+            "stale": true,
             "group": "hicp_contrib",
             "freq": "M",
             "last_period": "Nov 2026",
@@ -5458,7 +5514,7 @@
             },
             "new_data_since": "2026-10-16",
             "concept": "hicp_contrib_food",
-            "stale": false,
+            "stale": true,
             "group": "hicp_contrib",
             "freq": "M",
             "last_period": "Nov 2026",
@@ -5502,7 +5558,7 @@
             },
             "new_data_since": "2026-10-16",
             "concept": "hicp_contrib_food",
-            "stale": false,
+            "stale": true,
             "group": "hicp_contrib",
             "freq": "M",
             "last_period": "Nov 2026",
@@ -5546,7 +5602,7 @@
             },
             "new_data_since": "2026-10-16",
             "concept": "hicp_contrib_energy",
-            "stale": false,
+            "stale": true,
             "group": "hicp_contrib",
             "freq": "M",
             "last_period": "Nov 2026",
@@ -5590,7 +5646,7 @@
             },
             "new_data_since": "2026-10-16",
             "concept": "hicp_contrib_energy",
-            "stale": false,
+            "stale": true,
             "group": "hicp_contrib",
             "freq": "M",
             "last_period": "Nov 2026",
@@ -7925,5 +7981,5 @@
             "source_ref": "diff(gov_yield.EE, gov_yield.DE)"
         }
     ],
-    "generated": "2026-12-30T10:36:22.570"
+    "generated": "2026-12-31T10:36:11.253"
 }
