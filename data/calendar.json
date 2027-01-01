@@ -2,19 +2,6 @@
     "events": [
         {
             "key": true,
-            "utc": "2026-12-31T07:00:00",
-            "flash": false,
-            "time": "09:00",
-            "concept": "unemp_rate",
-            "date": "2026-12-31",
-            "source": "Statistics Lithuania",
-            "period": "Nov 2026",
-            "section": "labour",
-            "status": "unpublished",
-            "title": "Unemployment rate, Lithuania"
-        },
-        {
-            "key": true,
             "utc": "2027-01-06T11:00:00",
             "flash": true,
             "time": "13:00",
@@ -304,10 +291,10 @@
     ],
     "covered_to": {
         "Eurostat": "2027-03-15",
-        "Statistics Lithuania": "2026-12-31"
+        "Statistics Lithuania": ""
     },
     "notes": [
     ],
-    "to": "2027-03-11",
-    "from": "2026-12-31"
+    "to": "2027-03-12",
+    "from": "2027-01-01"
 }

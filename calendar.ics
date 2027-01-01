@@ -4,15 +4,6 @@ PRODID:-//Lithuanian Economy Dashboard//Release calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Lithuanian economy: data releases
 BEGIN:VEVENT
-UID:statistics-lithuania-unemployment-rate-lithuania-nov-2026@lt-economy-dashboard
-DTSTAMP:20261231T070000Z
-DTSTART:20261231T070000Z
-DTEND:20261231T071500Z
-SUMMARY:Unemployment rate\, Lithuania (Nov 2026)
-DESCRIPTION:Source: Statistics Lithuania
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:eurostat-hicp-flash-euro-area-countries-dec-2026@lt-economy-dashboard
 DTSTAMP:20270106T110000Z
 DTSTART:20270106T110000Z
